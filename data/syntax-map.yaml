@@ -49,3 +49,202 @@ type_param_starred_default: syntax/functions-definition#type-parameters
 
 # --- Literals (docs/syntax/literals.md) ---
 strings: [syntax/literals#strings, syntax/literals#concatenation]
+
+# --- Program structure, names, other statements, conditionals, loops ---
+# --- Program structure, other statements, conditionals, loops (writer A) ---
+file: {internal: "Start rule for a whole source file (a module). No syntax of its own: it is statements plus end of file."}
+interactive: {internal: "Start rule for interactive mode. No syntax of its own."}
+eval: {internal: "Start rule for eval() input: an expression list followed by newlines. No syntax of its own."}
+func_type: {internal: "Start rule for function type comments (ast.parse with mode func_type). No syntax of its own."}
+statements: syntax/program-structure#statements
+statement: syntax/program-structure#statements
+single_compound_stmt: {internal: "Helper for interactive mode: one compound statement. No syntax of its own."}
+statement_newline: {internal: "Interactive-mode start rule. No syntax of its own."}
+simple_stmts: [syntax/program-structure#statements, syntax/program-structure#semicolons]
+simple_stmt: [syntax/program-structure#statements, syntax/other-statements#expression-statement]
+compound_stmt: syntax/program-structure#statements
+block: syntax/program-structure#indentation
+func_type_comment: {internal: "Type comment after a function header. Comments only; no runtime syntax."}
+type_expressions: {internal: "Helper for func_type start rule (type comment contents). No syntax of its own."}
+expression_without_invalid: {internal: "Helper that re-parses an expression while it reports syntax errors. No syntax of its own."}
+pass_stmt: syntax/other-statements#pass
+break_stmt: [syntax/loops#break, syntax/other-statements#break-continue]
+continue_stmt: [syntax/loops#continue, syntax/other-statements#break-continue]
+del_stmt: syntax/other-statements#del
+del_targets: syntax/other-statements#del
+del_target: syntax/other-statements#del
+del_t_atom: syntax/other-statements#del
+if_stmt: [syntax/conditionals#if, syntax/conditionals#if-else, syntax/conditionals#if-elif-else, syntax/conditionals#nested-if]
+elif_stmt: syntax/conditionals#if-elif-else
+else_block: [syntax/conditionals#if-else, syntax/loops#while-else, syntax/loops#for-else]
+while_stmt: [syntax/loops#while, syntax/loops#while-else]
+for_stmt: [syntax/loops#for, syntax/loops#for-else, syntax/loops#for-unpacking]
+
+# --- f-strings, format spec, other string formatting ---
+# --- f-strings and template strings (docs/syntax/f-strings.md) ---
+fstring: [syntax/f-strings#f-string, syntax/f-strings#expressions, syntax/f-strings#quotes, syntax/f-strings#multiline, syntax/f-strings#braces]
+fstring_middle: [syntax/f-strings#f-string, syntax/f-strings#braces]
+fstring_replacement_field: [syntax/f-strings#expressions, syntax/f-strings#debug-specifier, syntax/f-strings#conversion, syntax/f-strings#format-specifier]
+fstring_conversion: syntax/f-strings#conversion
+fstring_full_format_spec: [syntax/f-strings#format-specifier, syntax/f-strings#nested-fields]
+fstring_format_spec: [syntax/f-strings#format-specifier, syntax/f-strings#nested-fields]
+tstring: syntax/f-strings#template-strings
+tstring_middle: syntax/f-strings#template-strings
+tstring_replacement_field: syntax/f-strings#template-strings
+tstring_format_spec_replacement_field: [syntax/f-strings#template-strings, syntax/f-strings#nested-fields]
+tstring_format_spec: [syntax/f-strings#template-strings, syntax/f-strings#nested-fields]
+tstring_full_format_spec: [syntax/f-strings#template-strings, syntax/f-strings#nested-fields]
+string: syntax/literals#strings
+
+# --- Operators, indexing and slicing, comprehensions ---
+# --- Operators, indexing, comprehensions (writer C) ---
+expressions: [syntax/operators#grouping, syntax/comprehensions#tuple-display]
+expression: [syntax/operators#conditional-expression, syntax/operators#precedence, syntax/functions-other#lambda]
+if_expression: syntax/operators#conditional-expression
+star_expressions: [syntax/comprehensions#tuple-display, syntax/comprehensions#display-unpacking]
+star_expression: [syntax/comprehensions#display-unpacking, syntax/comprehensions#tuple-display]
+star_named_expressions: [syntax/comprehensions#list-display, syntax/comprehensions#set-display, syntax/comprehensions#display-unpacking]
+star_named_expressions_sequence: [syntax/comprehensions#list-display, syntax/comprehensions#set-display, syntax/comprehensions#display-unpacking]
+star_named_expression: [syntax/comprehensions#display-unpacking, syntax/operators#assignment-expression]
+star_named_expression_sequence: [syntax/comprehensions#display-unpacking, syntax/operators#assignment-expression]
+assignment_expression: [syntax/operators#assignment-expression, syntax/comprehensions#comprehension-walrus]
+named_expression: [syntax/operators#assignment-expression, syntax/comprehensions#comprehension-walrus]
+disjunction: syntax/operators#logical
+conjunction: syntax/operators#logical
+inversion: syntax/operators#logical
+comparison: syntax/operators#comparison
+compare_op_bitwise_or_pair: [syntax/operators#comparison, syntax/operators#identity, syntax/operators#membership]
+eq_bitwise_or: syntax/operators#comparison
+noteq_bitwise_or: syntax/operators#comparison
+lte_bitwise_or: syntax/operators#comparison
+lt_bitwise_or: syntax/operators#comparison
+gte_bitwise_or: syntax/operators#comparison
+gt_bitwise_or: syntax/operators#comparison
+notin_bitwise_or: syntax/operators#membership
+in_bitwise_or: syntax/operators#membership
+isnot_bitwise_or: syntax/operators#identity
+is_bitwise_or: syntax/operators#identity
+bitwise_or: [syntax/operators#bitwise, syntax/operators#set-dict-operators]
+bitwise_xor: [syntax/operators#bitwise, syntax/operators#set-dict-operators]
+bitwise_and: [syntax/operators#bitwise, syntax/operators#set-dict-operators]
+shift_expr: syntax/operators#bitwise
+sum: syntax/operators#arithmetic
+term: [syntax/operators#arithmetic, syntax/operators#matmul]
+factor: syntax/operators#unary
+power: [syntax/operators#arithmetic, syntax/async#await]
+primary: [syntax/operators#primaries, syntax/indexing-and-slicing#indexing, syntax/indexing-and-slicing#slicing, syntax/functions-calls#positional-keyword, syntax/comprehensions#genexp]
+atom: [syntax/literals#integers, syntax/literals#floats, syntax/literals#imaginary, syntax/literals#strings, syntax/literals#none, syntax/literals#booleans, syntax/literals#ellipsis, syntax/operators#grouping, syntax/comprehensions#list-display, syntax/comprehensions#tuple-display, syntax/comprehensions#set-display, syntax/comprehensions#dict-display, syntax/comprehensions#listcomp, syntax/comprehensions#setcomp, syntax/comprehensions#dictcomp, syntax/comprehensions#genexp, syntax/names-and-keywords#identifier-rules, syntax/f-strings#f-string, syntax/f-strings#template-strings]
+group: syntax/operators#grouping
+slices: [syntax/indexing-and-slicing#multi-subscript, syntax/indexing-and-slicing#slicing]
+slice: [syntax/indexing-and-slicing#slicing, syntax/indexing-and-slicing#indexing]
+list: syntax/comprehensions#list-display
+tuple: syntax/comprehensions#tuple-display
+set: syntax/comprehensions#set-display
+dict: syntax/comprehensions#dict-display
+double_starred_kvpairs: [syntax/comprehensions#dict-display, syntax/comprehensions#display-unpacking]
+double_starred_kvpair: [syntax/comprehensions#dict-display, syntax/comprehensions#display-unpacking]
+kvpair: syntax/comprehensions#dict-display
+for_if_clauses: syntax/comprehensions#comprehension-clauses
+for_if_clause: syntax/comprehensions#comprehension-clauses
+listcomp: [syntax/comprehensions#listcomp, syntax/comprehensions#comprehension-unpacking]
+setcomp: [syntax/comprehensions#setcomp, syntax/comprehensions#comprehension-unpacking]
+genexp: [syntax/comprehensions#genexp, syntax/comprehensions#comprehension-unpacking]
+dictcomp: [syntax/comprehensions#dictcomp, syntax/comprehensions#comprehension-unpacking]
+
+# --- Pattern matching, exceptions, context managers ---
+# --- Pattern matching (docs/syntax/pattern-matching.md) ---
+match_stmt: syntax/pattern-matching#match
+subject_expr: syntax/pattern-matching#match
+case_block: [syntax/pattern-matching#match, syntax/pattern-matching#guard]
+guard: syntax/pattern-matching#guard
+patterns: [syntax/pattern-matching#match, syntax/pattern-matching#sequence-patterns]
+pattern: [syntax/pattern-matching#as-patterns, syntax/pattern-matching#or-patterns]
+as_pattern: syntax/pattern-matching#as-patterns
+or_pattern: syntax/pattern-matching#or-patterns
+closed_pattern: [syntax/pattern-matching#literal-patterns, syntax/pattern-matching#capture-patterns, syntax/pattern-matching#wildcard, syntax/pattern-matching#value-patterns, syntax/pattern-matching#group-patterns, syntax/pattern-matching#sequence-patterns, syntax/pattern-matching#mapping-patterns, syntax/pattern-matching#class-patterns]
+literal_pattern: syntax/pattern-matching#literal-patterns
+literal_expr: [syntax/pattern-matching#literal-patterns, syntax/pattern-matching#mapping-patterns]
+complex_number: syntax/pattern-matching#literal-patterns
+signed_number: syntax/pattern-matching#literal-patterns
+signed_real_number: syntax/pattern-matching#literal-patterns
+real_number: syntax/pattern-matching#literal-patterns
+imaginary_number: syntax/pattern-matching#literal-patterns
+capture_pattern: syntax/pattern-matching#capture-patterns
+pattern_capture_target: [syntax/pattern-matching#capture-patterns, syntax/pattern-matching#as-patterns]
+wildcard_pattern: syntax/pattern-matching#wildcard
+value_pattern: syntax/pattern-matching#value-patterns
+attr: syntax/pattern-matching#value-patterns
+name_or_attr: [syntax/pattern-matching#value-patterns, syntax/pattern-matching#class-patterns]
+group_pattern: syntax/pattern-matching#group-patterns
+sequence_pattern: syntax/pattern-matching#sequence-patterns
+open_sequence_pattern: syntax/pattern-matching#sequence-patterns
+maybe_sequence_pattern: syntax/pattern-matching#sequence-patterns
+maybe_star_pattern: syntax/pattern-matching#sequence-patterns
+star_pattern: syntax/pattern-matching#sequence-patterns
+mapping_pattern: syntax/pattern-matching#mapping-patterns
+items_pattern: syntax/pattern-matching#mapping-patterns
+key_value_pattern: syntax/pattern-matching#mapping-patterns
+double_star_pattern: syntax/pattern-matching#mapping-patterns
+class_pattern: syntax/pattern-matching#class-patterns
+positional_patterns: syntax/pattern-matching#class-patterns
+keyword_patterns: syntax/pattern-matching#class-patterns
+keyword_pattern: syntax/pattern-matching#class-patterns
+
+# --- Exceptions (docs/syntax/exceptions.md) ---
+try_stmt: [syntax/exceptions#try-except, syntax/exceptions#else, syntax/exceptions#finally, syntax/exceptions#except-star]
+except_block: [syntax/exceptions#try-except, syntax/exceptions#except-multiple, syntax/exceptions#except-no-parens, syntax/exceptions#except-as, syntax/exceptions#bare-except]
+except_star_block: [syntax/exceptions#except-star, syntax/exceptions#except-no-parens]
+finally_block: syntax/exceptions#finally
+raise_stmt: [syntax/exceptions#raise, syntax/exceptions#raise-from, syntax/exceptions#raise-from-none, syntax/exceptions#reraise]
+assert_stmt: syntax/exceptions#assert
+
+# --- Context managers (docs/syntax/context-managers.md) ---
+with_stmt: [syntax/context-managers#with, syntax/context-managers#with-multiple, syntax/context-managers#with-parenthesized, syntax/context-managers#async-with]
+with_item: [syntax/context-managers#with, syntax/context-managers#with-as]
+
+# --- Function calls, other function forms, decorators, generators, async ---
+# --- Functions: calls (docs/syntax/functions-calls.md) ---
+arguments: [syntax/functions-calls#positional-keyword, syntax/functions-calls#mixed]
+args: [syntax/functions-calls#positional-keyword, syntax/functions-calls#star-unpacking, syntax/functions-calls#mixed]
+kwargs: [syntax/functions-calls#positional-keyword, syntax/functions-calls#double-star-unpacking, syntax/functions-calls#argument-order]
+starred_expression: syntax/functions-calls#star-unpacking
+kwarg_or_starred: [syntax/functions-calls#positional-keyword, syntax/functions-calls#star-unpacking]
+kwarg_or_double_starred: [syntax/functions-calls#positional-keyword, syntax/functions-calls#double-star-unpacking]
+
+# --- Functions: other forms (docs/syntax/functions-other.md) ---
+return_stmt: syntax/functions-other#return
+global_stmt: syntax/functions-other#global
+nonlocal_stmt: syntax/functions-other#nonlocal
+lambdef: syntax/functions-other#lambda
+lambda_params: syntax/functions-other#lambda
+lambda_parameters: syntax/functions-other#lambda
+lambda_slash_no_default: syntax/functions-other#lambda
+lambda_slash_with_default: syntax/functions-other#lambda
+lambda_star_etc: syntax/functions-other#lambda
+lambda_kwds: syntax/functions-other#lambda
+lambda_param_no_default: syntax/functions-other#lambda
+lambda_param_with_default: syntax/functions-other#lambda
+lambda_param_maybe_default: syntax/functions-other#lambda
+lambda_param: syntax/functions-other#lambda
+
+# --- Decorators, generators, async ---
+decorators: [syntax/decorators#function-decorators, syntax/decorators#any-expression]
+yield_stmt: syntax/generators#yield
+yield_expr: [syntax/generators#yield, syntax/generators#yield-expression, syntax/generators#yield-from]
+await_primary: syntax/async#await
+
+# --- Classes, special methods, imports, type hints ---
+# --- Classes, imports, type hints (writer F) ---
+# Decorators before a class are covered on the decorators page; class_def maps to the class entries here.
+class_def: [syntax/classes#class, syntax/classes#base-classes, syntax/classes#class-keywords, syntax/classes#type-parameters, syntax/decorators#class-decorators]
+class_def_raw: [syntax/classes#class, syntax/classes#base-classes, syntax/classes#class-keywords, syntax/classes#type-parameters]
+import_stmt: [syntax/imports#import, syntax/imports#from-import, syntax/imports#lazy-imports]
+import_name: [syntax/imports#import, syntax/imports#import-as, syntax/imports#lazy-imports]
+import_from: [syntax/imports#from-import, syntax/imports#relative, syntax/imports#lazy-imports]
+import_from_targets: [syntax/imports#from-import, syntax/imports#star-import]
+import_from_as_names: syntax/imports#from-import
+import_from_as_name: [syntax/imports#from-import, syntax/imports#import-as]
+dotted_as_names: syntax/imports#import
+dotted_as_name: [syntax/imports#import, syntax/imports#import-as]
+dotted_name: [syntax/imports#import, syntax/imports#from-import]
+type_alias: syntax/type-hints#type-statement

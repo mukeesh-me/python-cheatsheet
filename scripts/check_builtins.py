@@ -1,4 +1,4 @@
-"""Check that each built-in function, constant, and exception has an entry (SPEC 7.3, 10).
+"""Check that each built-in function, constant, and exception has an entry.
 
 Sources of truth: data/objects-3.15.inv and the builtins module of Python 3.15.
 
@@ -28,6 +28,7 @@ from _common import Result, all_pages, cli, first_code_span, load_inventory
 FUNCTIONS_DOC = "builtins/functions.html#"
 CONSTANTS_DOC = "builtins/constants.html#"
 EXCEPTIONS_DOC = "builtins/exceptions.html#"
+STDTYPES_DOC = "builtins/stdtypes.html#"
 EXCEPTIONS_PAGE = "builtins/exceptions"
 
 
@@ -42,6 +43,8 @@ def required_items() -> tuple[list[str], list[str], list[str], list[str]]:
         for e in inv
         if e.uri.startswith(FUNCTIONS_DOC) and e.domain_role in ("py:function", "py:class") and "." not in e.name
     }
+    # Built-in types such as list and frozendict are documented as classes on stdtypes.html.
+    type_docs = {e.name for e in inv if e.uri.startswith(STDTYPES_DOC) and e.domain_role == "py:class" and "." not in e.name}
     constants = sorted(e.name for e in inv if e.uri.startswith(CONSTANTS_DOC) and e.domain_role == "py:data")
     exceptions = sorted(
         e.name for e in inv if e.uri.startswith(EXCEPTIONS_DOC) and e.domain_role == "py:exception"
@@ -53,7 +56,10 @@ def required_items() -> tuple[list[str], list[str], list[str], list[str]]:
         and n not in constants
     }
     functions = sorted(doc_funcs | runtime_funcs | {"__import__"})
-    notes = [f"in dir(builtins) but not documented on functions.html: {n}" for n in sorted(runtime_funcs - doc_funcs)]
+    notes = [
+        f"in dir(builtins) but not documented on functions.html or stdtypes.html: {n}"
+        for n in sorted(runtime_funcs - doc_funcs - type_docs)
+    ]
     notes += [f"documented on functions.html but not in dir(builtins): {n}" for n in sorted(doc_funcs - set(dir(builtins)))]
     runtime_exc = {n for n in dir(builtins) if _is_exception(getattr(builtins, n))}
     notes += [f"exception in dir(builtins) but not in exceptions.html: {n}" for n in sorted(runtime_exc - set(exceptions))]

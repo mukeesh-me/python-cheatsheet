@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Link to the exact section of the official documentation (SPEC 8.1).
+// Link to the exact section of the official documentation.
 // Usage: <DocLink href="https://docs.python.org/3.15/reference/expressions.html#slicings" />
 // scripts/check_entries.py confirms that the anchor exists in data/objects-3.15.inv.
 import { computed } from 'vue'

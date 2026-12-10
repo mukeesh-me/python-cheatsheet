@@ -11,14 +11,14 @@ Last run: 2026-12-10 (UTC). Python 3.15.
 
 | Check | Script | Covered | Percent | Errors | Gaps |
 |---|---|---|---|---|---|
-| Grammar rules mapped to entries | `check_syntax_map.py` | 37 / 209 | 17.7% | 0 | 172 |
-| Symbols and keywords | `check_symbols.py` | 20 / 88 | 22.7% | 0 | 68 |
-| Built-in functions, constants, exceptions | `check_builtins.py` | 0 / 156 | 0.0% | 0 | 156 |
-| Core type methods | `check_type_methods.py` | 0 / 238 | 0.0% | 0 | 14 |
-| Snippets pass on Python 3.15 | `check_snippets.py` | 40 / 40 | 100.0% | 0 | 0 |
-| Entry contract | `check_entries.py` | 36 / 36 | 100.0% | 0 | 0 |
-| Standard library modules | `gen_stdlib_index.py` | 0 / 320 | 0.0% | 0 | 320 |
+| Grammar rules mapped to entries | `check_syntax_map.py` | 209 / 209 | 100.0% | 0 | 0 |
+| Symbols and keywords | `check_symbols.py` | 88 / 88 | 100.0% | 0 | 0 |
+| Built-in functions, constants, exceptions | `check_builtins.py` | 156 / 156 | 100.0% | 0 | 0 |
+| Core type methods | `check_type_methods.py` | 244 / 244 | 100.0% | 0 | 0 |
+| Snippets pass on Python 3.15 | `check_snippets.py` | 484 / 484 | 100.0% | 0 | 0 |
+| Entry contract | `check_entries.py` | 450 / 450 | 100.0% | 0 | 0 |
+| Standard library modules | `gen_stdlib_index.py` | 320 / 320 | 100.0% | 0 | 0 |
 
 Unverified statements (VERIFY marks in pages): **0**
 
-A phase is complete when its checks show 100% with no errors (SPEC 14).
+Each check must show 100% with no errors.

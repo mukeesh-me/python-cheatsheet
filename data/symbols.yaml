@@ -1,4 +1,4 @@
-# Symbol and keyword index (SPEC 9). Checked by scripts/check_symbols.py.
+# Symbol and keyword index. Checked by scripts/check_symbols.py.
 # Generates docs/symbols.md with scripts/gen_symbols_page.py.
 # kind: keyword | soft keyword | operator | delimiter. anchor: page#id, or null until the entry exists.
 
@@ -25,3 +25,88 @@
 - {symbol: "^=", kind: delimiter, name: "caret equals, augmented bitwise XOR", anchor: syntax/assignment#augmented}
 - {symbol: ">>=", kind: delimiter, name: "right shift equals, augmented right shift", anchor: syntax/assignment#augmented}
 - {symbol: "<<=", kind: delimiter, name: "left shift equals, augmented left shift", anchor: syntax/assignment#augmented}
+
+# --- Program structure, names, other statements, conditionals, loops ---
+- {symbol: "pass", kind: keyword, name: "pass statement, no-op, placeholder", anchor: syntax/other-statements#pass}
+- {symbol: "del", kind: keyword, name: "delete statement, remove name, item, or attribute", anchor: syntax/other-statements#del}
+- {symbol: "if", kind: keyword, name: "if statement, conditional, ternary, conditional expression", anchor: syntax/conditionals#if}
+- {symbol: "elif", kind: keyword, name: "else if, elif clause", anchor: syntax/conditionals#if-elif-else}
+- {symbol: "else", kind: keyword, name: "else clause, otherwise", anchor: syntax/conditionals#if-else}
+- {symbol: "for", kind: keyword, name: "for loop, iteration", anchor: syntax/loops#for}
+- {symbol: "while", kind: keyword, name: "while loop", anchor: syntax/loops#while}
+- {symbol: "break", kind: keyword, name: "break out of loop", anchor: syntax/loops#break}
+- {symbol: "continue", kind: keyword, name: "continue to next iteration", anchor: syntax/loops#continue}
+- {symbol: ":", kind: delimiter, name: "colon, starts a block", anchor: syntax/program-structure#indentation}
+- {symbol: ";", kind: delimiter, name: "semicolon, statement separator", anchor: syntax/program-structure#semicolons}
+
+# --- f-strings, format spec, other string formatting ---
+- {symbol: "!", kind: delimiter, name: "exclamation mark, bang, conversion in f-string field (!r !s !a)", anchor: syntax/f-strings#conversion}
+
+# --- Operators, indexing and slicing, comprehensions ---
+# --- Keywords used as operators ---
+- {symbol: "and", kind: keyword, name: "and, logical and, boolean operator", anchor: syntax/operators#logical}
+- {symbol: "or", kind: keyword, name: "or, logical or, boolean operator", anchor: syntax/operators#logical}
+- {symbol: "not", kind: keyword, name: "not, logical negation, not in", anchor: syntax/operators#logical}
+- {symbol: "in", kind: keyword, name: "in, membership test", anchor: syntax/operators#membership}
+- {symbol: "is", kind: keyword, name: "is, is not, identity test", anchor: syntax/operators#identity}
+
+# --- Operators ---
+- {symbol: "+", kind: operator, name: "plus, add, addition, unary plus", anchor: syntax/operators#arithmetic}
+- {symbol: "-", kind: operator, name: "minus, subtract, subtraction, negation, set difference", anchor: syntax/operators#arithmetic}
+- {symbol: "*", kind: operator, name: "star, asterisk, multiply, multiplication, repeat, unpack", anchor: syntax/operators#arithmetic}
+- {symbol: "**", kind: operator, name: "double star, power, exponent, exponentiation", anchor: syntax/operators#arithmetic}
+- {symbol: "/", kind: operator, name: "slash, divide, true division", anchor: syntax/operators#arithmetic}
+- {symbol: "//", kind: operator, name: "double slash, floor division, integer division", anchor: syntax/operators#arithmetic}
+- {symbol: "%", kind: operator, name: "percent, modulo, remainder, modulus", anchor: syntax/operators#arithmetic}
+- {symbol: "@", kind: operator, name: "at sign, matrix multiplication, matmul", anchor: syntax/operators#matmul}
+- {symbol: "<<", kind: operator, name: "left shift, shift left, bit shift", anchor: syntax/operators#bitwise}
+- {symbol: ">>", kind: operator, name: "right shift, shift right, bit shift", anchor: syntax/operators#bitwise}
+- {symbol: "&", kind: operator, name: "ampersand, bitwise and, set intersection", anchor: syntax/operators#bitwise}
+- {symbol: "|", kind: operator, name: "pipe, vertical bar, bitwise or, set union, dict merge", anchor: syntax/operators#set-dict-operators}
+- {symbol: "^", kind: operator, name: "caret, bitwise xor, exclusive or, symmetric difference", anchor: syntax/operators#bitwise}
+- {symbol: "~", kind: operator, name: "tilde, bitwise not, invert, inverse", anchor: syntax/operators#unary}
+- {symbol: ":=", kind: operator, name: "walrus, assignment expression, named expression", anchor: syntax/operators#assignment-expression}
+- {symbol: "<", kind: operator, name: "less than, comparison", anchor: syntax/operators#comparison}
+- {symbol: ">", kind: operator, name: "greater than, comparison", anchor: syntax/operators#comparison}
+- {symbol: "<=", kind: operator, name: "less than or equal, comparison", anchor: syntax/operators#comparison}
+- {symbol: ">=", kind: operator, name: "greater than or equal, comparison", anchor: syntax/operators#comparison}
+- {symbol: "==", kind: operator, name: "equals, equal to, equality comparison", anchor: syntax/operators#comparison}
+- {symbol: "!=", kind: operator, name: "not equal, inequality comparison", anchor: syntax/operators#comparison}
+
+# --- Delimiters ---
+- {symbol: "(", kind: delimiter, name: "left parenthesis, open paren, group, call, tuple", anchor: syntax/operators#grouping}
+- {symbol: ")", kind: delimiter, name: "right parenthesis, close paren, group, call, tuple", anchor: syntax/operators#grouping}
+- {symbol: "[", kind: delimiter, name: "left bracket, open square bracket, list, index, subscript", anchor: syntax/indexing-and-slicing#indexing}
+- {symbol: "]", kind: delimiter, name: "right bracket, close square bracket, list, index, subscript", anchor: syntax/indexing-and-slicing#indexing}
+- {symbol: "{", kind: delimiter, name: "left brace, open curly bracket, dict, set display", anchor: syntax/comprehensions#dict-display}
+- {symbol: "}", kind: delimiter, name: "right brace, close curly bracket, dict, set display", anchor: syntax/comprehensions#dict-display}
+- {symbol: ",", kind: delimiter, name: "comma, tuple, separator", anchor: syntax/operators#grouping}
+- {symbol: ".", kind: delimiter, name: "dot, period, attribute access, member access", anchor: syntax/operators#primaries}
+
+# --- Pattern matching, exceptions, context managers ---
+- {symbol: "try", kind: keyword, name: "try statement, catch errors", anchor: syntax/exceptions#try-except}
+- {symbol: "except", kind: keyword, name: "except clause, catch exception, handler", anchor: syntax/exceptions#try-except}
+- {symbol: "finally", kind: keyword, name: "finally clause, clean-up", anchor: syntax/exceptions#finally}
+- {symbol: "raise", kind: keyword, name: "raise exception, throw error", anchor: syntax/exceptions#raise}
+- {symbol: "assert", kind: keyword, name: "assert statement, check condition", anchor: syntax/exceptions#assert}
+- {symbol: "with", kind: keyword, name: "with statement, context manager", anchor: syntax/context-managers#with}
+- {symbol: "as", kind: keyword, name: "as, alias; with as, except as, import as, match as (capture name)", anchor: syntax/context-managers#with-as}
+- {symbol: "match", kind: soft keyword, name: "match statement, pattern matching, switch", anchor: syntax/pattern-matching#match}
+- {symbol: "case", kind: soft keyword, name: "case clause, pattern matching", anchor: syntax/pattern-matching#match}
+- {symbol: "_", kind: soft keyword, name: "underscore, wildcard pattern, match anything", anchor: syntax/pattern-matching#wildcard}
+
+# --- Function calls, other function forms, decorators, generators, async ---
+- {symbol: "return", kind: keyword, name: "return statement, return value", anchor: syntax/functions-other#return}
+- {symbol: "global", kind: keyword, name: "global statement, global variable", anchor: syntax/functions-other#global}
+- {symbol: "nonlocal", kind: keyword, name: "nonlocal statement, enclosing variable", anchor: syntax/functions-other#nonlocal}
+- {symbol: "lambda", kind: keyword, name: "lambda expression, anonymous function", anchor: syntax/functions-other#lambda}
+- {symbol: "yield", kind: keyword, name: "yield statement, generator", anchor: syntax/generators#yield}
+- {symbol: "async", kind: keyword, name: "async def, asynchronous, coroutine", anchor: syntax/async#async-def}
+- {symbol: "await", kind: keyword, name: "await expression, coroutine", anchor: syntax/async#await}
+
+# --- Classes, special methods, imports, type hints ---
+- {symbol: "class", kind: keyword, name: "class definition, define class", anchor: syntax/classes#class}
+- {symbol: "import", kind: keyword, name: "import module, from import, lazy import", anchor: syntax/imports#import}
+- {symbol: "from", kind: keyword, name: "from import, raise from, yield from", anchor: syntax/imports#from-import}
+- {symbol: "lazy", kind: soft keyword, name: "lazy import, deferred import", anchor: syntax/imports#lazy-imports}
+- {symbol: "type", kind: soft keyword, name: "type statement, type alias", anchor: syntax/type-hints#type-statement}

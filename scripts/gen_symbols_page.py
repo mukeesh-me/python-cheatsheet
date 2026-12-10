@@ -1,4 +1,4 @@
-"""Generate docs/symbols.md from data/symbols.yaml (SPEC 9). Do not edit the output by hand."""
+"""Generate docs/symbols.md from data/symbols.yaml. Do not edit the output by hand."""
 
 from __future__ import annotations
 

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// "3.x+" badge for a feature added in Python 3.8 or later (SPEC 8.1, 11).
+// "3.x+" badge for a feature added in Python 3.8 or later.
 // Usage: <SinceBadge v="3.12" />
 defineProps<{ v: string }>()
 </script>

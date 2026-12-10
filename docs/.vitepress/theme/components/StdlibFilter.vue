@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Filter field for the standard library index (SPEC 7.4). It filters the table rows by
+// Filter field for the standard library index. It filters the table rows by
 // module name or purpose as the reader types. It runs in the browser only.
 import { onMounted, ref, watch } from 'vue'
 

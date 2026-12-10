@@ -1,20 +1,22 @@
-"""Generate docs/stdlib.md, the standard library index (SPEC 7.4). Do not edit the output by hand.
+"""Generate docs/stdlib.md, the standard library index. Do not edit the output by hand.
 
 Sources:
 * data/objects-3.15.inv         every py:module entry and its exact URL
-* data/modindex-3.15.json       deprecated and removed flags (from the official module index)
-* data/stdlib-categories.yaml   category, one-line purpose (original text), and platform
+* data/modindex-3.15.json       facts from the official docs: deprecated and removed flags, the
+                                official category, and platforms (scripts/update_vendored_data.py)
+* data/stdlib-categories.yaml   category and one-line purpose (original text)
 
 Format of stdlib-categories.yaml. Categories appear in the order of the official library index.
 
     Text Processing Services:
-      string: Common string constants and the Template and Formatter classes.
-      re: {purpose: Regular expressions., platform: null}
-    Unix Specific Services:
-      fcntl: {purpose: File and I/O control calls., platform: Unix}
+      string: Gives string constants and the Template and Formatter classes.
+      re: Finds and replaces text with regular expressions.
 
-Errors: a module with no category (gap with --allow-gaps), a module in the YAML that the
-inventory does not list.
+Gaps (fail without --allow-gaps): a module with no category, or no purpose.
+Errors (always fail): a module in the YAML that the inventory does not list, a module in two
+categories, a category that is not the official one for the module, or a purpose that breaks
+the writing rules (a banned word, or more than 20 words). The link of each row is the exact URL
+from objects.inv; update_vendored_data.py confirms that each anchor exists on the live page.
 """
 
 from __future__ import annotations
@@ -22,6 +24,7 @@ from __future__ import annotations
 import json
 
 from _common import DATA, DOCS, DOCS_BASE_URL, MODINDEX, PY_VERSION, Result, load_inventory, load_yaml, slugify
+from check_entries import BANNED, MAX_WORDS
 
 CATEGORIES = DATA / "stdlib-categories.yaml"
 OUTPUT = DOCS / "stdlib.md"
@@ -57,10 +60,13 @@ def build() -> tuple[Result, str]:
     for category, mods in raw.items():
         for name, value in (mods or {}).items():
             info = value if isinstance(value, dict) else {"purpose": value}
+            official = flags.get(name, {}).get("category")
             if name not in modules:
                 r.errors.append(f"stdlib-categories.yaml: {name!r} is not a py:module in the inventory")
             elif name in placed:
                 r.errors.append(f"stdlib-categories.yaml: {name!r} is in two categories")
+            elif official and official != category:
+                r.errors.append(f"stdlib-categories.yaml: {name!r} is in {category!r}; the official docs say {official!r}")
             else:
                 placed[name] = (category, info)
 
@@ -69,10 +75,15 @@ def build() -> tuple[Result, str]:
     for name in sorted(modules, key=str.lower):
         if name in placed:
             category, info = placed[name]
-            if not str(info.get("purpose") or "").strip():
+            purpose = str(info.get("purpose") or "").strip()
+            if not purpose:
                 r.gaps.append(f"module {name!r} has no purpose text")
             else:
                 r.covered += 1
+                if m := BANNED.search(purpose):
+                    r.errors.append(f"module {name!r}: the purpose uses the banned word {m.group()!r}")
+                if (words := len(purpose.split())) > MAX_WORDS:
+                    r.errors.append(f"module {name!r}: the purpose has {words} words; the maximum is {MAX_WORDS}")
         else:
             category, info = UNCATEGORIZED, {}
             r.gaps.append(f"module {name!r} has no category in stdlib-categories.yaml")
@@ -92,8 +103,8 @@ def build() -> tuple[Result, str]:
                 notes.append(f'<Badge type="danger" text="Removed in {flag["removed_in"]}" />')
             elif flag.get("deprecated"):
                 notes.append('<Badge type="warning" text="Deprecated" />')
-            if info.get("platform"):
-                notes.append(f'<Badge type="info" text="{_cell(str(info["platform"]))}" />')
+            for platform in flag.get("platforms", []):
+                notes.append(f'<Badge type="info" text="{_cell(platform)}" />')
             purpose = _cell(str(info.get("purpose") or ""))
             out.append(f"| [`{name}`]({url}) | {purpose} | {' '.join(notes)} |")
     return r, "\n".join(out) + "\n"

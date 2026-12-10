@@ -1,4 +1,4 @@
-"""Check that each rule of the 3.15 grammar maps to a page anchor (SPEC 10).
+"""Check that each rule of the 3.15 grammar maps to a page anchor.
 
 Source of truth: data/python-3.15.gram. Map: data/syntax-map.yaml.
 

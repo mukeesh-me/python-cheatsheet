@@ -1,4 +1,4 @@
-"""Run or compile every code snippet in docs/ with Python 3.15 (SPEC 8.3).
+"""Run or compile every code snippet in docs/ with Python 3.15.
 
 Fences:
 
@@ -9,7 +9,7 @@ Fences:
 
 Each snippet runs in a new process, in a new empty temporary directory, with a 5 second
 timeout, and with DeprecationWarning and SyntaxWarning as errors. Snippets cannot see
-each other. A block has at most 12 lines (SPEC 8.1).
+each other. A block has at most 12 lines.
 """
 
 from __future__ import annotations
@@ -20,7 +20,7 @@ import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 
-from _common import ROOT, CodeBlock, Result, all_pages, cli
+from _common import ROOT, CodeBlock, Result, all_pages, cli, is_selected
 
 TIMEOUT = 5
 MAX_LINES = 12
@@ -110,6 +110,8 @@ def run() -> Result:
         return r
     jobs: list[tuple[str, CodeBlock]] = []
     for page in all_pages().values():
+        if not is_selected(page.path):
+            continue
         rel = page.path.relative_to(ROOT)
         for block in page.blocks:
             where = f"{rel}:{block.line}"
@@ -128,4 +130,4 @@ def run() -> Result:
 
 
 if __name__ == "__main__":
-    cli(run, __doc__.splitlines()[0])
+    cli(run, __doc__.splitlines()[0], page_filter=True)

@@ -1,10 +1,390 @@
-# Module -> category, purpose, platform (SPEC 7.4). Read by scripts/gen_stdlib_index.py.
-# Categories in the order of https://docs.python.org/3.15/library/index.html.
-# Write each purpose as original text (SPEC 12.2). Filled in Phase 3.
+# Module -> category and one-line purpose. Read by scripts/gen_stdlib_index.py.
+# Categories are the chapters of https://docs.python.org/3.15/library/index.html, in that order.
+# gen_stdlib_index.py fails if a category here is not the official chapter of the module
+# (data/modindex-3.15.json, written by scripts/update_vendored_data.py).
+# Platforms and deprecated or removed flags also come from data/modindex-3.15.json.
 #
-# Example:
-# Text Processing Services:
-#   re: Regular expressions.
-# Unix Specific Services:
-#   fcntl: {purpose: File and I/O control calls., platform: Unix}
-{}
+# Each purpose is original text: third person, at most 20 words.
+# Purposes of removed modules use the past tense.
+
+Text Processing Services:
+  difflib: Compares sequences and shows the differences, for example as a unified diff.
+  re: Searches, matches, splits, and replaces text with regular expressions.
+  readline: Adds line editing and history to interactive input on the command line.
+  rlcompleter: Completes Python names and attributes with the Tab key in the interactive interpreter.
+  string: Gives string constants, the Template class, and the Formatter class.
+  string.templatelib: Gives the Template and Interpolation types that template string literals (t-strings) create.
+  stringprep: Prepares Unicode strings for internet protocols, as RFC 3454 specifies.
+  textwrap: Wraps, fills, indents, dedents, and shortens paragraphs of text.
+  unicodedata: Gives Unicode character properties, character names, and normalization forms.
+
+Binary Data Services:
+  codecs: Encodes and decodes data with registered codecs, and gives access to the codec registry.
+  encodings: Holds the standard codecs that `str.encode()` and `bytes.decode()` use.
+  encodings.idna: Converts internationalized domain names to and from ASCII (IDNA 2003).
+  encodings.mbcs: Encodes and decodes text with the active Windows ANSI code page.
+  encodings.utf_8_sig: Encodes and decodes UTF-8 with a byte order mark (BOM) at the start.
+  struct: Converts between Python values and packed binary data, as in C structs.
+
+Data Types:
+  array: Gives compact arrays of numbers that all have the same C type.
+  bisect: Finds positions in sorted lists and inserts items in order, with binary search.
+  calendar: Makes text and HTML calendars, and gives functions for calendar calculations.
+  collections: Gives the container types namedtuple, deque, Counter, defaultdict, OrderedDict, ChainMap, and UserDict.
+  collections.abc: Gives abstract base classes to test or build containers, iterators, and other protocols.
+  copy: Makes shallow and deep copies of objects.
+  datetime: Gives types for dates, times, time spans, and time zones.
+  enum: Gives base classes for enumerations, such as Enum, IntEnum, StrEnum, and Flag.
+  graphlib: Sorts the nodes of a graph in topological order.
+  heapq: Uses a list as a priority queue (a binary min-heap).
+  pprint: Prints data structures in a formatted layout that people can read.
+  reprlib: Makes short `repr()` strings for large or deeply nested objects.
+  types: Gives names for interpreter types, and helpers to create types at run time.
+  weakref: Makes weak references, which do not keep an object alive.
+  zoneinfo: Gives IANA time zone data for datetime objects.
+
+Numeric and Mathematical Modules:
+  cmath: Gives mathematical functions for complex numbers.
+  decimal: Does decimal arithmetic with exact decimal values and set precision and rounding.
+  fractions: Does exact arithmetic with rational numbers (the Fraction type).
+  math: Gives mathematical functions and constants for real numbers.
+  math.integer: Gives exact functions for integers, such as gcd, lcm, isqrt, comb, perm, and factorial.
+  numbers: Defines abstract base classes for the numeric tower (Number, Complex, Real, Rational, Integral).
+  random: Makes pseudo-random numbers and random choices. For security, use secrets.
+  statistics: Calculates statistics, such as mean, median, mode, variance, and correlation.
+
+Functional Programming Modules:
+  functools: Gives tools for functions, such as partial, reduce, cache, wraps, and singledispatch.
+  itertools: Gives fast building blocks for iterators, such as chain, product, groupby, and islice.
+  operator: Gives Python operators as functions, such as add, itemgetter, and attrgetter.
+
+File and Directory Access:
+  filecmp: Compares files and directories.
+  fnmatch: Matches file names against shell-style wildcard patterns.
+  glob: Finds path names that match shell-style wildcard patterns.
+  linecache: Reads lines from Python source files and keeps them in a cache.
+  os.path: Does common operations on path names that are strings.
+  pathlib: Gives path objects for file system paths, with methods for common file operations.
+  pathlib.types: Gives protocols for path-like objects that do not use the local file system.
+  shutil: Copies, moves, archives, and deletes files and directory trees.
+  stat: Gives constants and functions to read the results of `os.stat()`.
+  tempfile: Makes temporary files and directories.
+
+Data Persistence:
+  copyreg: Registers the functions that pickle uses for objects of a given type.
+  dbm: Gives one interface to the key-value database files of the dbm family.
+  dbm.dumb: Stores a dbm database in portable files, in pure Python. It is slow.
+  dbm.gnu: Gives the dbm interface on the GNU dbm (gdbm) library.
+  dbm.ndbm: Gives the dbm interface on the ndbm library.
+  dbm.sqlite3: Stores a dbm database in an SQLite file. It is the first choice of dbm.
+  marshal: Serializes Python values in the internal format of .pyc files. Not for general data.
+  pickle: Serializes and deserializes Python objects. Do not unpickle data that you do not trust.
+  shelve: Stores Python objects in a persistent file that acts like a dictionary.
+  sqlite3: Uses SQLite databases through the DB-API 2.0 interface.
+
+Data Compression and Archiving:
+  bz2: Compresses and decompresses data and files in bzip2 format.
+  compression: Groups the compression modules (bz2, gzip, lzma, zlib, zstd) in one package.
+  compression.zstd: Compresses and decompresses data and files in Zstandard format.
+  gzip: Reads and writes gzip-compressed files.
+  lzma: Compresses and decompresses data and files with LZMA (xz format).
+  tarfile: Reads and writes tar archives, with optional compression.
+  zipfile: Reads, writes, and appends to ZIP archives.
+  zlib: Compresses and decompresses data in zlib, deflate, and gzip formats.
+
+File Formats:
+  configparser: Reads and writes configuration files in INI format.
+  csv: Reads and writes CSV (comma-separated values) files.
+  netrc: Reads .netrc files, which store login data for hosts.
+  plistlib: Reads and writes Apple property list (.plist) files.
+  tomllib: Reads TOML files. It cannot write them.
+
+Cryptographic Services:
+  hashlib: Calculates secure hashes and message digests, such as SHA-256 and BLAKE2.
+  hmac: Calculates keyed hashes (HMAC) to check message authenticity.
+  secrets: Makes random numbers and tokens for security, such as passwords and keys.
+
+Generic Operating System Services:
+  ctypes: Calls functions in C shared libraries and uses C data types from Python.
+  ctypes.wintypes: Gives Windows data types for ctypes.
+  errno: Gives the standard error number names, such as ENOENT.
+  io: Gives the core classes for text, binary, and raw streams.
+  logging: Records log messages from programs and libraries with loggers, handlers, and formatters.
+  logging.config: Configures logging from a dictionary or a file.
+  logging.handlers: Gives more log handlers, such as rotating files, sockets, queues, and email.
+  os: Uses operating system features, such as files, processes, and environment variables.
+  platform: Gives data about the platform, such as the operating system and the hardware.
+  time: Gives functions for time values, clocks, sleeping, and time conversions.
+
+Command-line interface libraries:
+  argparse: Parses command-line arguments and options, and makes help and usage messages.
+  cmd: Gives a base class for line-oriented command interpreters.
+  curses: Controls text terminals for full-screen character interfaces.
+  curses.ascii: Gives constants and test functions for ASCII characters.
+  curses.panel: Adds a stack of panels (windows with depth) to curses.
+  curses.textpad: Gives a text input widget for curses windows.
+  fileinput: Reads lines from many files or from standard input in one loop.
+  getpass: Reads a password without echo, and gets the login name.
+  optparse: Parses command-line options in a declarative style. It is older than argparse.
+
+Concurrent Execution:
+  _thread: Gives low-level threads and locks. Use threading instead.
+  concurrent.futures: Runs callables in thread, process, or interpreter pools, and gives futures for their results.
+  concurrent.interpreters: Runs code in many interpreters in one process, each with its own GIL.
+  contextvars: Gives context variables, which hold a separate value for each context, such as each asyncio task.
+  multiprocessing: Runs code in parallel in separate processes, with an API like threading.
+  multiprocessing.connection: Sends objects between processes through connections, listeners, and clients.
+  multiprocessing.dummy: Gives the multiprocessing API with threads instead of processes.
+  multiprocessing.managers: Shares objects between processes through a manager server process.
+  multiprocessing.pool: Runs tasks in a pool of worker processes.
+  multiprocessing.shared_memory: Shares blocks of memory directly between processes.
+  multiprocessing.sharedctypes: Puts ctypes objects in shared memory for child processes.
+  queue: Gives thread-safe FIFO, LIFO, and priority queues.
+  sched: Runs events at given times (a general-purpose event scheduler).
+  subprocess: Starts new processes, connects to their input and output, and gets their return codes.
+  threading: Runs code in threads, and gives locks, events, conditions, and other synchronization tools.
+
+Networking and Interprocess Communication:
+  asyncio: Runs concurrent code with async and await, an event loop, tasks, and asynchronous I/O.
+  mmap: Maps files into memory, so that you can use them like a mutable bytes object.
+  select: Waits for I/O on sockets and files with select, poll, epoll, or kqueue.
+  selectors: Gives high-level, efficient I/O multiplexing on top of select.
+  signal: Sets handlers for asynchronous signals, such as SIGINT.
+  socket: Gives the low-level BSD socket interface for network communication.
+  ssl: Adds TLS encryption and certificate checks to sockets.
+
+Internet Data Handling:
+  base64: Encodes and decodes binary data as Base64, Base32, Base16, Base85, or Ascii85 text.
+  binascii: Converts between binary data and ASCII encodings, such as hex and Base64, at a low level.
+  email: Parses, makes, and changes email messages and MIME documents.
+  email.charset: Gives character set data for email headers and bodies.
+  email.contentmanager: Gets and sets the content of messages with content manager objects.
+  email.encoders: Encodes MIME message payloads for transport (legacy API).
+  email.errors: Defines the exception and defect classes of the email package.
+  email.generator: Converts message objects to text or bytes for sending or storage.
+  email.header: Encodes and decodes non-ASCII email headers (legacy API).
+  email.headerregistry: Gives header classes that parse and format email headers.
+  email.iterators: Iterates over the parts and lines of a message tree.
+  email.message: Defines the EmailMessage class, which represents one email message.
+  email.mime: Builds MIME messages from scratch with MIME classes (legacy API).
+  email.mime.application: Gives MIMEApplication for application data parts.
+  email.mime.audio: Gives MIMEAudio for audio parts.
+  email.mime.base: Gives MIMEBase, the base class of the MIME classes.
+  email.mime.image: Gives MIMEImage for image parts.
+  email.mime.message: Gives MIMEMessage for a message that is a part of another message.
+  email.mime.multipart: Gives MIMEMultipart for messages with many parts.
+  email.mime.nonmultipart: Gives MIMENonMultipart, the base class for single-part MIME types.
+  email.mime.text: Gives MIMEText for text parts.
+  email.parser: Parses text or bytes into email message objects.
+  email.policy: Defines policy objects that control how the email package parses and generates messages.
+  email.utils: Gives helper functions for email addresses, dates, and headers.
+  json: Encodes Python objects as JSON text, and decodes JSON text.
+  json.tool: Checks and pretty-prints JSON from the command line.
+  mailbox: Reads and changes mailboxes in mbox, Maildir, MH, Babyl, and MMDF formats.
+  mimetypes: Maps file names and URLs to MIME types, and MIME types to file extensions.
+  quopri: Encodes and decodes MIME quoted-printable data.
+
+Structured Markup Processing Tools:
+  html: Escapes and unescapes HTML special characters.
+  html.entities: Gives tables of HTML named character references.
+  html.parser: Parses HTML and XHTML with an event-based parser class.
+  xml: Holds the XML modules, and checks if strings are valid XML names and text.
+  xml.dom: Gives the W3C Document Object Model (DOM) API for XML.
+  xml.dom.minidom: Parses XML into a minimal DOM implementation.
+  xml.dom.pulldom: Builds partial DOM trees from a stream of SAX events.
+  xml.etree.ElementInclude: Processes XInclude directives in ElementTree documents.
+  xml.etree.ElementTree: Parses, makes, changes, and writes XML as trees of elements.
+  xml.parsers.expat: Parses XML fast with the Expat parser, without validation.
+  xml.parsers.expat.errors: Gives the error constants of the Expat parser.
+  xml.parsers.expat.model: Gives constants for element content models in Expat.
+  xml.sax: Parses XML with the event-driven SAX2 API.
+  xml.sax.handler: Gives base classes for SAX event handlers.
+  xml.sax.saxutils: Gives helpers for SAX, such as escape functions and XMLGenerator.
+  xml.sax.xmlreader: Defines the interface of SAX parsers (XMLReader).
+
+Internet Protocols and Support:
+  ftplib: Gives an FTP client.
+  http: Gives HTTP status codes and methods as enums, and holds the HTTP modules.
+  http.client: Gives a low-level HTTP and HTTPS client.
+  http.cookiejar: Stores and sends HTTP cookies for HTTP clients.
+  http.cookies: Reads and writes HTTP cookie headers on the server side.
+  http.server: Gives basic HTTP servers. Do not use them in production.
+  imaplib: Gives an IMAP4 client to read email on a server.
+  ipaddress: Makes and compares IPv4 and IPv6 addresses and networks.
+  poplib: Gives a POP3 client to download email.
+  smtplib: Sends email with an SMTP client.
+  socketserver: Gives a framework for network servers (TCP, UDP, and Unix sockets).
+  urllib: Holds the modules that parse, open, and read URLs.
+  urllib.error: Defines the exceptions that urllib.request raises.
+  urllib.parse: Splits, joins, quotes, and encodes URLs and query strings.
+  urllib.request: Opens URLs (mostly HTTP) with authentication, redirects, and cookies.
+  urllib.response: Defines the response classes that urllib.request uses.
+  urllib.robotparser: Reads robots.txt files and tells if a crawler can fetch a URL.
+  uuid: Makes UUID objects, such as random (version 4) and time-based UUIDs.
+  webbrowser: Opens a URL in a web browser.
+  wsgiref: Gives a reference implementation and tools for WSGI (Web Server Gateway Interface).
+  wsgiref.handlers: Gives base classes to run WSGI applications on servers and gateways.
+  wsgiref.headers: Gives a mapping-like class for WSGI response headers.
+  wsgiref.simple_server: Runs a basic WSGI HTTP server for tests.
+  wsgiref.types: Gives types for static type checking of WSGI code.
+  wsgiref.util: Gives helpers for WSGI environments.
+  wsgiref.validate: Checks that WSGI applications and servers follow the specification.
+  xmlrpc: Holds the XML-RPC client and server modules.
+  xmlrpc.client: Calls remote procedures over XML-RPC.
+  xmlrpc.server: Gives basic XML-RPC servers.
+
+Multimedia Services:
+  colorsys: Converts colors between the RGB, YIQ, HLS, and HSV systems.
+  wave: Reads and writes WAV audio files.
+
+Internationalization:
+  gettext: Translates messages for multilingual programs with GNU gettext catalogs.
+  locale: Uses locale settings for number, date, and currency formats.
+
+Graphical user interfaces with Tk:
+  _tkinter: Gives the low-level C interface to Tcl/Tk. Use tkinter instead.
+  idlelib: Holds the code of IDLE, the Python editor and shell.
+  tkinter: Makes desktop graphical user interfaces with Tcl/Tk.
+  tkinter.colorchooser: Shows a dialog to select a color.
+  tkinter.commondialog: Gives the base class for the tkinter standard dialogs.
+  tkinter.dialog: Shows a basic modal dialog with a message and buttons.
+  tkinter.dnd: Gives drag-and-drop support inside one application (experimental).
+  tkinter.filedialog: Shows dialogs to open and save files.
+  tkinter.font: Makes and examines fonts for tkinter widgets.
+  tkinter.messagebox: Shows message boxes for information, warnings, and questions.
+  tkinter.scrolledtext: Gives a text widget with a vertical scroll bar.
+  tkinter.simpledialog: Shows dialogs that ask for a string, an integer, or a float.
+  tkinter.ttk: Gives themed Tk widgets.
+  turtle: Draws graphics with a turtle that moves on a canvas.
+  turtledemo: Runs demo scripts for the turtle module.
+
+Development Tools:
+  doctest: Runs the examples in docstrings as tests.
+  pydoc: Shows documentation for modules, classes, and functions in the terminal or a browser.
+  test: Holds the regression tests of Python. For internal use only.
+  test.regrtest: Runs the Python regression test suite.
+  test.support: Gives helpers for the Python test suite.
+  test.support.bytecode_helper: Gives helpers to test bytecode generation.
+  test.support.import_helper: Gives helpers for tests that import modules.
+  test.support.os_helper: Gives helpers for tests that use the file system and the OS.
+  test.support.script_helper: Gives helpers for tests that run Python in a subprocess.
+  test.support.socket_helper: Gives helpers for socket tests.
+  test.support.threading_helper: Gives helpers for threading tests.
+  test.support.warnings_helper: Gives helpers for warnings tests.
+  typing: Gives names and tools for type hints, such as Any, Protocol, TypedDict, and overload.
+  unittest: Writes and runs unit tests with test cases, test suites, and a test runner.
+  unittest.mock: Replaces parts of a system with mock objects in tests.
+
+Debugging and profiling:
+  bdb: Gives the base debugger framework that pdb uses.
+  faulthandler: Prints Python tracebacks after a crash, a timeout, or a signal.
+  pdb: Debugs Python programs interactively, with breakpoints and step-by-step execution.
+  profiling: Groups the Python profilers (statistical sampling and deterministic tracing).
+  profiling.sampling: Profiles programs with a statistical sampler (Tachyon), also when they already run.
+  profiling.tracing: Profiles each function call (deterministic profiler). The old name cProfile also works.
+  pstats: Reads, sorts, and prints profiler statistics.
+  timeit: Measures the execution time of small code snippets.
+  trace: Traces statement execution and reports line coverage.
+  tracemalloc: Traces memory allocations and shows where the memory goes.
+
+Software Packaging and Distribution:
+  ensurepip: Installs pip into a Python installation or a virtual environment.
+  venv: Makes virtual environments.
+  zipapp: Makes executable Python ZIP applications (.pyz files).
+
+Python Runtime Services:
+  __future__: Turns on language features of a future version in one module.
+  __main__: Names the top-level code environment, where the program starts.
+  abc: Defines abstract base classes and abstract methods.
+  annotationlib: Reads and evaluates annotations in different formats.
+  atexit: Registers functions that run when the interpreter exits.
+  builtins: Gives direct access to all built-in names.
+  contextlib: Gives tools for context managers, such as contextmanager, suppress, and ExitStack.
+  dataclasses: Generates `__init__()`, `__repr__()`, and other special methods for classes with fields.
+  gc: Controls the garbage collector and examines the objects that it tracks.
+  inspect: Examines live objects, such as modules, classes, functions, frames, and signatures.
+  site: Sets up module search paths at startup, including site-packages.
+  sitecustomize: Holds local site customizations. If it exists, site imports it at startup.
+  sys: Gives interpreter variables and functions, such as argv, path, and exit.
+  sys.monitoring: Gives low-overhead events for tools, such as debuggers, profilers, and coverage tools.
+  sysconfig: Gives Python configuration data, such as installation paths and build variables.
+  traceback: Extracts, formats, and prints stack traces and exceptions.
+  usercustomize: Holds user customizations. If it exists, site imports it at startup.
+  warnings: Issues warnings and controls which warnings show.
+
+Custom Python Interpreters:
+  code: Builds interactive Python consoles (read-eval-print loops).
+  codeop: Compiles Python code and tells if a statement is complete.
+
+Importing Modules:
+  importlib: Imports modules by name, and gives the implementation of the import system.
+  importlib.abc: Defines abstract base classes for importers, finders, and loaders.
+  importlib.machinery: Gives the finders and loaders that the import system uses.
+  importlib.metadata: Reads metadata of installed packages, such as versions and entry points.
+  importlib.resources: Reads data files that are inside packages.
+  importlib.resources.abc: Defines abstract base classes for package resource readers.
+  importlib.util: Gives helpers for importers, such as `find_spec()` and `module_from_spec()`.
+  modulefinder: Finds the modules that a script imports.
+  pkgutil: Gives helpers for packages, such as iteration over the modules of a package.
+  runpy: Runs modules and scripts as `__main__`, without a normal import.
+  zipimport: Imports modules from ZIP archives.
+
+Python Language Services:
+  ast: Parses Python source into an abstract syntax tree, and works with the tree.
+  compileall: Compiles many Python source files to bytecode.
+  dis: Disassembles bytecode to show the instructions.
+  keyword: Lists the keywords and soft keywords of Python.
+  pickletools: Analyzes and optimizes pickle data.
+  py_compile: Compiles one Python source file to a bytecode file.
+  pyclbr: Lists the classes and functions of a module without an import.
+  symtable: Shows the symbol tables that the compiler makes.
+  tabnanny: Finds ambiguous indentation in Python source files.
+  token: Gives the constants for the token types of the Python tokenizer.
+  tokenize: Splits Python source code into tokens.
+
+MS Windows Specific Services:
+  msvcrt: Gives Windows C runtime functions, such as console keyboard input and file locking.
+  winreg: Reads and writes the Windows registry.
+  winsound: Plays sounds on Windows.
+
+Unix-specific services:
+  fcntl: Controls files and I/O with the `fcntl()` and `ioctl()` system calls, and locks files.
+  grp: Reads the Unix group database.
+  posix: Gives the POSIX system calls. Use os instead.
+  pty: Starts processes on a pseudo-terminal.
+  pwd: Reads the Unix password (user account) database.
+  resource: Measures and limits the system resources that a process uses.
+  shlex: Splits and quotes strings with shell-like syntax.
+  syslog: Sends messages to the Unix system logger.
+  termios: Controls terminal I/O settings (POSIX tty control).
+  tty: Sets a terminal to raw or cbreak mode.
+
+Superseded modules:
+  getopt: Parses command-line options in the style of the C `getopt()` function. Prefer argparse or optparse.
+  profile: Profiles programs in pure Python, which is slow. Use profiling.tracing instead.
+
+Removed Modules:
+  aifc: Read and wrote AIFF and AIFF-C audio files.
+  asynchat: Handled commands and responses on asynchronous sockets. Use asyncio.
+  asyncore: Gave a loop for asynchronous socket handlers. Use asyncio.
+  audioop: Did operations on raw audio fragments.
+  cgi: Supported CGI scripts and parsed form data.
+  cgitb: Showed detailed tracebacks for CGI scripts.
+  chunk: Read IFF chunked data.
+  crypt: Hashed Unix passwords. Use hashlib.
+  distutils: Built and installed Python packages.
+  imghdr: Found the type of an image file.
+  imp: Gave access to the internals of import. Use importlib.
+  mailcap: Read mailcap files.
+  msilib: Made Microsoft Installer (.msi) files.
+  nis: Used Sun NIS (Yellow Pages).
+  nntplib: Gave an NNTP (Usenet news) client.
+  ossaudiodev: Used OSS audio devices.
+  pipes: Built shell pipelines. Use subprocess.
+  smtpd: Gave an SMTP server.
+  sndhdr: Found the type of a sound file.
+  spwd: Read the Unix shadow password database.
+  sunau: Read and wrote Sun AU audio files.
+  telnetlib: Gave a Telnet client.
+  uu: Encoded and decoded uuencode data.
+  xdrlib: Encoded and decoded XDR (External Data Representation) data.

@@ -1,4 +1,4 @@
-"""Check that each public method and attribute of the core types has an entry (SPEC 7.2, 10).
+"""Check that each public method and attribute of the core types has an entry.
 
 Source of truth: dir() of each type on Python 3.15. "Public" means the name does not start
 with "_". For a subclass (bool), names inherited from the base class (int) are not required
@@ -7,8 +7,10 @@ again, because the base class entry covers them.
 How a name counts as covered: on the type's page, a heading or the first cell of a table row
 starts with a code span of the form `T.name` or `T.name(...)`. Example: `str.split(sep=None)`.
 
-For frozenset, an entry for `set.name` also covers `frozenset.name` when the page states it
-(the two types share one page). Names that only frozenset has still need their own entry.
+Some types share a page with a close relative (SHARED): an entry for `set.name` also covers
+`frozenset.name`, `dict.name` covers `frozendict.name`, and `bytes.name` covers
+`bytearray.name`, when the page states it. Names that only the second type has still need
+their own entry, for example `bytearray.append`.
 """
 
 from __future__ import annotations
@@ -17,7 +19,7 @@ import re
 
 from _common import Result, all_pages, cli
 
-# type -> page (SPEC 7.2)
+# type -> page
 TYPES: dict[type, str] = {
     int: "types/numbers",
     float: "types/numbers",
@@ -27,6 +29,7 @@ TYPES: dict[type, str] = {
     list: "types/list",
     tuple: "types/tuple",
     dict: "types/dict",
+    frozendict: "types/dict",  # new in 3.15 (PEP 814)
     set: "types/set",
     frozenset: "types/set",
     range: "types/range",
@@ -34,7 +37,8 @@ TYPES: dict[type, str] = {
     bytearray: "types/bytes",
     memoryview: "types/bytes",
 }
-SHARED = {frozenset: set}  # entries for the value type also cover the key type
+# type -> the type whose entries also cover it (only for names that both types have)
+SHARED = {frozenset: set, frozendict: dict, bytearray: bytes}
 
 
 def public_names(t: type) -> list[str]:
@@ -61,7 +65,7 @@ def run() -> Result:
             continue
         found = covered_names(pages[page].text, t.__name__)
         if t in SHARED:
-            found |= covered_names(pages[page].text, SHARED[t].__name__) & set(dir(SHARED[t]))
+            found |= covered_names(pages[page].text, SHARED[t].__name__) & set(dir(t))
         for n in names:
             if n in found:
                 r.covered += 1

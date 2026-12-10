@@ -1,4 +1,4 @@
-// Copy handler for pycon blocks (SPEC 8.4).
+// Copy handler for pycon blocks.
 //
 // VitePress copies the text of a code block as it is. For a pycon block, the reader wants
 // code that runs: no ">>> " and "... " prompts and no output lines. This handler listens in

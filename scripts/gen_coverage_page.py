@@ -1,7 +1,7 @@
-"""Run every check and write docs/coverage.md (SPEC 10). Do not edit the output by hand.
+"""Run every check and write docs/coverage.md. Do not edit the output by hand.
 
 The page shows the result of each check as a percentage, the number of
-<!-- VERIFY --> marks (SPEC 15.6), and the date of the run.
+<!-- VERIFY --> marks, and the date of the run.
 
 This script always writes the page. Use the individual check scripts to fail a build.
 """
@@ -63,7 +63,7 @@ def main() -> None:
         "",
         f"Unverified statements (VERIFY marks in pages): **{verify}**",
         "",
-        "A phase is complete when its checks show 100% with no errors (SPEC 14).",
+        "Each check must show 100% with no errors.",
         "",
     ]
     OUTPUT.write_text("\n".join(lines), encoding="utf-8")

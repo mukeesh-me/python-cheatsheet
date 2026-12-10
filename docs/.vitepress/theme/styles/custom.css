@@ -1,8 +1,4 @@
-/* Compact spacing for dense lookup pages (SPEC 4.2). No animations, no gradients. */
-
-:root {
-  --vp-layout-max-width: 1600px;
-}
+/* Compact spacing for dense lookup pages. No animations, no gradients. */
 
 /* No transitions or animations anywhere. */
 *,
@@ -64,6 +60,11 @@
 
 .vp-doc div[class*='language-'] code {
   font-size: 13.5px;
+}
+
+/* The language label ("pycon") is text: give it AA contrast in both themes (WCAG 1.4.3). */
+.vp-doc div[class*='language-'] > span.lang {
+  color: var(--vp-c-text-2);
 }
 
 /* Sidebar: denser items. */

@@ -7,16 +7,24 @@ import PageGrid from './components/PageGrid.vue'
 import SinceBadge from './components/SinceBadge.vue'
 import StdlibFilter from './components/StdlibFilter.vue'
 import { installPyconCopyHandler } from './copy-handler'
+import { installPageKeys } from './page-keys'
 import './styles/custom.css'
 
 export default {
   extends: DefaultTheme,
   Layout: () => h(DefaultTheme.Layout, null, { 'not-found': () => h(NotFound) }),
-  enhanceApp({ app }) {
+  enhanceApp({ app, router, siteData }) {
     app.component('DocLink', DocLink)
     app.component('SinceBadge', SinceBadge)
     app.component('PageGrid', PageGrid)
     app.component('StdlibFilter', StdlibFilter)
-    if (inBrowser) installPyconCopyHandler()
+    if (inBrowser) {
+      installPyconCopyHandler()
+      installPageKeys({
+        base: () => siteData.value.base,
+        sidebar: () => siteData.value.themeConfig.sidebar ?? [],
+        go: (href) => router.go(href),
+      })
+    }
   },
 } satisfies Theme

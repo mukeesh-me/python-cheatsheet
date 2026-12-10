@@ -12,327 +12,477 @@ Each documented module of the Python 3.15 standard library, with a link to its o
 <StdlibFilter />
 
 
-## Uncategorized {#uncategorized}
+## Text Processing Services {#text-processing-services}
 
 | Module | Purpose | Notes |
 |---|---|---|
-| [`__future__`](https://docs.python.org/3.15/library/__future__.html#module-__future__) |  |  |
-| [`__main__`](https://docs.python.org/3.15/library/__main__.html#module-__main__) |  |  |
-| [`_thread`](https://docs.python.org/3.15/library/_thread.html#module-_thread) |  |  |
-| [`_tkinter`](https://docs.python.org/3.15/library/tkinter.html#module-_tkinter) |  |  |
-| [`abc`](https://docs.python.org/3.15/library/abc.html#module-abc) |  |  |
-| [`aifc`](https://docs.python.org/3.15/library/aifc.html#module-aifc) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`annotationlib`](https://docs.python.org/3.15/library/annotationlib.html#module-annotationlib) |  |  |
-| [`argparse`](https://docs.python.org/3.15/library/argparse.html#module-argparse) |  |  |
-| [`array`](https://docs.python.org/3.15/library/array.html#module-array) |  |  |
-| [`ast`](https://docs.python.org/3.15/library/ast.html#module-ast) |  |  |
-| [`asynchat`](https://docs.python.org/3.15/library/asynchat.html#module-asynchat) |  | <Badge type="danger" text="Removed in 3.12" /> |
-| [`asyncio`](https://docs.python.org/3.15/library/asyncio.html#module-asyncio) |  |  |
-| [`asyncore`](https://docs.python.org/3.15/library/asyncore.html#module-asyncore) |  | <Badge type="danger" text="Removed in 3.12" /> |
-| [`atexit`](https://docs.python.org/3.15/library/atexit.html#module-atexit) |  |  |
-| [`audioop`](https://docs.python.org/3.15/library/audioop.html#module-audioop) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`base64`](https://docs.python.org/3.15/library/base64.html#module-base64) |  |  |
-| [`bdb`](https://docs.python.org/3.15/library/bdb.html#module-bdb) |  |  |
-| [`binascii`](https://docs.python.org/3.15/library/binascii.html#module-binascii) |  |  |
-| [`bisect`](https://docs.python.org/3.15/library/bisect.html#module-bisect) |  |  |
-| [`builtins`](https://docs.python.org/3.15/library/builtins.html#module-builtins) |  |  |
-| [`bz2`](https://docs.python.org/3.15/library/bz2.html#module-bz2) |  |  |
-| [`calendar`](https://docs.python.org/3.15/library/calendar.html#module-calendar) |  |  |
-| [`cgi`](https://docs.python.org/3.15/library/cgi.html#module-cgi) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`cgitb`](https://docs.python.org/3.15/library/cgitb.html#module-cgitb) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`chunk`](https://docs.python.org/3.15/library/chunk.html#module-chunk) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`cmath`](https://docs.python.org/3.15/library/cmath.html#module-cmath) |  |  |
-| [`cmd`](https://docs.python.org/3.15/library/cmd.html#module-cmd) |  |  |
-| [`code`](https://docs.python.org/3.15/library/code.html#module-code) |  |  |
-| [`codecs`](https://docs.python.org/3.15/library/codecs.html#module-codecs) |  |  |
-| [`codeop`](https://docs.python.org/3.15/library/codeop.html#module-codeop) |  |  |
-| [`collections`](https://docs.python.org/3.15/library/collections.html#module-collections) |  |  |
-| [`collections.abc`](https://docs.python.org/3.15/library/collections.abc.html#module-collections.abc) |  |  |
-| [`colorsys`](https://docs.python.org/3.15/library/colorsys.html#module-colorsys) |  |  |
-| [`compileall`](https://docs.python.org/3.15/library/compileall.html#module-compileall) |  |  |
-| [`compression`](https://docs.python.org/3.15/library/compression.html#module-compression) |  |  |
-| [`compression.zstd`](https://docs.python.org/3.15/library/compression.zstd.html#module-compression.zstd) |  |  |
-| [`concurrent.futures`](https://docs.python.org/3.15/library/concurrent.futures.html#module-concurrent.futures) |  |  |
-| [`concurrent.interpreters`](https://docs.python.org/3.15/library/concurrent.interpreters.html#module-concurrent.interpreters) |  |  |
-| [`configparser`](https://docs.python.org/3.15/library/configparser.html#module-configparser) |  |  |
-| [`contextlib`](https://docs.python.org/3.15/library/contextlib.html#module-contextlib) |  |  |
-| [`contextvars`](https://docs.python.org/3.15/library/contextvars.html#module-contextvars) |  |  |
-| [`copy`](https://docs.python.org/3.15/library/copy.html#module-copy) |  |  |
-| [`copyreg`](https://docs.python.org/3.15/library/copyreg.html#module-copyreg) |  |  |
-| [`crypt`](https://docs.python.org/3.15/library/crypt.html#module-crypt) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`csv`](https://docs.python.org/3.15/library/csv.html#module-csv) |  |  |
-| [`ctypes`](https://docs.python.org/3.15/library/ctypes.html#module-ctypes) |  |  |
-| [`ctypes.wintypes`](https://docs.python.org/3.15/library/ctypes.html#module-ctypes.wintypes) |  |  |
-| [`curses`](https://docs.python.org/3.15/library/curses.html#module-curses) |  |  |
-| [`curses.ascii`](https://docs.python.org/3.15/library/curses.ascii.html#module-curses.ascii) |  |  |
-| [`curses.panel`](https://docs.python.org/3.15/library/curses.panel.html#module-curses.panel) |  |  |
-| [`curses.textpad`](https://docs.python.org/3.15/library/curses.html#module-curses.textpad) |  |  |
-| [`dataclasses`](https://docs.python.org/3.15/library/dataclasses.html#module-dataclasses) |  |  |
-| [`datetime`](https://docs.python.org/3.15/library/datetime.html#module-datetime) |  |  |
-| [`dbm`](https://docs.python.org/3.15/library/dbm.html#module-dbm) |  |  |
-| [`dbm.dumb`](https://docs.python.org/3.15/library/dbm.html#module-dbm.dumb) |  |  |
-| [`dbm.gnu`](https://docs.python.org/3.15/library/dbm.html#module-dbm.gnu) |  |  |
-| [`dbm.ndbm`](https://docs.python.org/3.15/library/dbm.html#module-dbm.ndbm) |  |  |
-| [`dbm.sqlite3`](https://docs.python.org/3.15/library/dbm.html#module-dbm.sqlite3) |  |  |
-| [`decimal`](https://docs.python.org/3.15/library/decimal.html#module-decimal) |  |  |
-| [`difflib`](https://docs.python.org/3.15/library/difflib.html#module-difflib) |  |  |
-| [`dis`](https://docs.python.org/3.15/library/dis.html#module-dis) |  |  |
-| [`distutils`](https://docs.python.org/3.15/library/distutils.html#module-distutils) |  | <Badge type="danger" text="Removed in 3.12" /> |
-| [`doctest`](https://docs.python.org/3.15/library/doctest.html#module-doctest) |  |  |
-| [`email`](https://docs.python.org/3.15/library/email.html#module-email) |  |  |
-| [`email.charset`](https://docs.python.org/3.15/library/email.charset.html#module-email.charset) |  |  |
-| [`email.contentmanager`](https://docs.python.org/3.15/library/email.contentmanager.html#module-email.contentmanager) |  |  |
-| [`email.encoders`](https://docs.python.org/3.15/library/email.encoders.html#module-email.encoders) |  |  |
-| [`email.errors`](https://docs.python.org/3.15/library/email.errors.html#module-email.errors) |  |  |
-| [`email.generator`](https://docs.python.org/3.15/library/email.generator.html#module-email.generator) |  |  |
-| [`email.header`](https://docs.python.org/3.15/library/email.header.html#module-email.header) |  |  |
-| [`email.headerregistry`](https://docs.python.org/3.15/library/email.headerregistry.html#module-email.headerregistry) |  |  |
-| [`email.iterators`](https://docs.python.org/3.15/library/email.iterators.html#module-email.iterators) |  |  |
-| [`email.message`](https://docs.python.org/3.15/library/email.message.html#module-email.message) |  |  |
-| [`email.mime`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime) |  |  |
-| [`email.mime.application`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.application) |  |  |
-| [`email.mime.audio`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.audio) |  |  |
-| [`email.mime.base`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.base) |  |  |
-| [`email.mime.image`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.image) |  |  |
-| [`email.mime.message`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.message) |  |  |
-| [`email.mime.multipart`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.multipart) |  |  |
-| [`email.mime.nonmultipart`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.nonmultipart) |  |  |
-| [`email.mime.text`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.text) |  |  |
-| [`email.parser`](https://docs.python.org/3.15/library/email.parser.html#module-email.parser) |  |  |
-| [`email.policy`](https://docs.python.org/3.15/library/email.policy.html#module-email.policy) |  |  |
-| [`email.utils`](https://docs.python.org/3.15/library/email.utils.html#module-email.utils) |  |  |
-| [`encodings`](https://docs.python.org/3.15/library/codecs.html#module-encodings) |  |  |
-| [`encodings.idna`](https://docs.python.org/3.15/library/codecs.html#module-encodings.idna) |  |  |
-| [`encodings.mbcs`](https://docs.python.org/3.15/library/codecs.html#module-encodings.mbcs) |  |  |
-| [`encodings.utf_8_sig`](https://docs.python.org/3.15/library/codecs.html#module-encodings.utf_8_sig) |  |  |
-| [`ensurepip`](https://docs.python.org/3.15/library/ensurepip.html#module-ensurepip) |  |  |
-| [`enum`](https://docs.python.org/3.15/library/enum.html#module-enum) |  |  |
-| [`errno`](https://docs.python.org/3.15/library/errno.html#module-errno) |  |  |
-| [`faulthandler`](https://docs.python.org/3.15/library/faulthandler.html#module-faulthandler) |  |  |
-| [`fcntl`](https://docs.python.org/3.15/library/fcntl.html#module-fcntl) |  |  |
-| [`filecmp`](https://docs.python.org/3.15/library/filecmp.html#module-filecmp) |  |  |
-| [`fileinput`](https://docs.python.org/3.15/library/fileinput.html#module-fileinput) |  |  |
-| [`fnmatch`](https://docs.python.org/3.15/library/fnmatch.html#module-fnmatch) |  |  |
-| [`fractions`](https://docs.python.org/3.15/library/fractions.html#module-fractions) |  |  |
-| [`ftplib`](https://docs.python.org/3.15/library/ftplib.html#module-ftplib) |  |  |
-| [`functools`](https://docs.python.org/3.15/library/functools.html#module-functools) |  |  |
-| [`gc`](https://docs.python.org/3.15/library/gc.html#module-gc) |  |  |
-| [`getopt`](https://docs.python.org/3.15/library/getopt.html#module-getopt) |  |  |
-| [`getpass`](https://docs.python.org/3.15/library/getpass.html#module-getpass) |  |  |
-| [`gettext`](https://docs.python.org/3.15/library/gettext.html#module-gettext) |  |  |
-| [`glob`](https://docs.python.org/3.15/library/glob.html#module-glob) |  |  |
-| [`graphlib`](https://docs.python.org/3.15/library/graphlib.html#module-graphlib) |  |  |
-| [`grp`](https://docs.python.org/3.15/library/grp.html#module-grp) |  |  |
-| [`gzip`](https://docs.python.org/3.15/library/gzip.html#module-gzip) |  |  |
-| [`hashlib`](https://docs.python.org/3.15/library/hashlib.html#module-hashlib) |  |  |
-| [`heapq`](https://docs.python.org/3.15/library/heapq.html#module-heapq) |  |  |
-| [`hmac`](https://docs.python.org/3.15/library/hmac.html#module-hmac) |  |  |
-| [`html`](https://docs.python.org/3.15/library/html.html#module-html) |  |  |
-| [`html.entities`](https://docs.python.org/3.15/library/html.entities.html#module-html.entities) |  |  |
-| [`html.parser`](https://docs.python.org/3.15/library/html.parser.html#module-html.parser) |  |  |
-| [`http`](https://docs.python.org/3.15/library/http.html#module-http) |  |  |
-| [`http.client`](https://docs.python.org/3.15/library/http.client.html#module-http.client) |  |  |
-| [`http.cookiejar`](https://docs.python.org/3.15/library/http.cookiejar.html#module-http.cookiejar) |  |  |
-| [`http.cookies`](https://docs.python.org/3.15/library/http.cookies.html#module-http.cookies) |  |  |
-| [`http.server`](https://docs.python.org/3.15/library/http.server.html#module-http.server) |  |  |
-| [`idlelib`](https://docs.python.org/3.15/library/idle.html#module-idlelib) |  |  |
-| [`imaplib`](https://docs.python.org/3.15/library/imaplib.html#module-imaplib) |  |  |
-| [`imghdr`](https://docs.python.org/3.15/library/imghdr.html#module-imghdr) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`imp`](https://docs.python.org/3.15/library/imp.html#module-imp) |  | <Badge type="danger" text="Removed in 3.12" /> |
-| [`importlib`](https://docs.python.org/3.15/library/importlib.html#module-importlib) |  |  |
-| [`importlib.abc`](https://docs.python.org/3.15/library/importlib.html#module-importlib.abc) |  |  |
-| [`importlib.machinery`](https://docs.python.org/3.15/library/importlib.html#module-importlib.machinery) |  |  |
-| [`importlib.metadata`](https://docs.python.org/3.15/library/importlib.metadata.html#module-importlib.metadata) |  |  |
-| [`importlib.resources`](https://docs.python.org/3.15/library/importlib.resources.html#module-importlib.resources) |  |  |
-| [`importlib.resources.abc`](https://docs.python.org/3.15/library/importlib.resources.abc.html#module-importlib.resources.abc) |  |  |
-| [`importlib.util`](https://docs.python.org/3.15/library/importlib.html#module-importlib.util) |  |  |
-| [`inspect`](https://docs.python.org/3.15/library/inspect.html#module-inspect) |  |  |
-| [`io`](https://docs.python.org/3.15/library/io.html#module-io) |  |  |
-| [`ipaddress`](https://docs.python.org/3.15/library/ipaddress.html#module-ipaddress) |  |  |
-| [`itertools`](https://docs.python.org/3.15/library/itertools.html#module-itertools) |  |  |
-| [`json`](https://docs.python.org/3.15/library/json.html#module-json) |  |  |
-| [`json.tool`](https://docs.python.org/3.15/library/json.html#module-json.tool) |  |  |
-| [`keyword`](https://docs.python.org/3.15/library/keyword.html#module-keyword) |  |  |
-| [`linecache`](https://docs.python.org/3.15/library/linecache.html#module-linecache) |  |  |
-| [`locale`](https://docs.python.org/3.15/library/locale.html#module-locale) |  |  |
-| [`logging`](https://docs.python.org/3.15/library/logging.html#module-logging) |  |  |
-| [`logging.config`](https://docs.python.org/3.15/library/logging.config.html#module-logging.config) |  |  |
-| [`logging.handlers`](https://docs.python.org/3.15/library/logging.handlers.html#module-logging.handlers) |  |  |
-| [`lzma`](https://docs.python.org/3.15/library/lzma.html#module-lzma) |  |  |
-| [`mailbox`](https://docs.python.org/3.15/library/mailbox.html#module-mailbox) |  |  |
-| [`mailcap`](https://docs.python.org/3.15/library/mailcap.html#module-mailcap) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`marshal`](https://docs.python.org/3.15/library/marshal.html#module-marshal) |  |  |
-| [`math`](https://docs.python.org/3.15/library/math.html#module-math) |  |  |
-| [`math.integer`](https://docs.python.org/3.15/library/math.integer.html#module-math.integer) |  |  |
-| [`mimetypes`](https://docs.python.org/3.15/library/mimetypes.html#module-mimetypes) |  |  |
-| [`mmap`](https://docs.python.org/3.15/library/mmap.html#module-mmap) |  |  |
-| [`modulefinder`](https://docs.python.org/3.15/library/modulefinder.html#module-modulefinder) |  |  |
-| [`msilib`](https://docs.python.org/3.15/library/msilib.html#module-msilib) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`msvcrt`](https://docs.python.org/3.15/library/msvcrt.html#module-msvcrt) |  |  |
-| [`multiprocessing`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing) |  |  |
-| [`multiprocessing.connection`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.connection) |  |  |
-| [`multiprocessing.dummy`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.dummy) |  |  |
-| [`multiprocessing.managers`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.managers) |  |  |
-| [`multiprocessing.pool`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.pool) |  |  |
-| [`multiprocessing.shared_memory`](https://docs.python.org/3.15/library/multiprocessing.shared_memory.html#module-multiprocessing.shared_memory) |  |  |
-| [`multiprocessing.sharedctypes`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.sharedctypes) |  |  |
-| [`netrc`](https://docs.python.org/3.15/library/netrc.html#module-netrc) |  |  |
-| [`nis`](https://docs.python.org/3.15/library/nis.html#module-nis) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`nntplib`](https://docs.python.org/3.15/library/nntplib.html#module-nntplib) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`numbers`](https://docs.python.org/3.15/library/numbers.html#module-numbers) |  |  |
-| [`operator`](https://docs.python.org/3.15/library/operator.html#module-operator) |  |  |
-| [`optparse`](https://docs.python.org/3.15/library/optparse.html#module-optparse) |  |  |
-| [`os`](https://docs.python.org/3.15/library/os.html#module-os) |  |  |
-| [`os.path`](https://docs.python.org/3.15/library/os.path.html#module-os.path) |  |  |
-| [`ossaudiodev`](https://docs.python.org/3.15/library/ossaudiodev.html#module-ossaudiodev) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`pathlib`](https://docs.python.org/3.15/library/pathlib.html#module-pathlib) |  |  |
-| [`pathlib.types`](https://docs.python.org/3.15/library/pathlib.html#module-pathlib.types) |  |  |
-| [`pdb`](https://docs.python.org/3.15/library/pdb.html#module-pdb) |  |  |
-| [`pickle`](https://docs.python.org/3.15/library/pickle.html#module-pickle) |  |  |
-| [`pickletools`](https://docs.python.org/3.15/library/pickletools.html#module-pickletools) |  |  |
-| [`pipes`](https://docs.python.org/3.15/library/pipes.html#module-pipes) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`pkgutil`](https://docs.python.org/3.15/library/pkgutil.html#module-pkgutil) |  |  |
-| [`platform`](https://docs.python.org/3.15/library/platform.html#module-platform) |  |  |
-| [`plistlib`](https://docs.python.org/3.15/library/plistlib.html#module-plistlib) |  |  |
-| [`poplib`](https://docs.python.org/3.15/library/poplib.html#module-poplib) |  |  |
-| [`posix`](https://docs.python.org/3.15/library/posix.html#module-posix) |  |  |
-| [`pprint`](https://docs.python.org/3.15/library/pprint.html#module-pprint) |  |  |
-| [`profile`](https://docs.python.org/3.15/library/profile.html#module-profile) |  | <Badge type="warning" text="Deprecated" /> |
-| [`profiling`](https://docs.python.org/3.15/library/profiling.html#module-profiling) |  |  |
-| [`profiling.sampling`](https://docs.python.org/3.15/library/profiling.sampling.html#module-profiling.sampling) |  |  |
-| [`profiling.tracing`](https://docs.python.org/3.15/library/profiling.tracing.html#module-profiling.tracing) |  |  |
-| [`pstats`](https://docs.python.org/3.15/library/pstats.html#module-pstats) |  |  |
-| [`pty`](https://docs.python.org/3.15/library/pty.html#module-pty) |  |  |
-| [`pwd`](https://docs.python.org/3.15/library/pwd.html#module-pwd) |  |  |
-| [`py_compile`](https://docs.python.org/3.15/library/py_compile.html#module-py_compile) |  |  |
-| [`pyclbr`](https://docs.python.org/3.15/library/pyclbr.html#module-pyclbr) |  |  |
-| [`pydoc`](https://docs.python.org/3.15/library/pydoc.html#module-pydoc) |  |  |
-| [`queue`](https://docs.python.org/3.15/library/queue.html#module-queue) |  |  |
-| [`quopri`](https://docs.python.org/3.15/library/quopri.html#module-quopri) |  |  |
-| [`random`](https://docs.python.org/3.15/library/random.html#module-random) |  |  |
-| [`re`](https://docs.python.org/3.15/library/re.html#module-re) |  |  |
-| [`readline`](https://docs.python.org/3.15/library/readline.html#module-readline) |  |  |
-| [`reprlib`](https://docs.python.org/3.15/library/reprlib.html#module-reprlib) |  |  |
-| [`resource`](https://docs.python.org/3.15/library/resource.html#module-resource) |  |  |
-| [`rlcompleter`](https://docs.python.org/3.15/library/rlcompleter.html#module-rlcompleter) |  |  |
-| [`runpy`](https://docs.python.org/3.15/library/runpy.html#module-runpy) |  |  |
-| [`sched`](https://docs.python.org/3.15/library/sched.html#module-sched) |  |  |
-| [`secrets`](https://docs.python.org/3.15/library/secrets.html#module-secrets) |  |  |
-| [`select`](https://docs.python.org/3.15/library/select.html#module-select) |  |  |
-| [`selectors`](https://docs.python.org/3.15/library/selectors.html#module-selectors) |  |  |
-| [`shelve`](https://docs.python.org/3.15/library/shelve.html#module-shelve) |  |  |
-| [`shlex`](https://docs.python.org/3.15/library/shlex.html#module-shlex) |  |  |
-| [`shutil`](https://docs.python.org/3.15/library/shutil.html#module-shutil) |  |  |
-| [`signal`](https://docs.python.org/3.15/library/signal.html#module-signal) |  |  |
-| [`site`](https://docs.python.org/3.15/library/site.html#module-site) |  |  |
-| [`sitecustomize`](https://docs.python.org/3.15/library/site.html#module-sitecustomize) |  |  |
-| [`smtpd`](https://docs.python.org/3.15/library/smtpd.html#module-smtpd) |  | <Badge type="danger" text="Removed in 3.12" /> |
-| [`smtplib`](https://docs.python.org/3.15/library/smtplib.html#module-smtplib) |  |  |
-| [`sndhdr`](https://docs.python.org/3.15/library/sndhdr.html#module-sndhdr) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`socket`](https://docs.python.org/3.15/library/socket.html#module-socket) |  |  |
-| [`socketserver`](https://docs.python.org/3.15/library/socketserver.html#module-socketserver) |  |  |
-| [`spwd`](https://docs.python.org/3.15/library/spwd.html#module-spwd) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`sqlite3`](https://docs.python.org/3.15/library/sqlite3.html#module-sqlite3) |  |  |
-| [`ssl`](https://docs.python.org/3.15/library/ssl.html#module-ssl) |  |  |
-| [`stat`](https://docs.python.org/3.15/library/stat.html#module-stat) |  |  |
-| [`statistics`](https://docs.python.org/3.15/library/statistics.html#module-statistics) |  |  |
-| [`string`](https://docs.python.org/3.15/library/string.html#module-string) |  |  |
-| [`string.templatelib`](https://docs.python.org/3.15/library/string.templatelib.html#module-string.templatelib) |  |  |
-| [`stringprep`](https://docs.python.org/3.15/library/stringprep.html#module-stringprep) |  |  |
-| [`struct`](https://docs.python.org/3.15/library/struct.html#module-struct) |  |  |
-| [`subprocess`](https://docs.python.org/3.15/library/subprocess.html#module-subprocess) |  |  |
-| [`sunau`](https://docs.python.org/3.15/library/sunau.html#module-sunau) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`symtable`](https://docs.python.org/3.15/library/symtable.html#module-symtable) |  |  |
-| [`sys`](https://docs.python.org/3.15/library/sys.html#module-sys) |  |  |
-| [`sys.monitoring`](https://docs.python.org/3.15/library/sys.monitoring.html#module-sys.monitoring) |  |  |
-| [`sysconfig`](https://docs.python.org/3.15/library/sysconfig.html#module-sysconfig) |  |  |
-| [`syslog`](https://docs.python.org/3.15/library/syslog.html#module-syslog) |  |  |
-| [`tabnanny`](https://docs.python.org/3.15/library/tabnanny.html#module-tabnanny) |  |  |
-| [`tarfile`](https://docs.python.org/3.15/library/tarfile.html#module-tarfile) |  |  |
-| [`telnetlib`](https://docs.python.org/3.15/library/telnetlib.html#module-telnetlib) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`tempfile`](https://docs.python.org/3.15/library/tempfile.html#module-tempfile) |  |  |
-| [`termios`](https://docs.python.org/3.15/library/termios.html#module-termios) |  |  |
-| [`test`](https://docs.python.org/3.15/library/test.html#module-test) |  |  |
-| [`test.regrtest`](https://docs.python.org/3.15/library/test.html#module-test.regrtest) |  |  |
-| [`test.support`](https://docs.python.org/3.15/library/test.html#module-test.support) |  |  |
-| [`test.support.bytecode_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.bytecode_helper) |  |  |
-| [`test.support.import_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.import_helper) |  |  |
-| [`test.support.os_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.os_helper) |  |  |
-| [`test.support.script_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.script_helper) |  |  |
-| [`test.support.socket_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.socket_helper) |  |  |
-| [`test.support.threading_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.threading_helper) |  |  |
-| [`test.support.warnings_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.warnings_helper) |  |  |
-| [`textwrap`](https://docs.python.org/3.15/library/textwrap.html#module-textwrap) |  |  |
-| [`threading`](https://docs.python.org/3.15/library/threading.html#module-threading) |  |  |
-| [`time`](https://docs.python.org/3.15/library/time.html#module-time) |  |  |
-| [`timeit`](https://docs.python.org/3.15/library/timeit.html#module-timeit) |  |  |
-| [`tkinter`](https://docs.python.org/3.15/library/tkinter.html#module-tkinter) |  |  |
-| [`tkinter.colorchooser`](https://docs.python.org/3.15/library/tkinter.colorchooser.html#module-tkinter.colorchooser) |  |  |
-| [`tkinter.commondialog`](https://docs.python.org/3.15/library/dialog.html#module-tkinter.commondialog) |  |  |
-| [`tkinter.dialog`](https://docs.python.org/3.15/library/dialog.html#module-tkinter.dialog) |  |  |
-| [`tkinter.dnd`](https://docs.python.org/3.15/library/tkinter.dnd.html#module-tkinter.dnd) |  |  |
-| [`tkinter.filedialog`](https://docs.python.org/3.15/library/dialog.html#module-tkinter.filedialog) |  |  |
-| [`tkinter.font`](https://docs.python.org/3.15/library/tkinter.font.html#module-tkinter.font) |  |  |
-| [`tkinter.messagebox`](https://docs.python.org/3.15/library/tkinter.messagebox.html#module-tkinter.messagebox) |  |  |
-| [`tkinter.scrolledtext`](https://docs.python.org/3.15/library/tkinter.scrolledtext.html#module-tkinter.scrolledtext) |  |  |
-| [`tkinter.simpledialog`](https://docs.python.org/3.15/library/dialog.html#module-tkinter.simpledialog) |  |  |
-| [`tkinter.ttk`](https://docs.python.org/3.15/library/tkinter.ttk.html#module-tkinter.ttk) |  |  |
-| [`token`](https://docs.python.org/3.15/library/token.html#module-token) |  |  |
-| [`tokenize`](https://docs.python.org/3.15/library/tokenize.html#module-tokenize) |  |  |
-| [`tomllib`](https://docs.python.org/3.15/library/tomllib.html#module-tomllib) |  |  |
-| [`trace`](https://docs.python.org/3.15/library/trace.html#module-trace) |  |  |
-| [`traceback`](https://docs.python.org/3.15/library/traceback.html#module-traceback) |  |  |
-| [`tracemalloc`](https://docs.python.org/3.15/library/tracemalloc.html#module-tracemalloc) |  |  |
-| [`tty`](https://docs.python.org/3.15/library/tty.html#module-tty) |  |  |
-| [`turtle`](https://docs.python.org/3.15/library/turtle.html#module-turtle) |  |  |
-| [`turtledemo`](https://docs.python.org/3.15/library/turtle.html#module-turtledemo) |  |  |
-| [`types`](https://docs.python.org/3.15/library/types.html#module-types) |  |  |
-| [`typing`](https://docs.python.org/3.15/library/typing.html#module-typing) |  |  |
-| [`unicodedata`](https://docs.python.org/3.15/library/unicodedata.html#module-unicodedata) |  |  |
-| [`unittest`](https://docs.python.org/3.15/library/unittest.html#module-unittest) |  |  |
-| [`unittest.mock`](https://docs.python.org/3.15/library/unittest.mock.html#module-unittest.mock) |  |  |
-| [`urllib`](https://docs.python.org/3.15/library/urllib.html#module-urllib) |  |  |
-| [`urllib.error`](https://docs.python.org/3.15/library/urllib.error.html#module-urllib.error) |  |  |
-| [`urllib.parse`](https://docs.python.org/3.15/library/urllib.parse.html#module-urllib.parse) |  |  |
-| [`urllib.request`](https://docs.python.org/3.15/library/urllib.request.html#module-urllib.request) |  |  |
-| [`urllib.response`](https://docs.python.org/3.15/library/urllib.request.html#module-urllib.response) |  |  |
-| [`urllib.robotparser`](https://docs.python.org/3.15/library/urllib.robotparser.html#module-urllib.robotparser) |  |  |
-| [`usercustomize`](https://docs.python.org/3.15/library/site.html#module-usercustomize) |  |  |
-| [`uu`](https://docs.python.org/3.15/library/uu.html#module-uu) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`uuid`](https://docs.python.org/3.15/library/uuid.html#module-uuid) |  |  |
-| [`venv`](https://docs.python.org/3.15/library/venv.html#module-venv) |  |  |
-| [`warnings`](https://docs.python.org/3.15/library/warnings.html#module-warnings) |  |  |
-| [`wave`](https://docs.python.org/3.15/library/wave.html#module-wave) |  |  |
-| [`weakref`](https://docs.python.org/3.15/library/weakref.html#module-weakref) |  |  |
-| [`webbrowser`](https://docs.python.org/3.15/library/webbrowser.html#module-webbrowser) |  |  |
-| [`winreg`](https://docs.python.org/3.15/library/winreg.html#module-winreg) |  |  |
-| [`winsound`](https://docs.python.org/3.15/library/winsound.html#module-winsound) |  |  |
-| [`wsgiref`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref) |  |  |
-| [`wsgiref.handlers`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.handlers) |  |  |
-| [`wsgiref.headers`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.headers) |  |  |
-| [`wsgiref.simple_server`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.simple_server) |  |  |
-| [`wsgiref.types`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.types) |  |  |
-| [`wsgiref.util`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.util) |  |  |
-| [`wsgiref.validate`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.validate) |  |  |
-| [`xdrlib`](https://docs.python.org/3.15/library/xdrlib.html#module-xdrlib) |  | <Badge type="danger" text="Removed in 3.13" /> |
-| [`xml`](https://docs.python.org/3.15/library/xml.html#module-xml) |  |  |
-| [`xml.dom`](https://docs.python.org/3.15/library/xml.dom.html#module-xml.dom) |  |  |
-| [`xml.dom.minidom`](https://docs.python.org/3.15/library/xml.dom.minidom.html#module-xml.dom.minidom) |  |  |
-| [`xml.dom.pulldom`](https://docs.python.org/3.15/library/xml.dom.pulldom.html#module-xml.dom.pulldom) |  |  |
-| [`xml.etree.ElementInclude`](https://docs.python.org/3.15/library/xml.etree.elementtree.html#module-xml.etree.ElementInclude) |  |  |
-| [`xml.etree.ElementTree`](https://docs.python.org/3.15/library/xml.etree.elementtree.html#module-xml.etree.ElementTree) |  |  |
-| [`xml.parsers.expat`](https://docs.python.org/3.15/library/pyexpat.html#module-xml.parsers.expat) |  |  |
-| [`xml.parsers.expat.errors`](https://docs.python.org/3.15/library/pyexpat.html#module-xml.parsers.expat.errors) |  |  |
-| [`xml.parsers.expat.model`](https://docs.python.org/3.15/library/pyexpat.html#module-xml.parsers.expat.model) |  |  |
-| [`xml.sax`](https://docs.python.org/3.15/library/xml.sax.html#module-xml.sax) |  |  |
-| [`xml.sax.handler`](https://docs.python.org/3.15/library/xml.sax.handler.html#module-xml.sax.handler) |  |  |
-| [`xml.sax.saxutils`](https://docs.python.org/3.15/library/xml.sax.utils.html#module-xml.sax.saxutils) |  |  |
-| [`xml.sax.xmlreader`](https://docs.python.org/3.15/library/xml.sax.reader.html#module-xml.sax.xmlreader) |  |  |
-| [`xmlrpc`](https://docs.python.org/3.15/library/xmlrpc.html#module-xmlrpc) |  |  |
-| [`xmlrpc.client`](https://docs.python.org/3.15/library/xmlrpc.client.html#module-xmlrpc.client) |  |  |
-| [`xmlrpc.server`](https://docs.python.org/3.15/library/xmlrpc.server.html#module-xmlrpc.server) |  |  |
-| [`zipapp`](https://docs.python.org/3.15/library/zipapp.html#module-zipapp) |  |  |
-| [`zipfile`](https://docs.python.org/3.15/library/zipfile.html#module-zipfile) |  |  |
-| [`zipimport`](https://docs.python.org/3.15/library/zipimport.html#module-zipimport) |  |  |
-| [`zlib`](https://docs.python.org/3.15/library/zlib.html#module-zlib) |  |  |
-| [`zoneinfo`](https://docs.python.org/3.15/library/zoneinfo.html#module-zoneinfo) |  |  |
+| [`difflib`](https://docs.python.org/3.15/library/difflib.html#module-difflib) | Compares sequences and shows the differences, for example as a unified diff. |  |
+| [`re`](https://docs.python.org/3.15/library/re.html#module-re) | Searches, matches, splits, and replaces text with regular expressions. |  |
+| [`readline`](https://docs.python.org/3.15/library/readline.html#module-readline) | Adds line editing and history to interactive input on the command line. | <Badge type="info" text="Unix" /> |
+| [`rlcompleter`](https://docs.python.org/3.15/library/rlcompleter.html#module-rlcompleter) | Completes Python names and attributes with the Tab key in the interactive interpreter. |  |
+| [`string`](https://docs.python.org/3.15/library/string.html#module-string) | Gives string constants, the Template class, and the Formatter class. |  |
+| [`string.templatelib`](https://docs.python.org/3.15/library/string.templatelib.html#module-string.templatelib) | Gives the Template and Interpolation types that template string literals (t-strings) create. |  |
+| [`stringprep`](https://docs.python.org/3.15/library/stringprep.html#module-stringprep) | Prepares Unicode strings for internet protocols, as RFC 3454 specifies. |  |
+| [`textwrap`](https://docs.python.org/3.15/library/textwrap.html#module-textwrap) | Wraps, fills, indents, dedents, and shortens paragraphs of text. |  |
+| [`unicodedata`](https://docs.python.org/3.15/library/unicodedata.html#module-unicodedata) | Gives Unicode character properties, character names, and normalization forms. |  |
+
+## Binary Data Services {#binary-data-services}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`codecs`](https://docs.python.org/3.15/library/codecs.html#module-codecs) | Encodes and decodes data with registered codecs, and gives access to the codec registry. |  |
+| [`encodings`](https://docs.python.org/3.15/library/codecs.html#module-encodings) | Holds the standard codecs that `str.encode()` and `bytes.decode()` use. |  |
+| [`encodings.idna`](https://docs.python.org/3.15/library/codecs.html#module-encodings.idna) | Converts internationalized domain names to and from ASCII (IDNA 2003). |  |
+| [`encodings.mbcs`](https://docs.python.org/3.15/library/codecs.html#module-encodings.mbcs) | Encodes and decodes text with the active Windows ANSI code page. | <Badge type="info" text="Windows" /> |
+| [`encodings.utf_8_sig`](https://docs.python.org/3.15/library/codecs.html#module-encodings.utf_8_sig) | Encodes and decodes UTF-8 with a byte order mark (BOM) at the start. |  |
+| [`struct`](https://docs.python.org/3.15/library/struct.html#module-struct) | Converts between Python values and packed binary data, as in C structs. |  |
+
+## Data Types {#data-types}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`array`](https://docs.python.org/3.15/library/array.html#module-array) | Gives compact arrays of numbers that all have the same C type. |  |
+| [`bisect`](https://docs.python.org/3.15/library/bisect.html#module-bisect) | Finds positions in sorted lists and inserts items in order, with binary search. |  |
+| [`calendar`](https://docs.python.org/3.15/library/calendar.html#module-calendar) | Makes text and HTML calendars, and gives functions for calendar calculations. |  |
+| [`collections`](https://docs.python.org/3.15/library/collections.html#module-collections) | Gives the container types namedtuple, deque, Counter, defaultdict, OrderedDict, ChainMap, and UserDict. |  |
+| [`collections.abc`](https://docs.python.org/3.15/library/collections.abc.html#module-collections.abc) | Gives abstract base classes to test or build containers, iterators, and other protocols. |  |
+| [`copy`](https://docs.python.org/3.15/library/copy.html#module-copy) | Makes shallow and deep copies of objects. |  |
+| [`datetime`](https://docs.python.org/3.15/library/datetime.html#module-datetime) | Gives types for dates, times, time spans, and time zones. |  |
+| [`enum`](https://docs.python.org/3.15/library/enum.html#module-enum) | Gives base classes for enumerations, such as Enum, IntEnum, StrEnum, and Flag. |  |
+| [`graphlib`](https://docs.python.org/3.15/library/graphlib.html#module-graphlib) | Sorts the nodes of a graph in topological order. |  |
+| [`heapq`](https://docs.python.org/3.15/library/heapq.html#module-heapq) | Uses a list as a priority queue (a binary min-heap). |  |
+| [`pprint`](https://docs.python.org/3.15/library/pprint.html#module-pprint) | Prints data structures in a formatted layout that people can read. |  |
+| [`reprlib`](https://docs.python.org/3.15/library/reprlib.html#module-reprlib) | Makes short `repr()` strings for large or deeply nested objects. |  |
+| [`types`](https://docs.python.org/3.15/library/types.html#module-types) | Gives names for interpreter types, and helpers to create types at run time. |  |
+| [`weakref`](https://docs.python.org/3.15/library/weakref.html#module-weakref) | Makes weak references, which do not keep an object alive. |  |
+| [`zoneinfo`](https://docs.python.org/3.15/library/zoneinfo.html#module-zoneinfo) | Gives IANA time zone data for datetime objects. |  |
+
+## Numeric and Mathematical Modules {#numeric-and-mathematical-modules}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`cmath`](https://docs.python.org/3.15/library/cmath.html#module-cmath) | Gives mathematical functions for complex numbers. |  |
+| [`decimal`](https://docs.python.org/3.15/library/decimal.html#module-decimal) | Does decimal arithmetic with exact decimal values and set precision and rounding. |  |
+| [`fractions`](https://docs.python.org/3.15/library/fractions.html#module-fractions) | Does exact arithmetic with rational numbers (the Fraction type). |  |
+| [`math`](https://docs.python.org/3.15/library/math.html#module-math) | Gives mathematical functions and constants for real numbers. |  |
+| [`math.integer`](https://docs.python.org/3.15/library/math.integer.html#module-math.integer) | Gives exact functions for integers, such as gcd, lcm, isqrt, comb, perm, and factorial. |  |
+| [`numbers`](https://docs.python.org/3.15/library/numbers.html#module-numbers) | Defines abstract base classes for the numeric tower (Number, Complex, Real, Rational, Integral). |  |
+| [`random`](https://docs.python.org/3.15/library/random.html#module-random) | Makes pseudo-random numbers and random choices. For security, use secrets. |  |
+| [`statistics`](https://docs.python.org/3.15/library/statistics.html#module-statistics) | Calculates statistics, such as mean, median, mode, variance, and correlation. |  |
+
+## Functional Programming Modules {#functional-programming-modules}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`functools`](https://docs.python.org/3.15/library/functools.html#module-functools) | Gives tools for functions, such as partial, reduce, cache, wraps, and singledispatch. |  |
+| [`itertools`](https://docs.python.org/3.15/library/itertools.html#module-itertools) | Gives fast building blocks for iterators, such as chain, product, groupby, and islice. |  |
+| [`operator`](https://docs.python.org/3.15/library/operator.html#module-operator) | Gives Python operators as functions, such as add, itemgetter, and attrgetter. |  |
+
+## File and Directory Access {#file-and-directory-access}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`filecmp`](https://docs.python.org/3.15/library/filecmp.html#module-filecmp) | Compares files and directories. |  |
+| [`fnmatch`](https://docs.python.org/3.15/library/fnmatch.html#module-fnmatch) | Matches file names against shell-style wildcard patterns. |  |
+| [`glob`](https://docs.python.org/3.15/library/glob.html#module-glob) | Finds path names that match shell-style wildcard patterns. |  |
+| [`linecache`](https://docs.python.org/3.15/library/linecache.html#module-linecache) | Reads lines from Python source files and keeps them in a cache. |  |
+| [`os.path`](https://docs.python.org/3.15/library/os.path.html#module-os.path) | Does common operations on path names that are strings. |  |
+| [`pathlib`](https://docs.python.org/3.15/library/pathlib.html#module-pathlib) | Gives path objects for file system paths, with methods for common file operations. |  |
+| [`pathlib.types`](https://docs.python.org/3.15/library/pathlib.html#module-pathlib.types) | Gives protocols for path-like objects that do not use the local file system. |  |
+| [`shutil`](https://docs.python.org/3.15/library/shutil.html#module-shutil) | Copies, moves, archives, and deletes files and directory trees. |  |
+| [`stat`](https://docs.python.org/3.15/library/stat.html#module-stat) | Gives constants and functions to read the results of `os.stat()`. |  |
+| [`tempfile`](https://docs.python.org/3.15/library/tempfile.html#module-tempfile) | Makes temporary files and directories. |  |
+
+## Data Persistence {#data-persistence}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`copyreg`](https://docs.python.org/3.15/library/copyreg.html#module-copyreg) | Registers the functions that pickle uses for objects of a given type. |  |
+| [`dbm`](https://docs.python.org/3.15/library/dbm.html#module-dbm) | Gives one interface to the key-value database files of the dbm family. |  |
+| [`dbm.dumb`](https://docs.python.org/3.15/library/dbm.html#module-dbm.dumb) | Stores a dbm database in portable files, in pure Python. It is slow. |  |
+| [`dbm.gnu`](https://docs.python.org/3.15/library/dbm.html#module-dbm.gnu) | Gives the dbm interface on the GNU dbm (gdbm) library. | <Badge type="info" text="Unix" /> |
+| [`dbm.ndbm`](https://docs.python.org/3.15/library/dbm.html#module-dbm.ndbm) | Gives the dbm interface on the ndbm library. | <Badge type="info" text="Unix" /> |
+| [`dbm.sqlite3`](https://docs.python.org/3.15/library/dbm.html#module-dbm.sqlite3) | Stores a dbm database in an SQLite file. It is the first choice of dbm. |  |
+| [`marshal`](https://docs.python.org/3.15/library/marshal.html#module-marshal) | Serializes Python values in the internal format of .pyc files. Not for general data. |  |
+| [`pickle`](https://docs.python.org/3.15/library/pickle.html#module-pickle) | Serializes and deserializes Python objects. Do not unpickle data that you do not trust. |  |
+| [`shelve`](https://docs.python.org/3.15/library/shelve.html#module-shelve) | Stores Python objects in a persistent file that acts like a dictionary. |  |
+| [`sqlite3`](https://docs.python.org/3.15/library/sqlite3.html#module-sqlite3) | Uses SQLite databases through the DB-API 2.0 interface. |  |
+
+## Data Compression and Archiving {#data-compression-and-archiving}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`bz2`](https://docs.python.org/3.15/library/bz2.html#module-bz2) | Compresses and decompresses data and files in bzip2 format. |  |
+| [`compression`](https://docs.python.org/3.15/library/compression.html#module-compression) | Groups the compression modules (bz2, gzip, lzma, zlib, zstd) in one package. |  |
+| [`compression.zstd`](https://docs.python.org/3.15/library/compression.zstd.html#module-compression.zstd) | Compresses and decompresses data and files in Zstandard format. |  |
+| [`gzip`](https://docs.python.org/3.15/library/gzip.html#module-gzip) | Reads and writes gzip-compressed files. |  |
+| [`lzma`](https://docs.python.org/3.15/library/lzma.html#module-lzma) | Compresses and decompresses data and files with LZMA (xz format). |  |
+| [`tarfile`](https://docs.python.org/3.15/library/tarfile.html#module-tarfile) | Reads and writes tar archives, with optional compression. |  |
+| [`zipfile`](https://docs.python.org/3.15/library/zipfile.html#module-zipfile) | Reads, writes, and appends to ZIP archives. |  |
+| [`zlib`](https://docs.python.org/3.15/library/zlib.html#module-zlib) | Compresses and decompresses data in zlib, deflate, and gzip formats. |  |
+
+## File Formats {#file-formats}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`configparser`](https://docs.python.org/3.15/library/configparser.html#module-configparser) | Reads and writes configuration files in INI format. |  |
+| [`csv`](https://docs.python.org/3.15/library/csv.html#module-csv) | Reads and writes CSV (comma-separated values) files. |  |
+| [`netrc`](https://docs.python.org/3.15/library/netrc.html#module-netrc) | Reads .netrc files, which store login data for hosts. |  |
+| [`plistlib`](https://docs.python.org/3.15/library/plistlib.html#module-plistlib) | Reads and writes Apple property list (.plist) files. |  |
+| [`tomllib`](https://docs.python.org/3.15/library/tomllib.html#module-tomllib) | Reads TOML files. It cannot write them. |  |
+
+## Cryptographic Services {#cryptographic-services}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`hashlib`](https://docs.python.org/3.15/library/hashlib.html#module-hashlib) | Calculates secure hashes and message digests, such as SHA-256 and BLAKE2. |  |
+| [`hmac`](https://docs.python.org/3.15/library/hmac.html#module-hmac) | Calculates keyed hashes (HMAC) to check message authenticity. |  |
+| [`secrets`](https://docs.python.org/3.15/library/secrets.html#module-secrets) | Makes random numbers and tokens for security, such as passwords and keys. |  |
+
+## Generic Operating System Services {#generic-operating-system-services}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`ctypes`](https://docs.python.org/3.15/library/ctypes.html#module-ctypes) | Calls functions in C shared libraries and uses C data types from Python. |  |
+| [`ctypes.wintypes`](https://docs.python.org/3.15/library/ctypes.html#module-ctypes.wintypes) | Gives Windows data types for ctypes. |  |
+| [`errno`](https://docs.python.org/3.15/library/errno.html#module-errno) | Gives the standard error number names, such as ENOENT. |  |
+| [`io`](https://docs.python.org/3.15/library/io.html#module-io) | Gives the core classes for text, binary, and raw streams. |  |
+| [`logging`](https://docs.python.org/3.15/library/logging.html#module-logging) | Records log messages from programs and libraries with loggers, handlers, and formatters. |  |
+| [`logging.config`](https://docs.python.org/3.15/library/logging.config.html#module-logging.config) | Configures logging from a dictionary or a file. |  |
+| [`logging.handlers`](https://docs.python.org/3.15/library/logging.handlers.html#module-logging.handlers) | Gives more log handlers, such as rotating files, sockets, queues, and email. |  |
+| [`os`](https://docs.python.org/3.15/library/os.html#module-os) | Uses operating system features, such as files, processes, and environment variables. |  |
+| [`platform`](https://docs.python.org/3.15/library/platform.html#module-platform) | Gives data about the platform, such as the operating system and the hardware. |  |
+| [`time`](https://docs.python.org/3.15/library/time.html#module-time) | Gives functions for time values, clocks, sleeping, and time conversions. |  |
+
+## Command-line interface libraries {#command-line-interface-libraries}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`argparse`](https://docs.python.org/3.15/library/argparse.html#module-argparse) | Parses command-line arguments and options, and makes help and usage messages. |  |
+| [`cmd`](https://docs.python.org/3.15/library/cmd.html#module-cmd) | Gives a base class for line-oriented command interpreters. |  |
+| [`curses`](https://docs.python.org/3.15/library/curses.html#module-curses) | Controls text terminals for full-screen character interfaces. | <Badge type="info" text="Unix" /> |
+| [`curses.ascii`](https://docs.python.org/3.15/library/curses.ascii.html#module-curses.ascii) | Gives constants and test functions for ASCII characters. |  |
+| [`curses.panel`](https://docs.python.org/3.15/library/curses.panel.html#module-curses.panel) | Adds a stack of panels (windows with depth) to curses. |  |
+| [`curses.textpad`](https://docs.python.org/3.15/library/curses.html#module-curses.textpad) | Gives a text input widget for curses windows. |  |
+| [`fileinput`](https://docs.python.org/3.15/library/fileinput.html#module-fileinput) | Reads lines from many files or from standard input in one loop. |  |
+| [`getpass`](https://docs.python.org/3.15/library/getpass.html#module-getpass) | Reads a password without echo, and gets the login name. |  |
+| [`optparse`](https://docs.python.org/3.15/library/optparse.html#module-optparse) | Parses command-line options in a declarative style. It is older than argparse. |  |
+
+## Concurrent Execution {#concurrent-execution}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`_thread`](https://docs.python.org/3.15/library/_thread.html#module-_thread) | Gives low-level threads and locks. Use threading instead. |  |
+| [`concurrent.futures`](https://docs.python.org/3.15/library/concurrent.futures.html#module-concurrent.futures) | Runs callables in thread, process, or interpreter pools, and gives futures for their results. |  |
+| [`concurrent.interpreters`](https://docs.python.org/3.15/library/concurrent.interpreters.html#module-concurrent.interpreters) | Runs code in many interpreters in one process, each with its own GIL. |  |
+| [`contextvars`](https://docs.python.org/3.15/library/contextvars.html#module-contextvars) | Gives context variables, which hold a separate value for each context, such as each asyncio task. |  |
+| [`multiprocessing`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing) | Runs code in parallel in separate processes, with an API like threading. |  |
+| [`multiprocessing.connection`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.connection) | Sends objects between processes through connections, listeners, and clients. |  |
+| [`multiprocessing.dummy`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.dummy) | Gives the multiprocessing API with threads instead of processes. |  |
+| [`multiprocessing.managers`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.managers) | Shares objects between processes through a manager server process. |  |
+| [`multiprocessing.pool`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.pool) | Runs tasks in a pool of worker processes. |  |
+| [`multiprocessing.shared_memory`](https://docs.python.org/3.15/library/multiprocessing.shared_memory.html#module-multiprocessing.shared_memory) | Shares blocks of memory directly between processes. |  |
+| [`multiprocessing.sharedctypes`](https://docs.python.org/3.15/library/multiprocessing.html#module-multiprocessing.sharedctypes) | Puts ctypes objects in shared memory for child processes. |  |
+| [`queue`](https://docs.python.org/3.15/library/queue.html#module-queue) | Gives thread-safe FIFO, LIFO, and priority queues. |  |
+| [`sched`](https://docs.python.org/3.15/library/sched.html#module-sched) | Runs events at given times (a general-purpose event scheduler). |  |
+| [`subprocess`](https://docs.python.org/3.15/library/subprocess.html#module-subprocess) | Starts new processes, connects to their input and output, and gets their return codes. |  |
+| [`threading`](https://docs.python.org/3.15/library/threading.html#module-threading) | Runs code in threads, and gives locks, events, conditions, and other synchronization tools. |  |
+
+## Networking and Interprocess Communication {#networking-and-interprocess-communication}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`asyncio`](https://docs.python.org/3.15/library/asyncio.html#module-asyncio) | Runs concurrent code with async and await, an event loop, tasks, and asynchronous I/O. |  |
+| [`mmap`](https://docs.python.org/3.15/library/mmap.html#module-mmap) | Maps files into memory, so that you can use them like a mutable bytes object. |  |
+| [`select`](https://docs.python.org/3.15/library/select.html#module-select) | Waits for I/O on sockets and files with select, poll, epoll, or kqueue. |  |
+| [`selectors`](https://docs.python.org/3.15/library/selectors.html#module-selectors) | Gives high-level, efficient I/O multiplexing on top of select. |  |
+| [`signal`](https://docs.python.org/3.15/library/signal.html#module-signal) | Sets handlers for asynchronous signals, such as SIGINT. |  |
+| [`socket`](https://docs.python.org/3.15/library/socket.html#module-socket) | Gives the low-level BSD socket interface for network communication. |  |
+| [`ssl`](https://docs.python.org/3.15/library/ssl.html#module-ssl) | Adds TLS encryption and certificate checks to sockets. |  |
+
+## Internet Data Handling {#internet-data-handling}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`base64`](https://docs.python.org/3.15/library/base64.html#module-base64) | Encodes and decodes binary data as Base64, Base32, Base16, Base85, or Ascii85 text. |  |
+| [`binascii`](https://docs.python.org/3.15/library/binascii.html#module-binascii) | Converts between binary data and ASCII encodings, such as hex and Base64, at a low level. |  |
+| [`email`](https://docs.python.org/3.15/library/email.html#module-email) | Parses, makes, and changes email messages and MIME documents. |  |
+| [`email.charset`](https://docs.python.org/3.15/library/email.charset.html#module-email.charset) | Gives character set data for email headers and bodies. |  |
+| [`email.contentmanager`](https://docs.python.org/3.15/library/email.contentmanager.html#module-email.contentmanager) | Gets and sets the content of messages with content manager objects. |  |
+| [`email.encoders`](https://docs.python.org/3.15/library/email.encoders.html#module-email.encoders) | Encodes MIME message payloads for transport (legacy API). |  |
+| [`email.errors`](https://docs.python.org/3.15/library/email.errors.html#module-email.errors) | Defines the exception and defect classes of the email package. |  |
+| [`email.generator`](https://docs.python.org/3.15/library/email.generator.html#module-email.generator) | Converts message objects to text or bytes for sending or storage. |  |
+| [`email.header`](https://docs.python.org/3.15/library/email.header.html#module-email.header) | Encodes and decodes non-ASCII email headers (legacy API). |  |
+| [`email.headerregistry`](https://docs.python.org/3.15/library/email.headerregistry.html#module-email.headerregistry) | Gives header classes that parse and format email headers. |  |
+| [`email.iterators`](https://docs.python.org/3.15/library/email.iterators.html#module-email.iterators) | Iterates over the parts and lines of a message tree. |  |
+| [`email.message`](https://docs.python.org/3.15/library/email.message.html#module-email.message) | Defines the EmailMessage class, which represents one email message. |  |
+| [`email.mime`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime) | Builds MIME messages from scratch with MIME classes (legacy API). |  |
+| [`email.mime.application`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.application) | Gives MIMEApplication for application data parts. |  |
+| [`email.mime.audio`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.audio) | Gives MIMEAudio for audio parts. |  |
+| [`email.mime.base`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.base) | Gives MIMEBase, the base class of the MIME classes. |  |
+| [`email.mime.image`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.image) | Gives MIMEImage for image parts. |  |
+| [`email.mime.message`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.message) | Gives MIMEMessage for a message that is a part of another message. |  |
+| [`email.mime.multipart`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.multipart) | Gives MIMEMultipart for messages with many parts. |  |
+| [`email.mime.nonmultipart`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.nonmultipart) | Gives MIMENonMultipart, the base class for single-part MIME types. |  |
+| [`email.mime.text`](https://docs.python.org/3.15/library/email.mime.html#module-email.mime.text) | Gives MIMEText for text parts. |  |
+| [`email.parser`](https://docs.python.org/3.15/library/email.parser.html#module-email.parser) | Parses text or bytes into email message objects. |  |
+| [`email.policy`](https://docs.python.org/3.15/library/email.policy.html#module-email.policy) | Defines policy objects that control how the email package parses and generates messages. |  |
+| [`email.utils`](https://docs.python.org/3.15/library/email.utils.html#module-email.utils) | Gives helper functions for email addresses, dates, and headers. |  |
+| [`json`](https://docs.python.org/3.15/library/json.html#module-json) | Encodes Python objects as JSON text, and decodes JSON text. |  |
+| [`json.tool`](https://docs.python.org/3.15/library/json.html#module-json.tool) | Checks and pretty-prints JSON from the command line. |  |
+| [`mailbox`](https://docs.python.org/3.15/library/mailbox.html#module-mailbox) | Reads and changes mailboxes in mbox, Maildir, MH, Babyl, and MMDF formats. |  |
+| [`mimetypes`](https://docs.python.org/3.15/library/mimetypes.html#module-mimetypes) | Maps file names and URLs to MIME types, and MIME types to file extensions. |  |
+| [`quopri`](https://docs.python.org/3.15/library/quopri.html#module-quopri) | Encodes and decodes MIME quoted-printable data. |  |
+
+## Structured Markup Processing Tools {#structured-markup-processing-tools}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`html`](https://docs.python.org/3.15/library/html.html#module-html) | Escapes and unescapes HTML special characters. |  |
+| [`html.entities`](https://docs.python.org/3.15/library/html.entities.html#module-html.entities) | Gives tables of HTML named character references. |  |
+| [`html.parser`](https://docs.python.org/3.15/library/html.parser.html#module-html.parser) | Parses HTML and XHTML with an event-based parser class. |  |
+| [`xml`](https://docs.python.org/3.15/library/xml.html#module-xml) | Holds the XML modules, and checks if strings are valid XML names and text. |  |
+| [`xml.dom`](https://docs.python.org/3.15/library/xml.dom.html#module-xml.dom) | Gives the W3C Document Object Model (DOM) API for XML. |  |
+| [`xml.dom.minidom`](https://docs.python.org/3.15/library/xml.dom.minidom.html#module-xml.dom.minidom) | Parses XML into a minimal DOM implementation. |  |
+| [`xml.dom.pulldom`](https://docs.python.org/3.15/library/xml.dom.pulldom.html#module-xml.dom.pulldom) | Builds partial DOM trees from a stream of SAX events. |  |
+| [`xml.etree.ElementInclude`](https://docs.python.org/3.15/library/xml.etree.elementtree.html#module-xml.etree.ElementInclude) | Processes XInclude directives in ElementTree documents. |  |
+| [`xml.etree.ElementTree`](https://docs.python.org/3.15/library/xml.etree.elementtree.html#module-xml.etree.ElementTree) | Parses, makes, changes, and writes XML as trees of elements. |  |
+| [`xml.parsers.expat`](https://docs.python.org/3.15/library/pyexpat.html#module-xml.parsers.expat) | Parses XML fast with the Expat parser, without validation. |  |
+| [`xml.parsers.expat.errors`](https://docs.python.org/3.15/library/pyexpat.html#module-xml.parsers.expat.errors) | Gives the error constants of the Expat parser. |  |
+| [`xml.parsers.expat.model`](https://docs.python.org/3.15/library/pyexpat.html#module-xml.parsers.expat.model) | Gives constants for element content models in Expat. |  |
+| [`xml.sax`](https://docs.python.org/3.15/library/xml.sax.html#module-xml.sax) | Parses XML with the event-driven SAX2 API. |  |
+| [`xml.sax.handler`](https://docs.python.org/3.15/library/xml.sax.handler.html#module-xml.sax.handler) | Gives base classes for SAX event handlers. |  |
+| [`xml.sax.saxutils`](https://docs.python.org/3.15/library/xml.sax.utils.html#module-xml.sax.saxutils) | Gives helpers for SAX, such as escape functions and XMLGenerator. |  |
+| [`xml.sax.xmlreader`](https://docs.python.org/3.15/library/xml.sax.reader.html#module-xml.sax.xmlreader) | Defines the interface of SAX parsers (XMLReader). |  |
+
+## Internet Protocols and Support {#internet-protocols-and-support}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`ftplib`](https://docs.python.org/3.15/library/ftplib.html#module-ftplib) | Gives an FTP client. |  |
+| [`http`](https://docs.python.org/3.15/library/http.html#module-http) | Gives HTTP status codes and methods as enums, and holds the HTTP modules. |  |
+| [`http.client`](https://docs.python.org/3.15/library/http.client.html#module-http.client) | Gives a low-level HTTP and HTTPS client. |  |
+| [`http.cookiejar`](https://docs.python.org/3.15/library/http.cookiejar.html#module-http.cookiejar) | Stores and sends HTTP cookies for HTTP clients. |  |
+| [`http.cookies`](https://docs.python.org/3.15/library/http.cookies.html#module-http.cookies) | Reads and writes HTTP cookie headers on the server side. |  |
+| [`http.server`](https://docs.python.org/3.15/library/http.server.html#module-http.server) | Gives basic HTTP servers. Do not use them in production. |  |
+| [`imaplib`](https://docs.python.org/3.15/library/imaplib.html#module-imaplib) | Gives an IMAP4 client to read email on a server. |  |
+| [`ipaddress`](https://docs.python.org/3.15/library/ipaddress.html#module-ipaddress) | Makes and compares IPv4 and IPv6 addresses and networks. |  |
+| [`poplib`](https://docs.python.org/3.15/library/poplib.html#module-poplib) | Gives a POP3 client to download email. |  |
+| [`smtplib`](https://docs.python.org/3.15/library/smtplib.html#module-smtplib) | Sends email with an SMTP client. |  |
+| [`socketserver`](https://docs.python.org/3.15/library/socketserver.html#module-socketserver) | Gives a framework for network servers (TCP, UDP, and Unix sockets). |  |
+| [`urllib`](https://docs.python.org/3.15/library/urllib.html#module-urllib) | Holds the modules that parse, open, and read URLs. |  |
+| [`urllib.error`](https://docs.python.org/3.15/library/urllib.error.html#module-urllib.error) | Defines the exceptions that urllib.request raises. |  |
+| [`urllib.parse`](https://docs.python.org/3.15/library/urllib.parse.html#module-urllib.parse) | Splits, joins, quotes, and encodes URLs and query strings. |  |
+| [`urllib.request`](https://docs.python.org/3.15/library/urllib.request.html#module-urllib.request) | Opens URLs (mostly HTTP) with authentication, redirects, and cookies. |  |
+| [`urllib.response`](https://docs.python.org/3.15/library/urllib.request.html#module-urllib.response) | Defines the response classes that urllib.request uses. |  |
+| [`urllib.robotparser`](https://docs.python.org/3.15/library/urllib.robotparser.html#module-urllib.robotparser) | Reads robots.txt files and tells if a crawler can fetch a URL. |  |
+| [`uuid`](https://docs.python.org/3.15/library/uuid.html#module-uuid) | Makes UUID objects, such as random (version 4) and time-based UUIDs. |  |
+| [`webbrowser`](https://docs.python.org/3.15/library/webbrowser.html#module-webbrowser) | Opens a URL in a web browser. |  |
+| [`wsgiref`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref) | Gives a reference implementation and tools for WSGI (Web Server Gateway Interface). |  |
+| [`wsgiref.handlers`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.handlers) | Gives base classes to run WSGI applications on servers and gateways. |  |
+| [`wsgiref.headers`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.headers) | Gives a mapping-like class for WSGI response headers. |  |
+| [`wsgiref.simple_server`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.simple_server) | Runs a basic WSGI HTTP server for tests. |  |
+| [`wsgiref.types`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.types) | Gives types for static type checking of WSGI code. |  |
+| [`wsgiref.util`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.util) | Gives helpers for WSGI environments. |  |
+| [`wsgiref.validate`](https://docs.python.org/3.15/library/wsgiref.html#module-wsgiref.validate) | Checks that WSGI applications and servers follow the specification. |  |
+| [`xmlrpc`](https://docs.python.org/3.15/library/xmlrpc.html#module-xmlrpc) | Holds the XML-RPC client and server modules. |  |
+| [`xmlrpc.client`](https://docs.python.org/3.15/library/xmlrpc.client.html#module-xmlrpc.client) | Calls remote procedures over XML-RPC. |  |
+| [`xmlrpc.server`](https://docs.python.org/3.15/library/xmlrpc.server.html#module-xmlrpc.server) | Gives basic XML-RPC servers. |  |
+
+## Multimedia Services {#multimedia-services}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`colorsys`](https://docs.python.org/3.15/library/colorsys.html#module-colorsys) | Converts colors between the RGB, YIQ, HLS, and HSV systems. |  |
+| [`wave`](https://docs.python.org/3.15/library/wave.html#module-wave) | Reads and writes WAV audio files. |  |
+
+## Internationalization {#internationalization}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`gettext`](https://docs.python.org/3.15/library/gettext.html#module-gettext) | Translates messages for multilingual programs with GNU gettext catalogs. |  |
+| [`locale`](https://docs.python.org/3.15/library/locale.html#module-locale) | Uses locale settings for number, date, and currency formats. |  |
+
+## Graphical user interfaces with Tk {#graphical-user-interfaces-with-tk}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`_tkinter`](https://docs.python.org/3.15/library/tkinter.html#module-_tkinter) | Gives the low-level C interface to Tcl/Tk. Use tkinter instead. |  |
+| [`idlelib`](https://docs.python.org/3.15/library/idle.html#module-idlelib) | Holds the code of IDLE, the Python editor and shell. |  |
+| [`tkinter`](https://docs.python.org/3.15/library/tkinter.html#module-tkinter) | Makes desktop graphical user interfaces with Tcl/Tk. |  |
+| [`tkinter.colorchooser`](https://docs.python.org/3.15/library/tkinter.colorchooser.html#module-tkinter.colorchooser) | Shows a dialog to select a color. |  |
+| [`tkinter.commondialog`](https://docs.python.org/3.15/library/dialog.html#module-tkinter.commondialog) | Gives the base class for the tkinter standard dialogs. |  |
+| [`tkinter.dialog`](https://docs.python.org/3.15/library/dialog.html#module-tkinter.dialog) | Shows a basic modal dialog with a message and buttons. |  |
+| [`tkinter.dnd`](https://docs.python.org/3.15/library/tkinter.dnd.html#module-tkinter.dnd) | Gives drag-and-drop support inside one application (experimental). |  |
+| [`tkinter.filedialog`](https://docs.python.org/3.15/library/dialog.html#module-tkinter.filedialog) | Shows dialogs to open and save files. |  |
+| [`tkinter.font`](https://docs.python.org/3.15/library/tkinter.font.html#module-tkinter.font) | Makes and examines fonts for tkinter widgets. |  |
+| [`tkinter.messagebox`](https://docs.python.org/3.15/library/tkinter.messagebox.html#module-tkinter.messagebox) | Shows message boxes for information, warnings, and questions. |  |
+| [`tkinter.scrolledtext`](https://docs.python.org/3.15/library/tkinter.scrolledtext.html#module-tkinter.scrolledtext) | Gives a text widget with a vertical scroll bar. |  |
+| [`tkinter.simpledialog`](https://docs.python.org/3.15/library/dialog.html#module-tkinter.simpledialog) | Shows dialogs that ask for a string, an integer, or a float. |  |
+| [`tkinter.ttk`](https://docs.python.org/3.15/library/tkinter.ttk.html#module-tkinter.ttk) | Gives themed Tk widgets. |  |
+| [`turtle`](https://docs.python.org/3.15/library/turtle.html#module-turtle) | Draws graphics with a turtle that moves on a canvas. |  |
+| [`turtledemo`](https://docs.python.org/3.15/library/turtle.html#module-turtledemo) | Runs demo scripts for the turtle module. |  |
+
+## Development Tools {#development-tools}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`doctest`](https://docs.python.org/3.15/library/doctest.html#module-doctest) | Runs the examples in docstrings as tests. |  |
+| [`pydoc`](https://docs.python.org/3.15/library/pydoc.html#module-pydoc) | Shows documentation for modules, classes, and functions in the terminal or a browser. |  |
+| [`test`](https://docs.python.org/3.15/library/test.html#module-test) | Holds the regression tests of Python. For internal use only. |  |
+| [`test.regrtest`](https://docs.python.org/3.15/library/test.html#module-test.regrtest) | Runs the Python regression test suite. |  |
+| [`test.support`](https://docs.python.org/3.15/library/test.html#module-test.support) | Gives helpers for the Python test suite. |  |
+| [`test.support.bytecode_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.bytecode_helper) | Gives helpers to test bytecode generation. |  |
+| [`test.support.import_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.import_helper) | Gives helpers for tests that import modules. |  |
+| [`test.support.os_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.os_helper) | Gives helpers for tests that use the file system and the OS. |  |
+| [`test.support.script_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.script_helper) | Gives helpers for tests that run Python in a subprocess. |  |
+| [`test.support.socket_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.socket_helper) | Gives helpers for socket tests. |  |
+| [`test.support.threading_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.threading_helper) | Gives helpers for threading tests. |  |
+| [`test.support.warnings_helper`](https://docs.python.org/3.15/library/test.html#module-test.support.warnings_helper) | Gives helpers for warnings tests. |  |
+| [`typing`](https://docs.python.org/3.15/library/typing.html#module-typing) | Gives names and tools for type hints, such as Any, Protocol, TypedDict, and overload. |  |
+| [`unittest`](https://docs.python.org/3.15/library/unittest.html#module-unittest) | Writes and runs unit tests with test cases, test suites, and a test runner. |  |
+| [`unittest.mock`](https://docs.python.org/3.15/library/unittest.mock.html#module-unittest.mock) | Replaces parts of a system with mock objects in tests. |  |
+
+## Debugging and profiling {#debugging-and-profiling}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`bdb`](https://docs.python.org/3.15/library/bdb.html#module-bdb) | Gives the base debugger framework that pdb uses. |  |
+| [`faulthandler`](https://docs.python.org/3.15/library/faulthandler.html#module-faulthandler) | Prints Python tracebacks after a crash, a timeout, or a signal. |  |
+| [`pdb`](https://docs.python.org/3.15/library/pdb.html#module-pdb) | Debugs Python programs interactively, with breakpoints and step-by-step execution. |  |
+| [`profiling`](https://docs.python.org/3.15/library/profiling.html#module-profiling) | Groups the Python profilers (statistical sampling and deterministic tracing). |  |
+| [`profiling.sampling`](https://docs.python.org/3.15/library/profiling.sampling.html#module-profiling.sampling) | Profiles programs with a statistical sampler (Tachyon), also when they already run. |  |
+| [`profiling.tracing`](https://docs.python.org/3.15/library/profiling.tracing.html#module-profiling.tracing) | Profiles each function call (deterministic profiler). The old name cProfile also works. |  |
+| [`pstats`](https://docs.python.org/3.15/library/pstats.html#module-pstats) | Reads, sorts, and prints profiler statistics. |  |
+| [`timeit`](https://docs.python.org/3.15/library/timeit.html#module-timeit) | Measures the execution time of small code snippets. |  |
+| [`trace`](https://docs.python.org/3.15/library/trace.html#module-trace) | Traces statement execution and reports line coverage. |  |
+| [`tracemalloc`](https://docs.python.org/3.15/library/tracemalloc.html#module-tracemalloc) | Traces memory allocations and shows where the memory goes. |  |
+
+## Software Packaging and Distribution {#software-packaging-and-distribution}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`ensurepip`](https://docs.python.org/3.15/library/ensurepip.html#module-ensurepip) | Installs pip into a Python installation or a virtual environment. |  |
+| [`venv`](https://docs.python.org/3.15/library/venv.html#module-venv) | Makes virtual environments. |  |
+| [`zipapp`](https://docs.python.org/3.15/library/zipapp.html#module-zipapp) | Makes executable Python ZIP applications (.pyz files). |  |
+
+## Python Runtime Services {#python-runtime-services}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`__future__`](https://docs.python.org/3.15/library/__future__.html#module-__future__) | Turns on language features of a future version in one module. |  |
+| [`__main__`](https://docs.python.org/3.15/library/__main__.html#module-__main__) | Names the top-level code environment, where the program starts. |  |
+| [`abc`](https://docs.python.org/3.15/library/abc.html#module-abc) | Defines abstract base classes and abstract methods. |  |
+| [`annotationlib`](https://docs.python.org/3.15/library/annotationlib.html#module-annotationlib) | Reads and evaluates annotations in different formats. |  |
+| [`atexit`](https://docs.python.org/3.15/library/atexit.html#module-atexit) | Registers functions that run when the interpreter exits. |  |
+| [`builtins`](https://docs.python.org/3.15/library/builtins.html#module-builtins) | Gives direct access to all built-in names. |  |
+| [`contextlib`](https://docs.python.org/3.15/library/contextlib.html#module-contextlib) | Gives tools for context managers, such as contextmanager, suppress, and ExitStack. |  |
+| [`dataclasses`](https://docs.python.org/3.15/library/dataclasses.html#module-dataclasses) | Generates `__init__()`, `__repr__()`, and other special methods for classes with fields. |  |
+| [`gc`](https://docs.python.org/3.15/library/gc.html#module-gc) | Controls the garbage collector and examines the objects that it tracks. |  |
+| [`inspect`](https://docs.python.org/3.15/library/inspect.html#module-inspect) | Examines live objects, such as modules, classes, functions, frames, and signatures. |  |
+| [`site`](https://docs.python.org/3.15/library/site.html#module-site) | Sets up module search paths at startup, including site-packages. |  |
+| [`sitecustomize`](https://docs.python.org/3.15/library/site.html#module-sitecustomize) | Holds local site customizations. If it exists, site imports it at startup. |  |
+| [`sys`](https://docs.python.org/3.15/library/sys.html#module-sys) | Gives interpreter variables and functions, such as argv, path, and exit. |  |
+| [`sys.monitoring`](https://docs.python.org/3.15/library/sys.monitoring.html#module-sys.monitoring) | Gives low-overhead events for tools, such as debuggers, profilers, and coverage tools. |  |
+| [`sysconfig`](https://docs.python.org/3.15/library/sysconfig.html#module-sysconfig) | Gives Python configuration data, such as installation paths and build variables. |  |
+| [`traceback`](https://docs.python.org/3.15/library/traceback.html#module-traceback) | Extracts, formats, and prints stack traces and exceptions. |  |
+| [`usercustomize`](https://docs.python.org/3.15/library/site.html#module-usercustomize) | Holds user customizations. If it exists, site imports it at startup. |  |
+| [`warnings`](https://docs.python.org/3.15/library/warnings.html#module-warnings) | Issues warnings and controls which warnings show. |  |
+
+## Custom Python Interpreters {#custom-python-interpreters}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`code`](https://docs.python.org/3.15/library/code.html#module-code) | Builds interactive Python consoles (read-eval-print loops). |  |
+| [`codeop`](https://docs.python.org/3.15/library/codeop.html#module-codeop) | Compiles Python code and tells if a statement is complete. |  |
+
+## Importing Modules {#importing-modules}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`importlib`](https://docs.python.org/3.15/library/importlib.html#module-importlib) | Imports modules by name, and gives the implementation of the import system. |  |
+| [`importlib.abc`](https://docs.python.org/3.15/library/importlib.html#module-importlib.abc) | Defines abstract base classes for importers, finders, and loaders. |  |
+| [`importlib.machinery`](https://docs.python.org/3.15/library/importlib.html#module-importlib.machinery) | Gives the finders and loaders that the import system uses. |  |
+| [`importlib.metadata`](https://docs.python.org/3.15/library/importlib.metadata.html#module-importlib.metadata) | Reads metadata of installed packages, such as versions and entry points. |  |
+| [`importlib.resources`](https://docs.python.org/3.15/library/importlib.resources.html#module-importlib.resources) | Reads data files that are inside packages. |  |
+| [`importlib.resources.abc`](https://docs.python.org/3.15/library/importlib.resources.abc.html#module-importlib.resources.abc) | Defines abstract base classes for package resource readers. |  |
+| [`importlib.util`](https://docs.python.org/3.15/library/importlib.html#module-importlib.util) | Gives helpers for importers, such as `find_spec()` and `module_from_spec()`. |  |
+| [`modulefinder`](https://docs.python.org/3.15/library/modulefinder.html#module-modulefinder) | Finds the modules that a script imports. |  |
+| [`pkgutil`](https://docs.python.org/3.15/library/pkgutil.html#module-pkgutil) | Gives helpers for packages, such as iteration over the modules of a package. |  |
+| [`runpy`](https://docs.python.org/3.15/library/runpy.html#module-runpy) | Runs modules and scripts as `__main__`, without a normal import. |  |
+| [`zipimport`](https://docs.python.org/3.15/library/zipimport.html#module-zipimport) | Imports modules from ZIP archives. |  |
+
+## Python Language Services {#python-language-services}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`ast`](https://docs.python.org/3.15/library/ast.html#module-ast) | Parses Python source into an abstract syntax tree, and works with the tree. |  |
+| [`compileall`](https://docs.python.org/3.15/library/compileall.html#module-compileall) | Compiles many Python source files to bytecode. |  |
+| [`dis`](https://docs.python.org/3.15/library/dis.html#module-dis) | Disassembles bytecode to show the instructions. |  |
+| [`keyword`](https://docs.python.org/3.15/library/keyword.html#module-keyword) | Lists the keywords and soft keywords of Python. |  |
+| [`pickletools`](https://docs.python.org/3.15/library/pickletools.html#module-pickletools) | Analyzes and optimizes pickle data. |  |
+| [`py_compile`](https://docs.python.org/3.15/library/py_compile.html#module-py_compile) | Compiles one Python source file to a bytecode file. |  |
+| [`pyclbr`](https://docs.python.org/3.15/library/pyclbr.html#module-pyclbr) | Lists the classes and functions of a module without an import. |  |
+| [`symtable`](https://docs.python.org/3.15/library/symtable.html#module-symtable) | Shows the symbol tables that the compiler makes. |  |
+| [`tabnanny`](https://docs.python.org/3.15/library/tabnanny.html#module-tabnanny) | Finds ambiguous indentation in Python source files. |  |
+| [`token`](https://docs.python.org/3.15/library/token.html#module-token) | Gives the constants for the token types of the Python tokenizer. |  |
+| [`tokenize`](https://docs.python.org/3.15/library/tokenize.html#module-tokenize) | Splits Python source code into tokens. |  |
+
+## MS Windows Specific Services {#ms-windows-specific-services}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`msvcrt`](https://docs.python.org/3.15/library/msvcrt.html#module-msvcrt) | Gives Windows C runtime functions, such as console keyboard input and file locking. | <Badge type="info" text="Windows" /> |
+| [`winreg`](https://docs.python.org/3.15/library/winreg.html#module-winreg) | Reads and writes the Windows registry. | <Badge type="info" text="Windows" /> |
+| [`winsound`](https://docs.python.org/3.15/library/winsound.html#module-winsound) | Plays sounds on Windows. | <Badge type="info" text="Windows" /> |
+
+## Unix-specific services {#unix-specific-services}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`fcntl`](https://docs.python.org/3.15/library/fcntl.html#module-fcntl) | Controls files and I/O with the `fcntl()` and `ioctl()` system calls, and locks files. | <Badge type="info" text="Unix" /> |
+| [`grp`](https://docs.python.org/3.15/library/grp.html#module-grp) | Reads the Unix group database. | <Badge type="info" text="Unix" /> |
+| [`posix`](https://docs.python.org/3.15/library/posix.html#module-posix) | Gives the POSIX system calls. Use os instead. | <Badge type="info" text="Unix" /> |
+| [`pty`](https://docs.python.org/3.15/library/pty.html#module-pty) | Starts processes on a pseudo-terminal. | <Badge type="info" text="Unix" /> |
+| [`pwd`](https://docs.python.org/3.15/library/pwd.html#module-pwd) | Reads the Unix password (user account) database. | <Badge type="info" text="Unix" /> |
+| [`resource`](https://docs.python.org/3.15/library/resource.html#module-resource) | Measures and limits the system resources that a process uses. | <Badge type="info" text="Unix" /> |
+| [`shlex`](https://docs.python.org/3.15/library/shlex.html#module-shlex) | Splits and quotes strings with shell-like syntax. |  |
+| [`syslog`](https://docs.python.org/3.15/library/syslog.html#module-syslog) | Sends messages to the Unix system logger. | <Badge type="info" text="Unix" /> |
+| [`termios`](https://docs.python.org/3.15/library/termios.html#module-termios) | Controls terminal I/O settings (POSIX tty control). | <Badge type="info" text="Unix" /> |
+| [`tty`](https://docs.python.org/3.15/library/tty.html#module-tty) | Sets a terminal to raw or cbreak mode. | <Badge type="info" text="Unix" /> |
+
+## Superseded modules {#superseded-modules}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`getopt`](https://docs.python.org/3.15/library/getopt.html#module-getopt) | Parses command-line options in the style of the C `getopt()` function. Prefer argparse or optparse. |  |
+| [`profile`](https://docs.python.org/3.15/library/profile.html#module-profile) | Profiles programs in pure Python, which is slow. Use profiling.tracing instead. | <Badge type="warning" text="Deprecated" /> |
+
+## Removed Modules {#removed-modules}
+
+| Module | Purpose | Notes |
+|---|---|---|
+| [`aifc`](https://docs.python.org/3.15/library/aifc.html#module-aifc) | Read and wrote AIFF and AIFF-C audio files. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`asynchat`](https://docs.python.org/3.15/library/asynchat.html#module-asynchat) | Handled commands and responses on asynchronous sockets. Use asyncio. | <Badge type="danger" text="Removed in 3.12" /> |
+| [`asyncore`](https://docs.python.org/3.15/library/asyncore.html#module-asyncore) | Gave a loop for asynchronous socket handlers. Use asyncio. | <Badge type="danger" text="Removed in 3.12" /> |
+| [`audioop`](https://docs.python.org/3.15/library/audioop.html#module-audioop) | Did operations on raw audio fragments. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`cgi`](https://docs.python.org/3.15/library/cgi.html#module-cgi) | Supported CGI scripts and parsed form data. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`cgitb`](https://docs.python.org/3.15/library/cgitb.html#module-cgitb) | Showed detailed tracebacks for CGI scripts. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`chunk`](https://docs.python.org/3.15/library/chunk.html#module-chunk) | Read IFF chunked data. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`crypt`](https://docs.python.org/3.15/library/crypt.html#module-crypt) | Hashed Unix passwords. Use hashlib. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`distutils`](https://docs.python.org/3.15/library/distutils.html#module-distutils) | Built and installed Python packages. | <Badge type="danger" text="Removed in 3.12" /> |
+| [`imghdr`](https://docs.python.org/3.15/library/imghdr.html#module-imghdr) | Found the type of an image file. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`imp`](https://docs.python.org/3.15/library/imp.html#module-imp) | Gave access to the internals of import. Use importlib. | <Badge type="danger" text="Removed in 3.12" /> |
+| [`mailcap`](https://docs.python.org/3.15/library/mailcap.html#module-mailcap) | Read mailcap files. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`msilib`](https://docs.python.org/3.15/library/msilib.html#module-msilib) | Made Microsoft Installer (.msi) files. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`nis`](https://docs.python.org/3.15/library/nis.html#module-nis) | Used Sun NIS (Yellow Pages). | <Badge type="danger" text="Removed in 3.13" /> |
+| [`nntplib`](https://docs.python.org/3.15/library/nntplib.html#module-nntplib) | Gave an NNTP (Usenet news) client. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`ossaudiodev`](https://docs.python.org/3.15/library/ossaudiodev.html#module-ossaudiodev) | Used OSS audio devices. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`pipes`](https://docs.python.org/3.15/library/pipes.html#module-pipes) | Built shell pipelines. Use subprocess. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`smtpd`](https://docs.python.org/3.15/library/smtpd.html#module-smtpd) | Gave an SMTP server. | <Badge type="danger" text="Removed in 3.12" /> |
+| [`sndhdr`](https://docs.python.org/3.15/library/sndhdr.html#module-sndhdr) | Found the type of a sound file. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`spwd`](https://docs.python.org/3.15/library/spwd.html#module-spwd) | Read the Unix shadow password database. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`sunau`](https://docs.python.org/3.15/library/sunau.html#module-sunau) | Read and wrote Sun AU audio files. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`telnetlib`](https://docs.python.org/3.15/library/telnetlib.html#module-telnetlib) | Gave a Telnet client. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`uu`](https://docs.python.org/3.15/library/uu.html#module-uu) | Encoded and decoded uuencode data. | <Badge type="danger" text="Removed in 3.13" /> |
+| [`xdrlib`](https://docs.python.org/3.15/library/xdrlib.html#module-xdrlib) | Encoded and decoded XDR (External Data Representation) data. | <Badge type="danger" text="Removed in 3.13" /> |

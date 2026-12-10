@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Custom 404 page with a search box (SPEC 13). The box opens the built-in local search
+// Custom 404 page with a search box. The box opens the built-in local search
 // with the typed text, so the search works without a server.
 import { onMounted, ref } from 'vue'
 import { useData, withBase } from 'vitepress'

@@ -19,6 +19,73 @@ Search for the name in words when a search for the symbol gives no result.
 | `None` | none, null value | [None](/syntax/literals#none) |
 | `True` | true, boolean constant | [True and False](/syntax/literals#booleans) |
 | `def` | define function | [Function definition (def)](/syntax/functions-definition#def) |
+| `pass` | pass statement, no-op, placeholder | [Pass statement (pass, no-op)](/syntax/other-statements#pass) |
+| `del` | delete statement, remove name, item, or attribute | [Delete statement (del)](/syntax/other-statements#del) |
+| `if` | if statement, conditional, ternary, conditional expression | [If statement (if)](/syntax/conditionals#if) |
+| `elif` | else if, elif clause | [If with elif and else (if/elif/else)](/syntax/conditionals#if-elif-else) |
+| `else` | else clause, otherwise | [If with else (if/else)](/syntax/conditionals#if-else) |
+| `for` | for loop, iteration | [For loop (for)](/syntax/loops#for) |
+| `while` | while loop | [While loop (while)](/syntax/loops#while) |
+| `break` | break out of loop | [Break statement (break)](/syntax/loops#break) |
+| `continue` | continue to next iteration | [Continue statement (continue)](/syntax/loops#continue) |
+| `and` | and, logical and, boolean operator | [Logical operators (and, or, not, short-circuit)](/syntax/operators#logical) |
+| `or` | or, logical or, boolean operator | [Logical operators (and, or, not, short-circuit)](/syntax/operators#logical) |
+| `not` | not, logical negation, not in | [Logical operators (and, or, not, short-circuit)](/syntax/operators#logical) |
+| `in` | in, membership test | [Membership operators (in, not in)](/syntax/operators#membership) |
+| `is` | is, is not, identity test | [Identity operators (is, is not)](/syntax/operators#identity) |
+| `try` | try statement, catch errors | [Try and except (try, except)](/syntax/exceptions#try-except) |
+| `except` | except clause, catch exception, handler | [Try and except (try, except)](/syntax/exceptions#try-except) |
+| `finally` | finally clause, clean-up | [Finally clause (finally)](/syntax/exceptions#finally) |
+| `raise` | raise exception, throw error | [Raise statement (raise)](/syntax/exceptions#raise) |
+| `assert` | assert statement, check condition | [Assert statement (assert)](/syntax/exceptions#assert) |
+| `with` | with statement, context manager | [With statement (with)](/syntax/context-managers#with) |
+| `as` | as, alias; with as, except as, import as, match as (capture name) | [With and as (with ... as)](/syntax/context-managers#with-as) |
+| `return` | return statement, return value | [Return statement (return)](/syntax/functions-other#return) |
+| `global` | global statement, global variable | [Global statement (global)](/syntax/functions-other#global) |
+| `nonlocal` | nonlocal statement, enclosing variable | [Nonlocal statement (nonlocal)](/syntax/functions-other#nonlocal) |
+| `lambda` | lambda expression, anonymous function | [Lambda expression (lambda)](/syntax/functions-other#lambda) |
+| `yield` | yield statement, generator | [Yield statement (yield)](/syntax/generators#yield) |
+| `async` | async def, asynchronous, coroutine | [Coroutine function (async def)](/syntax/async#async-def) |
+| `await` | await expression, coroutine | [Await expression (await)](/syntax/async#await) |
+| `class` | class definition, define class | [Class statement (class)](/syntax/classes#class) |
+| `import` | import module, from import, lazy import | [Import statement (import)](/syntax/imports#import) |
+| `from` | from import, raise from, yield from | [From-import (from ... import)](/syntax/imports#from-import) |
+
+## Soft keywords {#soft-keywords}
+
+| Symbol | Name | Entry |
+|---|---|---|
+| `match` | match statement, pattern matching, switch | [Match statement (match, case)](/syntax/pattern-matching#match) |
+| `case` | case clause, pattern matching | [Match statement (match, case)](/syntax/pattern-matching#match) |
+| `_` | underscore, wildcard pattern, match anything | [Wildcard pattern (_, underscore)](/syntax/pattern-matching#wildcard) |
+| `lazy` | lazy import, deferred import | [Lazy imports (lazy import)](/syntax/imports#lazy-imports) |
+| `type` | type statement, type alias | [Type statement (type)](/syntax/type-hints#type-statement) |
+
+## Operators {#operators}
+
+| Symbol | Name | Entry |
+|---|---|---|
+| `+` | plus, add, addition, unary plus | [Arithmetic operators (+, -, *, /, //, %, **)](/syntax/operators#arithmetic) |
+| `-` | minus, subtract, subtraction, negation, set difference | [Arithmetic operators (+, -, *, /, //, %, **)](/syntax/operators#arithmetic) |
+| `*` | star, asterisk, multiply, multiplication, repeat, unpack | [Arithmetic operators (+, -, *, /, //, %, **)](/syntax/operators#arithmetic) |
+| `**` | double star, power, exponent, exponentiation | [Arithmetic operators (+, -, *, /, //, %, **)](/syntax/operators#arithmetic) |
+| `/` | slash, divide, true division | [Arithmetic operators (+, -, *, /, //, %, **)](/syntax/operators#arithmetic) |
+| `//` | double slash, floor division, integer division | [Arithmetic operators (+, -, *, /, //, %, **)](/syntax/operators#arithmetic) |
+| `%` | percent, modulo, remainder, modulus | [Arithmetic operators (+, -, *, /, //, %, **)](/syntax/operators#arithmetic) |
+| `@` | at sign, matrix multiplication, matmul | [Matrix multiplication (@)](/syntax/operators#matmul) |
+| `<<` | left shift, shift left, bit shift | [Bitwise operators and shifts (&, \|, ^, ~, <<, >>)](/syntax/operators#bitwise) |
+| `>>` | right shift, shift right, bit shift | [Bitwise operators and shifts (&, \|, ^, ~, <<, >>)](/syntax/operators#bitwise) |
+| `&` | ampersand, bitwise and, set intersection | [Bitwise operators and shifts (&, \|, ^, ~, <<, >>)](/syntax/operators#bitwise) |
+| `\|` | pipe, vertical bar, bitwise or, set union, dict merge | [Set and dictionary operators (\|, &, -, ^, dict merge)](/syntax/operators#set-dict-operators) |
+| `^` | caret, bitwise xor, exclusive or, symmetric difference | [Bitwise operators and shifts (&, \|, ^, ~, <<, >>)](/syntax/operators#bitwise) |
+| `~` | tilde, bitwise not, invert, inverse | [Unary operators (+x, -x, ~x)](/syntax/operators#unary) |
+| `:=` | walrus, assignment expression, named expression | [Assignment expression (:=, walrus)](/syntax/operators#assignment-expression) |
+| `<` | less than, comparison | [Comparison operators (==, !=, <, >, <=, >=, chained)](/syntax/operators#comparison) |
+| `>` | greater than, comparison | [Comparison operators (==, !=, <, >, <=, >=, chained)](/syntax/operators#comparison) |
+| `<=` | less than or equal, comparison | [Comparison operators (==, !=, <, >, <=, >=, chained)](/syntax/operators#comparison) |
+| `>=` | greater than or equal, comparison | [Comparison operators (==, !=, <, >, <=, >=, chained)](/syntax/operators#comparison) |
+| `==` | equals, equal to, equality comparison | [Comparison operators (==, !=, <, >, <=, >=, chained)](/syntax/operators#comparison) |
+| `!=` | not equal, inequality comparison | [Comparison operators (==, !=, <, >, <=, >=, chained)](/syntax/operators#comparison) |
 
 ## Delimiters {#delimiters}
 
@@ -40,3 +107,14 @@ Search for the name in words when a search for the symbol gives no result.
 | `^=` | caret equals, augmented bitwise XOR | [Augmented assignment (+=, -=, and others)](/syntax/assignment#augmented) |
 | `>>=` | right shift equals, augmented right shift | [Augmented assignment (+=, -=, and others)](/syntax/assignment#augmented) |
 | `<<=` | left shift equals, augmented left shift | [Augmented assignment (+=, -=, and others)](/syntax/assignment#augmented) |
+| `:` | colon, starts a block | [Indentation and blocks (: then indent)](/syntax/program-structure#indentation) |
+| `;` | semicolon, statement separator | [Semicolons (;, statement separator)](/syntax/program-structure#semicolons) |
+| `!` | exclamation mark, bang, conversion in f-string field (!r !s !a) | [Conversion (!r, !s, !a, exclamation mark)](/syntax/f-strings#conversion) |
+| `(` | left parenthesis, open paren, group, call, tuple | [Parentheses and grouping (( ), tuples with commas)](/syntax/operators#grouping) |
+| `)` | right parenthesis, close paren, group, call, tuple | [Parentheses and grouping (( ), tuples with commas)](/syntax/operators#grouping) |
+| `[` | left bracket, open square bracket, list, index, subscript | [Indexing (s[i], negative index)](/syntax/indexing-and-slicing#indexing) |
+| `]` | right bracket, close square bracket, list, index, subscript | [Indexing (s[i], negative index)](/syntax/indexing-and-slicing#indexing) |
+| `{` | left brace, open curly bracket, dict, set display | [Dictionary display ({k: v})](/syntax/comprehensions#dict-display) |
+| `}` | right brace, close curly bracket, dict, set display | [Dictionary display ({k: v})](/syntax/comprehensions#dict-display) |
+| `,` | comma, tuple, separator | [Parentheses and grouping (( ), tuples with commas)](/syntax/operators#grouping) |
+| `.` | dot, period, attribute access, member access | [Primaries (attribute ., subscription [], call ())](/syntax/operators#primaries) |

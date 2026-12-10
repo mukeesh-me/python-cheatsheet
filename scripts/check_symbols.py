@@ -1,4 +1,4 @@
-"""Check that each keyword, soft keyword, operator, and delimiter has a row (SPEC 9, 10).
+"""Check that each keyword, soft keyword, operator, and delimiter has a row.
 
 Sources of truth (Python 3.15): keyword.kwlist, keyword.softkwlist, token.EXACT_TOKEN_TYPES.
 The script also reads every quoted token in data/python-3.15.gram and reports any token

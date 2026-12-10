@@ -1,986 +1,1357 @@
 {
  "__future__": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "__main__": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "_thread": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "_tkinter": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "abc": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "aifc": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "annotationlib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "argparse": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Command-line interface libraries"
  },
  "array": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "ast": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "asynchat": {
   "deprecated": true,
-  "removed_in": "3.12"
+  "removed_in": "3.12",
+  "category": "Removed Modules"
  },
  "asyncio": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Networking and Interprocess Communication"
  },
  "asyncore": {
   "deprecated": true,
-  "removed_in": "3.12"
+  "removed_in": "3.12",
+  "category": "Removed Modules"
  },
  "atexit": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "audioop": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "base64": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "bdb": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "binascii": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "bisect": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "builtins": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "bz2": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Compression and Archiving"
  },
  "calendar": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "cgi": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "cgitb": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "chunk": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "cmath": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Numeric and Mathematical Modules"
  },
  "cmd": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Command-line interface libraries"
  },
  "code": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Custom Python Interpreters"
  },
  "codecs": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Binary Data Services"
  },
  "codeop": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Custom Python Interpreters"
  },
  "collections": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "collections.abc": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "colorsys": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Multimedia Services"
  },
  "compileall": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "compression": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Compression and Archiving"
  },
  "compression.zstd": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Compression and Archiving"
  },
  "concurrent.futures": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "concurrent.interpreters": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "configparser": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File Formats"
  },
  "contextlib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "contextvars": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "copy": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "copyreg": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence"
  },
  "crypt": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "csv": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File Formats"
  },
  "ctypes": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "ctypes.wintypes": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "curses": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Command-line interface libraries",
+  "platforms": [
+   "Unix"
+  ]
  },
  "curses.ascii": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Command-line interface libraries"
  },
  "curses.panel": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Command-line interface libraries"
  },
  "curses.textpad": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Command-line interface libraries"
  },
  "dataclasses": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "datetime": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "dbm": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence"
  },
  "dbm.dumb": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence"
  },
  "dbm.gnu": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence",
+  "platforms": [
+   "Unix"
+  ]
  },
  "dbm.ndbm": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence",
+  "platforms": [
+   "Unix"
+  ]
  },
  "dbm.sqlite3": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence"
  },
  "decimal": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Numeric and Mathematical Modules"
  },
  "difflib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Text Processing Services"
  },
  "dis": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "distutils": {
   "deprecated": true,
-  "removed_in": "3.12"
+  "removed_in": "3.12",
+  "category": "Removed Modules"
  },
  "doctest": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "email": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.charset": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.contentmanager": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.encoders": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.errors": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.generator": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.header": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.headerregistry": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.iterators": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.message": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.mime": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.mime.application": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.mime.audio": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.mime.base": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.mime.image": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.mime.message": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.mime.multipart": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.mime.nonmultipart": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.mime.text": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.parser": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.policy": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "email.utils": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "encodings": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Binary Data Services"
  },
  "encodings.idna": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Binary Data Services"
  },
  "encodings.mbcs": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Binary Data Services",
+  "platforms": [
+   "Windows"
+  ]
  },
  "encodings.utf_8_sig": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Binary Data Services"
  },
  "ensurepip": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Software Packaging and Distribution"
  },
  "enum": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "errno": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "faulthandler": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "fcntl": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "filecmp": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "fileinput": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Command-line interface libraries"
  },
  "fnmatch": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "fractions": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Numeric and Mathematical Modules"
  },
  "ftplib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "functools": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Functional Programming Modules"
  },
  "gc": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "getopt": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Superseded modules"
  },
  "getpass": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Command-line interface libraries"
  },
  "gettext": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internationalization"
  },
  "glob": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "graphlib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "grp": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "gzip": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Compression and Archiving"
  },
  "hashlib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Cryptographic Services"
  },
  "heapq": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "hmac": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Cryptographic Services"
  },
  "html": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "html.entities": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "html.parser": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "http": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "http.client": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "http.cookiejar": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "http.cookies": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "http.server": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "idlelib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "imaplib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "imghdr": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "imp": {
   "deprecated": true,
-  "removed_in": "3.12"
+  "removed_in": "3.12",
+  "category": "Removed Modules"
  },
  "importlib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "importlib.abc": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "importlib.machinery": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "importlib.metadata": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "importlib.resources": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "importlib.resources.abc": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "importlib.util": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "inspect": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "io": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "ipaddress": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "itertools": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Functional Programming Modules"
  },
  "json": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "json.tool": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "keyword": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "linecache": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "locale": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internationalization"
  },
  "logging": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "logging.config": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "logging.handlers": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "lzma": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Compression and Archiving"
  },
  "mailbox": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "mailcap": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "marshal": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence"
  },
  "math": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Numeric and Mathematical Modules"
  },
  "math.integer": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Numeric and Mathematical Modules"
  },
  "mimetypes": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "mmap": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Networking and Interprocess Communication"
  },
  "modulefinder": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "msilib": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "msvcrt": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "MS Windows Specific Services",
+  "platforms": [
+   "Windows"
+  ]
  },
  "multiprocessing": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "multiprocessing.connection": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "multiprocessing.dummy": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "multiprocessing.managers": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "multiprocessing.pool": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "multiprocessing.shared_memory": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "multiprocessing.sharedctypes": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "netrc": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File Formats"
  },
  "nis": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "nntplib": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "numbers": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Numeric and Mathematical Modules"
  },
  "operator": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Functional Programming Modules"
  },
  "optparse": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Command-line interface libraries"
  },
  "os": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "os.path": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "ossaudiodev": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "pathlib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "pathlib.types": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "pdb": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "pickle": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence"
  },
  "pickletools": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "pipes": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "pkgutil": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "platform": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "plistlib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File Formats"
  },
  "poplib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "posix": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "pprint": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "profile": {
-  "deprecated": true
+  "deprecated": true,
+  "category": "Superseded modules"
  },
  "profiling": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "profiling.sampling": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "profiling.tracing": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "pstats": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "pty": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "pwd": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "py_compile": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "pyclbr": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "pydoc": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "queue": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "quopri": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Data Handling"
  },
  "random": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Numeric and Mathematical Modules"
  },
  "re": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Text Processing Services"
  },
  "readline": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Text Processing Services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "reprlib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "resource": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "rlcompleter": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Text Processing Services"
  },
  "runpy": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "sched": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "secrets": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Cryptographic Services"
  },
  "select": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Networking and Interprocess Communication"
  },
  "selectors": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Networking and Interprocess Communication"
  },
  "shelve": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence"
  },
  "shlex": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services"
  },
  "shutil": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "signal": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Networking and Interprocess Communication"
  },
  "site": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "sitecustomize": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "smtpd": {
   "deprecated": true,
-  "removed_in": "3.12"
+  "removed_in": "3.12",
+  "category": "Removed Modules"
  },
  "smtplib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "sndhdr": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "socket": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Networking and Interprocess Communication"
  },
  "socketserver": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "spwd": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "sqlite3": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Persistence"
  },
  "ssl": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Networking and Interprocess Communication"
  },
  "stat": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "statistics": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Numeric and Mathematical Modules"
  },
  "string": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Text Processing Services"
  },
  "string.templatelib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Text Processing Services"
  },
  "stringprep": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Text Processing Services"
  },
  "struct": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Binary Data Services"
  },
  "subprocess": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "sunau": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "symtable": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "sys": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "sys.monitoring": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "sysconfig": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "syslog": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "tabnanny": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "tarfile": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Compression and Archiving"
  },
  "telnetlib": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "tempfile": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File and Directory Access"
  },
  "termios": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "test": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "test.regrtest": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "test.support": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "test.support.bytecode_helper": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "test.support.import_helper": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "test.support.os_helper": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "test.support.script_helper": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "test.support.socket_helper": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "test.support.threading_helper": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "test.support.warnings_helper": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "textwrap": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Text Processing Services"
  },
  "threading": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Concurrent Execution"
  },
  "time": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Generic Operating System Services"
  },
  "timeit": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "tkinter": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.colorchooser": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.commondialog": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.dialog": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.dnd": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.filedialog": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.font": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.messagebox": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.scrolledtext": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.simpledialog": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "tkinter.ttk": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "token": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "tokenize": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Language Services"
  },
  "tomllib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "File Formats"
  },
  "trace": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "traceback": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "tracemalloc": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Debugging and profiling"
  },
  "tty": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Unix-specific services",
+  "platforms": [
+   "Unix"
+  ]
  },
  "turtle": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "turtledemo": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Graphical user interfaces with Tk"
  },
  "types": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "typing": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "unicodedata": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Text Processing Services"
  },
  "unittest": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "unittest.mock": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Development Tools"
  },
  "urllib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "urllib.error": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "urllib.parse": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "urllib.request": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "urllib.response": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "urllib.robotparser": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "usercustomize": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "uu": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "uuid": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "venv": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Software Packaging and Distribution"
  },
  "warnings": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Python Runtime Services"
  },
  "wave": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Multimedia Services"
  },
  "weakref": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  },
  "webbrowser": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "winreg": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "MS Windows Specific Services",
+  "platforms": [
+   "Windows"
+  ]
  },
  "winsound": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "MS Windows Specific Services",
+  "platforms": [
+   "Windows"
+  ]
  },
  "wsgiref": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "wsgiref.handlers": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "wsgiref.headers": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "wsgiref.simple_server": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "wsgiref.types": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "wsgiref.util": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "wsgiref.validate": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "xdrlib": {
   "deprecated": true,
-  "removed_in": "3.13"
+  "removed_in": "3.13",
+  "category": "Removed Modules"
  },
  "xml": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.dom": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.dom.minidom": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.dom.pulldom": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.etree.ElementInclude": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.etree.ElementTree": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.parsers.expat": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.parsers.expat.errors": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.parsers.expat.model": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.sax": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.sax.handler": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.sax.saxutils": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xml.sax.xmlreader": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Structured Markup Processing Tools"
  },
  "xmlrpc": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "xmlrpc.client": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "xmlrpc.server": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Internet Protocols and Support"
  },
  "zipapp": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Software Packaging and Distribution"
  },
  "zipfile": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Compression and Archiving"
  },
  "zipimport": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Importing Modules"
  },
  "zlib": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Compression and Archiving"
  },
  "zoneinfo": {
-  "deprecated": false
+  "deprecated": false,
+  "category": "Data Types"
  }
 }

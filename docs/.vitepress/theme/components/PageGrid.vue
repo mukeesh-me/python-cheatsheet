@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Home page grid: every page, grouped like the sidebar (SPEC 4.2).
+// Home page grid: every page, grouped like the sidebar.
 import { computed } from 'vue'
 import { useData, withBase, type DefaultTheme } from 'vitepress'
 

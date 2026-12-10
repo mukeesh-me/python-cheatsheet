@@ -1,4 +1,4 @@
-# Validates, builds, and deploys the site to GitHub Pages on each push to main (SPEC 13).
+# Validates, builds, and deploys the site to GitHub Pages on each push to main.
 name: Deploy
 
 on:

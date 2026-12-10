@@ -1,4 +1,4 @@
-"""Check the entry contract (SPEC 8.1), the writing rules (SPEC 8.5), and official links.
+"""Check the entry contract, the writing rules, and official links.
 
 Applies to every '##' entry on pages in docs/syntax, docs/types, and docs/builtins.
 A page can opt out of the entry structure with `entries: false` in its frontmatter
@@ -14,14 +14,14 @@ Each entry must have, in this order:
   7. exactly one <DocLink href="..." />, last
 
 Every DocLink on every page must point to an anchor that exists in data/objects-3.15.inv.
-Each <!-- VERIFY --> mark is a gap (SPEC 15.6). Sentences over 20 words are notes.
+Each <!-- VERIFY --> mark is a gap. Sentences over 20 words are notes.
 """
 
 from __future__ import annotations
 
 import re
 
-from _common import ROOT, PY_VERSION, Result, all_pages, check_doc_url, cli, content_pages, strip_code
+from _common import ROOT, PY_VERSION, Result, all_pages, check_doc_url, cli, content_pages, is_selected, strip_code
 
 BANNED = re.compile(r"\b(simply|just|obviously|easy|easily)\b", re.I)
 DOCLINK = re.compile(r'<DocLink\s+href="([^"]+)"[^>]*/>')
@@ -139,6 +139,8 @@ def run() -> Result:
     r = Result("check_entries")
     pages = all_pages()
     for rel, page in pages.items():
+        if not is_selected(page.path):
+            continue
         path = page.path.relative_to(ROOT)
         for m in DOCLINK.finditer(page.text):
             if msg := check_doc_url(m.group(1)):
@@ -149,12 +151,14 @@ def run() -> Result:
                 r.gaps.append(f"{path}:{i}: unverified statement ({VERIFY})")
 
     for page in content_pages():
+        if not is_selected(page.path):
+            continue
         rel = page.rel
         lines = list(enumerate(page.text.splitlines(), 1))
         for n, line in _prose_lines(lines):
             prose = re.sub(r"<[^>]+>", "", strip_code(line))
             if m := BANNED.search(prose):
-                r.errors.append(f"docs/{rel}.md:{n}: do not use the word {m.group(0)!r} (SPEC 8.5)")
+                r.errors.append(f"docs/{rel}.md:{n}: do not use the word {m.group(0)!r}")
             if line.lstrip().startswith(("|", "#", "<")):
                 continue
             for s in _sentences(line):
@@ -170,4 +174,4 @@ def run() -> Result:
 
 
 if __name__ == "__main__":
-    cli(run, __doc__.splitlines()[0])
+    cli(run, __doc__.splitlines()[0], page_filter=True)

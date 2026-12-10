@@ -6,7 +6,7 @@ Every completeness script reports two kinds of findings:
 * gaps: something is not written yet (an uncovered grammar rule, a missing method).
   Fails unless the script runs with ``--allow-gaps``.
 
-A phase is complete when its scripts pass without ``--allow-gaps`` (SPEC 14).
+The reference is complete when every script passes without ``--allow-gaps``.
 """
 
 from __future__ import annotations
@@ -30,7 +30,7 @@ INVENTORY = DATA / f"objects-{PY_VERSION}.inv"
 GRAMMAR = DATA / f"python-{PY_VERSION}.gram"
 MODINDEX = DATA / f"modindex-{PY_VERSION}.json"
 
-# Folders that hold hand-written reference entries (SPEC 7.1 to 7.3).
+# Folders that hold hand-written reference entries.
 CONTENT_DIRS = ("syntax", "types", "builtins")
 
 
@@ -72,9 +72,23 @@ class Result:
             print(f"  ({len(self.gaps)} gaps hidden; run without --quiet to list)")
 
 
-def cli(run, description: str) -> None:
-    """Standard command-line wrapper for a check script."""
+# Pages selected on the command line (see cli(page_filter=True)). Empty: all pages.
+SELECTED_PAGES: set[Path] = set()
+
+
+def is_selected(path: Path) -> bool:
+    return not SELECTED_PAGES or path.resolve() in SELECTED_PAGES
+
+
+def cli(run, description: str, page_filter: bool = False) -> None:
+    """Standard command-line wrapper for a check script.
+
+    With page_filter=True, the script accepts Markdown paths and checks only those pages.
+    Anchor resolution still sees every page.
+    """
     parser = argparse.ArgumentParser(description=description)
+    if page_filter:
+        parser.add_argument("pages", nargs="*", type=Path, help="Check only these Markdown files.")
     parser.add_argument(
         "--allow-gaps",
         action="store_true",
@@ -82,6 +96,8 @@ def cli(run, description: str) -> None:
     )
     parser.add_argument("--quiet", action="store_true", help="Do not list gaps and notes.")
     args = parser.parse_args()
+    if page_filter:
+        SELECTED_PAGES.update(p.resolve() for p in args.pages)
     result: Result = run()
     result.report(args.allow_gaps, verbose=not args.quiet)
     sys.exit(0 if result.ok(args.allow_gaps) else 1)

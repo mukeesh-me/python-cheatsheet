@@ -1,4 +1,4 @@
-# Validation scripts: Python 3.15 standard library plus PyYAML (SPEC 5.4).
+# Validation scripts: Python 3.15 standard library plus PyYAML.
 # Install with: pip install --require-hashes -r requirements-dev.txt
 pyyaml==6.0.4 \
     --hash=sha256:c57e40928738c4a202852759f9e1ee2c7063429a9469ee1ac15651bbf7d69963 \

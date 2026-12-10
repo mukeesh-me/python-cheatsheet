@@ -22,7 +22,7 @@ SOFTWARE.
 
 ---------------------------------------------------------------------------
 
-Third-party files in data/ keep their own licenses (SPEC 12.3):
+Third-party files in data/ keep their own licenses:
 
 * data/python-3.15.gram and data/objects-3.15.inv come from CPython and the
   Python documentation. Copyright (c) 2001 Python Software Foundation.

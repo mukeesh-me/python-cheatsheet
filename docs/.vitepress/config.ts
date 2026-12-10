@@ -1,13 +1,14 @@
 import { existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { defineConfig, type DefaultTheme } from 'vitepress'
+import { miniSearchOptions, searchOptions } from './search.ts'
 
 const docsDir = fileURLToPath(new URL('..', import.meta.url))
 
 type Page = [text: string, link: string]
 type Group = { text: string; pages?: Page[]; groups?: { text: string; pages: Page[] }[] }
 
-// Every page of the site (SPEC 7). A page appears in the sidebar and on the home grid
+// Every page of the site. A page appears in the sidebar and on the home grid
 // only when its Markdown file exists, so the navigation never has dead links.
 const NAV: Group[] = [
   {
@@ -140,13 +141,21 @@ export default defineConfig({
   base: process.env.VITEPRESS_BASE || '/',
   cleanUrls: true,
   lastUpdated: false,
-  // The default dead-link check stays on (SPEC 13). Do not set ignoreDeadLinks.
+  // The default dead-link check stays on. Do not set ignoreDeadLinks.
 
   markdown: {
     // Shiki has no "pycon" grammar. Highlight it as Python; the copy handler still sees
-    // the "language-pycon" class and removes prompts and output (SPEC 8.4).
+    // the "language-pycon" class and removes prompts and output.
     languageAlias: { pycon: 'python' },
-    theme: { light: 'github-light', dark: 'github-dark' },
+    // High-contrast themes: the token colors of github-light and github-dark (comments, strings,
+    // the red >>> prompt) are below WCAG AA on the code block background (see ui.test.ts).
+    theme: { light: 'github-light-high-contrast', dark: 'github-dark-high-contrast' },
+    // Inline code such as `{{` or `{x:{w}}` must not be read as a Vue interpolation.
+    // VitePress marks code blocks v-pre; do the same for inline code.
+    config(md) {
+      const render = md.renderer.rules.code_inline!
+      md.renderer.rules.code_inline = (...args) => render(...args).replace(/^<code/, '<code v-pre')
+    },
   },
 
   themeConfig: {
@@ -156,9 +165,8 @@ export default defineConfig({
       provider: 'local',
       options: {
         detailedView: true,
-        miniSearch: {
-          searchOptions: { fuzzy: 0.2, prefix: true, boost: { title: 4, text: 2, titles: 1 } },
-        },
+        // Custom tokenizer keeps operators such as := and ** searchable.
+        miniSearch: { options: miniSearchOptions, searchOptions },
       },
     },
     docFooter: { prev: false, next: false },

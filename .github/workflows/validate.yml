@@ -1,4 +1,4 @@
-# Runs every check and the site build (SPEC 13). deploy.yml reuses this workflow.
+# Runs every check and the site build. deploy.yml reuses this workflow.
 name: Validate
 
 on:
@@ -44,30 +44,37 @@ jobs:
       - name: Test the copy handler
         run: npm test
 
-      # Gate flags (SPEC 14). Remove --allow-gaps from a check when its phase ends:
-      #   Phase 1: check_syntax_map, check_symbols. Phase 2: check_builtins, check_type_methods.
-      #   Phase 3: gen_stdlib_index. Done (SPEC 16): check_entries (no VERIFY marks left).
+      # Every check is strict: a gap fails the build.
       - name: Check snippets
         run: python scripts/check_snippets.py
       - name: Check entry contract and official links
-        run: python scripts/check_entries.py --allow-gaps
+        run: python scripts/check_entries.py --quiet
       - name: Check grammar coverage
-        run: python scripts/check_syntax_map.py --allow-gaps --quiet
+        run: python scripts/check_syntax_map.py --quiet
       - name: Check symbols
-        run: python scripts/check_symbols.py --allow-gaps --quiet
+        run: python scripts/check_symbols.py --quiet
       - name: Check built-ins
-        run: python scripts/check_builtins.py --allow-gaps --quiet
+        run: python scripts/check_builtins.py --quiet
       - name: Check type methods
-        run: python scripts/check_type_methods.py --allow-gaps --quiet
+        run: python scripts/check_type_methods.py --quiet
 
       - name: Generate pages
         run: |
-          python scripts/gen_stdlib_index.py --allow-gaps --quiet
+          python scripts/gen_stdlib_index.py --quiet
           python scripts/gen_symbols_page.py
+          python scripts/gen_a_to_z.py --quiet
           python scripts/gen_coverage_page.py
 
       - name: Build site
         run: npm run build
+
+      - name: Test search
+        run: npm run test:search
+
+      # Headless Chrome (preinstalled on the ubuntu-24.04 runner image) checks the sidebar,
+      # outline, search keys, themes, phone layout, stdlib filter, 404 page, and AA contrast.
+      - name: Test layout in a browser
+        run: npm run test:ui
 
       - name: Upload GitHub Pages artifact
         if: inputs.upload-pages
