@@ -1,0 +1,10 @@
+# Module -> category, purpose, platform (SPEC 7.4). Read by scripts/gen_stdlib_index.py.
+# Categories in the order of https://docs.python.org/3.15/library/index.html.
+# Write each purpose as original text (SPEC 12.2). Filled in Phase 3.
+#
+# Example:
+# Text Processing Services:
+#   re: Regular expressions.
+# Unix Specific Services:
+#   fcntl: {purpose: File and I/O control calls., platform: Unix}
+{}

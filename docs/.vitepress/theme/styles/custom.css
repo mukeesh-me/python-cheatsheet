@@ -1,0 +1,78 @@
+/* Compact spacing for dense lookup pages (SPEC 4.2). No animations, no gradients. */
+
+:root {
+  --vp-layout-max-width: 1600px;
+}
+
+/* No transitions or animations anywhere. */
+*,
+*::before,
+*::after {
+  transition: none !important;
+  animation: none !important;
+}
+
+.VPDoc .content-container {
+  max-width: 900px;
+}
+
+.vp-doc h1 {
+  margin-bottom: 8px;
+}
+
+.vp-doc h2 {
+  margin: 32px 0 8px;
+  padding-top: 16px;
+  font-size: 20px;
+}
+
+.vp-doc h3 {
+  margin: 20px 0 6px;
+  font-size: 16px;
+}
+
+.vp-doc p,
+.vp-doc ul,
+.vp-doc ol {
+  margin: 8px 0;
+}
+
+/* Tables: compact cells, monospace first column (the syntax form), own scroll container. */
+.vp-doc table {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.vp-doc th,
+.vp-doc td {
+  padding: 4px 10px;
+}
+
+.vp-doc td:first-child {
+  font-family: var(--vp-font-family-mono);
+  white-space: nowrap;
+}
+
+/* Code blocks */
+.vp-doc div[class*='language-'] {
+  margin: 8px 0;
+}
+
+.vp-doc div[class*='language-'] pre {
+  padding: 12px 0;
+}
+
+.vp-doc div[class*='language-'] code {
+  font-size: 13.5px;
+}
+
+/* Sidebar: denser items. */
+.VPSidebarItem.level-1 .text,
+.VPSidebarItem.level-2 .text {
+  font-size: 13.5px;
+}
+
+.VPSidebarItem.level-1 .item,
+.VPSidebarItem.level-2 .item {
+  padding: 2px 0;
+}

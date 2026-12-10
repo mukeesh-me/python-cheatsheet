@@ -1,0 +1,986 @@
+{
+ "__future__": {
+  "deprecated": false
+ },
+ "__main__": {
+  "deprecated": false
+ },
+ "_thread": {
+  "deprecated": false
+ },
+ "_tkinter": {
+  "deprecated": false
+ },
+ "abc": {
+  "deprecated": false
+ },
+ "aifc": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "annotationlib": {
+  "deprecated": false
+ },
+ "argparse": {
+  "deprecated": false
+ },
+ "array": {
+  "deprecated": false
+ },
+ "ast": {
+  "deprecated": false
+ },
+ "asynchat": {
+  "deprecated": true,
+  "removed_in": "3.12"
+ },
+ "asyncio": {
+  "deprecated": false
+ },
+ "asyncore": {
+  "deprecated": true,
+  "removed_in": "3.12"
+ },
+ "atexit": {
+  "deprecated": false
+ },
+ "audioop": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "base64": {
+  "deprecated": false
+ },
+ "bdb": {
+  "deprecated": false
+ },
+ "binascii": {
+  "deprecated": false
+ },
+ "bisect": {
+  "deprecated": false
+ },
+ "builtins": {
+  "deprecated": false
+ },
+ "bz2": {
+  "deprecated": false
+ },
+ "calendar": {
+  "deprecated": false
+ },
+ "cgi": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "cgitb": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "chunk": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "cmath": {
+  "deprecated": false
+ },
+ "cmd": {
+  "deprecated": false
+ },
+ "code": {
+  "deprecated": false
+ },
+ "codecs": {
+  "deprecated": false
+ },
+ "codeop": {
+  "deprecated": false
+ },
+ "collections": {
+  "deprecated": false
+ },
+ "collections.abc": {
+  "deprecated": false
+ },
+ "colorsys": {
+  "deprecated": false
+ },
+ "compileall": {
+  "deprecated": false
+ },
+ "compression": {
+  "deprecated": false
+ },
+ "compression.zstd": {
+  "deprecated": false
+ },
+ "concurrent.futures": {
+  "deprecated": false
+ },
+ "concurrent.interpreters": {
+  "deprecated": false
+ },
+ "configparser": {
+  "deprecated": false
+ },
+ "contextlib": {
+  "deprecated": false
+ },
+ "contextvars": {
+  "deprecated": false
+ },
+ "copy": {
+  "deprecated": false
+ },
+ "copyreg": {
+  "deprecated": false
+ },
+ "crypt": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "csv": {
+  "deprecated": false
+ },
+ "ctypes": {
+  "deprecated": false
+ },
+ "ctypes.wintypes": {
+  "deprecated": false
+ },
+ "curses": {
+  "deprecated": false
+ },
+ "curses.ascii": {
+  "deprecated": false
+ },
+ "curses.panel": {
+  "deprecated": false
+ },
+ "curses.textpad": {
+  "deprecated": false
+ },
+ "dataclasses": {
+  "deprecated": false
+ },
+ "datetime": {
+  "deprecated": false
+ },
+ "dbm": {
+  "deprecated": false
+ },
+ "dbm.dumb": {
+  "deprecated": false
+ },
+ "dbm.gnu": {
+  "deprecated": false
+ },
+ "dbm.ndbm": {
+  "deprecated": false
+ },
+ "dbm.sqlite3": {
+  "deprecated": false
+ },
+ "decimal": {
+  "deprecated": false
+ },
+ "difflib": {
+  "deprecated": false
+ },
+ "dis": {
+  "deprecated": false
+ },
+ "distutils": {
+  "deprecated": true,
+  "removed_in": "3.12"
+ },
+ "doctest": {
+  "deprecated": false
+ },
+ "email": {
+  "deprecated": false
+ },
+ "email.charset": {
+  "deprecated": false
+ },
+ "email.contentmanager": {
+  "deprecated": false
+ },
+ "email.encoders": {
+  "deprecated": false
+ },
+ "email.errors": {
+  "deprecated": false
+ },
+ "email.generator": {
+  "deprecated": false
+ },
+ "email.header": {
+  "deprecated": false
+ },
+ "email.headerregistry": {
+  "deprecated": false
+ },
+ "email.iterators": {
+  "deprecated": false
+ },
+ "email.message": {
+  "deprecated": false
+ },
+ "email.mime": {
+  "deprecated": false
+ },
+ "email.mime.application": {
+  "deprecated": false
+ },
+ "email.mime.audio": {
+  "deprecated": false
+ },
+ "email.mime.base": {
+  "deprecated": false
+ },
+ "email.mime.image": {
+  "deprecated": false
+ },
+ "email.mime.message": {
+  "deprecated": false
+ },
+ "email.mime.multipart": {
+  "deprecated": false
+ },
+ "email.mime.nonmultipart": {
+  "deprecated": false
+ },
+ "email.mime.text": {
+  "deprecated": false
+ },
+ "email.parser": {
+  "deprecated": false
+ },
+ "email.policy": {
+  "deprecated": false
+ },
+ "email.utils": {
+  "deprecated": false
+ },
+ "encodings": {
+  "deprecated": false
+ },
+ "encodings.idna": {
+  "deprecated": false
+ },
+ "encodings.mbcs": {
+  "deprecated": false
+ },
+ "encodings.utf_8_sig": {
+  "deprecated": false
+ },
+ "ensurepip": {
+  "deprecated": false
+ },
+ "enum": {
+  "deprecated": false
+ },
+ "errno": {
+  "deprecated": false
+ },
+ "faulthandler": {
+  "deprecated": false
+ },
+ "fcntl": {
+  "deprecated": false
+ },
+ "filecmp": {
+  "deprecated": false
+ },
+ "fileinput": {
+  "deprecated": false
+ },
+ "fnmatch": {
+  "deprecated": false
+ },
+ "fractions": {
+  "deprecated": false
+ },
+ "ftplib": {
+  "deprecated": false
+ },
+ "functools": {
+  "deprecated": false
+ },
+ "gc": {
+  "deprecated": false
+ },
+ "getopt": {
+  "deprecated": false
+ },
+ "getpass": {
+  "deprecated": false
+ },
+ "gettext": {
+  "deprecated": false
+ },
+ "glob": {
+  "deprecated": false
+ },
+ "graphlib": {
+  "deprecated": false
+ },
+ "grp": {
+  "deprecated": false
+ },
+ "gzip": {
+  "deprecated": false
+ },
+ "hashlib": {
+  "deprecated": false
+ },
+ "heapq": {
+  "deprecated": false
+ },
+ "hmac": {
+  "deprecated": false
+ },
+ "html": {
+  "deprecated": false
+ },
+ "html.entities": {
+  "deprecated": false
+ },
+ "html.parser": {
+  "deprecated": false
+ },
+ "http": {
+  "deprecated": false
+ },
+ "http.client": {
+  "deprecated": false
+ },
+ "http.cookiejar": {
+  "deprecated": false
+ },
+ "http.cookies": {
+  "deprecated": false
+ },
+ "http.server": {
+  "deprecated": false
+ },
+ "idlelib": {
+  "deprecated": false
+ },
+ "imaplib": {
+  "deprecated": false
+ },
+ "imghdr": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "imp": {
+  "deprecated": true,
+  "removed_in": "3.12"
+ },
+ "importlib": {
+  "deprecated": false
+ },
+ "importlib.abc": {
+  "deprecated": false
+ },
+ "importlib.machinery": {
+  "deprecated": false
+ },
+ "importlib.metadata": {
+  "deprecated": false
+ },
+ "importlib.resources": {
+  "deprecated": false
+ },
+ "importlib.resources.abc": {
+  "deprecated": false
+ },
+ "importlib.util": {
+  "deprecated": false
+ },
+ "inspect": {
+  "deprecated": false
+ },
+ "io": {
+  "deprecated": false
+ },
+ "ipaddress": {
+  "deprecated": false
+ },
+ "itertools": {
+  "deprecated": false
+ },
+ "json": {
+  "deprecated": false
+ },
+ "json.tool": {
+  "deprecated": false
+ },
+ "keyword": {
+  "deprecated": false
+ },
+ "linecache": {
+  "deprecated": false
+ },
+ "locale": {
+  "deprecated": false
+ },
+ "logging": {
+  "deprecated": false
+ },
+ "logging.config": {
+  "deprecated": false
+ },
+ "logging.handlers": {
+  "deprecated": false
+ },
+ "lzma": {
+  "deprecated": false
+ },
+ "mailbox": {
+  "deprecated": false
+ },
+ "mailcap": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "marshal": {
+  "deprecated": false
+ },
+ "math": {
+  "deprecated": false
+ },
+ "math.integer": {
+  "deprecated": false
+ },
+ "mimetypes": {
+  "deprecated": false
+ },
+ "mmap": {
+  "deprecated": false
+ },
+ "modulefinder": {
+  "deprecated": false
+ },
+ "msilib": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "msvcrt": {
+  "deprecated": false
+ },
+ "multiprocessing": {
+  "deprecated": false
+ },
+ "multiprocessing.connection": {
+  "deprecated": false
+ },
+ "multiprocessing.dummy": {
+  "deprecated": false
+ },
+ "multiprocessing.managers": {
+  "deprecated": false
+ },
+ "multiprocessing.pool": {
+  "deprecated": false
+ },
+ "multiprocessing.shared_memory": {
+  "deprecated": false
+ },
+ "multiprocessing.sharedctypes": {
+  "deprecated": false
+ },
+ "netrc": {
+  "deprecated": false
+ },
+ "nis": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "nntplib": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "numbers": {
+  "deprecated": false
+ },
+ "operator": {
+  "deprecated": false
+ },
+ "optparse": {
+  "deprecated": false
+ },
+ "os": {
+  "deprecated": false
+ },
+ "os.path": {
+  "deprecated": false
+ },
+ "ossaudiodev": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "pathlib": {
+  "deprecated": false
+ },
+ "pathlib.types": {
+  "deprecated": false
+ },
+ "pdb": {
+  "deprecated": false
+ },
+ "pickle": {
+  "deprecated": false
+ },
+ "pickletools": {
+  "deprecated": false
+ },
+ "pipes": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "pkgutil": {
+  "deprecated": false
+ },
+ "platform": {
+  "deprecated": false
+ },
+ "plistlib": {
+  "deprecated": false
+ },
+ "poplib": {
+  "deprecated": false
+ },
+ "posix": {
+  "deprecated": false
+ },
+ "pprint": {
+  "deprecated": false
+ },
+ "profile": {
+  "deprecated": true
+ },
+ "profiling": {
+  "deprecated": false
+ },
+ "profiling.sampling": {
+  "deprecated": false
+ },
+ "profiling.tracing": {
+  "deprecated": false
+ },
+ "pstats": {
+  "deprecated": false
+ },
+ "pty": {
+  "deprecated": false
+ },
+ "pwd": {
+  "deprecated": false
+ },
+ "py_compile": {
+  "deprecated": false
+ },
+ "pyclbr": {
+  "deprecated": false
+ },
+ "pydoc": {
+  "deprecated": false
+ },
+ "queue": {
+  "deprecated": false
+ },
+ "quopri": {
+  "deprecated": false
+ },
+ "random": {
+  "deprecated": false
+ },
+ "re": {
+  "deprecated": false
+ },
+ "readline": {
+  "deprecated": false
+ },
+ "reprlib": {
+  "deprecated": false
+ },
+ "resource": {
+  "deprecated": false
+ },
+ "rlcompleter": {
+  "deprecated": false
+ },
+ "runpy": {
+  "deprecated": false
+ },
+ "sched": {
+  "deprecated": false
+ },
+ "secrets": {
+  "deprecated": false
+ },
+ "select": {
+  "deprecated": false
+ },
+ "selectors": {
+  "deprecated": false
+ },
+ "shelve": {
+  "deprecated": false
+ },
+ "shlex": {
+  "deprecated": false
+ },
+ "shutil": {
+  "deprecated": false
+ },
+ "signal": {
+  "deprecated": false
+ },
+ "site": {
+  "deprecated": false
+ },
+ "sitecustomize": {
+  "deprecated": false
+ },
+ "smtpd": {
+  "deprecated": true,
+  "removed_in": "3.12"
+ },
+ "smtplib": {
+  "deprecated": false
+ },
+ "sndhdr": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "socket": {
+  "deprecated": false
+ },
+ "socketserver": {
+  "deprecated": false
+ },
+ "spwd": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "sqlite3": {
+  "deprecated": false
+ },
+ "ssl": {
+  "deprecated": false
+ },
+ "stat": {
+  "deprecated": false
+ },
+ "statistics": {
+  "deprecated": false
+ },
+ "string": {
+  "deprecated": false
+ },
+ "string.templatelib": {
+  "deprecated": false
+ },
+ "stringprep": {
+  "deprecated": false
+ },
+ "struct": {
+  "deprecated": false
+ },
+ "subprocess": {
+  "deprecated": false
+ },
+ "sunau": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "symtable": {
+  "deprecated": false
+ },
+ "sys": {
+  "deprecated": false
+ },
+ "sys.monitoring": {
+  "deprecated": false
+ },
+ "sysconfig": {
+  "deprecated": false
+ },
+ "syslog": {
+  "deprecated": false
+ },
+ "tabnanny": {
+  "deprecated": false
+ },
+ "tarfile": {
+  "deprecated": false
+ },
+ "telnetlib": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "tempfile": {
+  "deprecated": false
+ },
+ "termios": {
+  "deprecated": false
+ },
+ "test": {
+  "deprecated": false
+ },
+ "test.regrtest": {
+  "deprecated": false
+ },
+ "test.support": {
+  "deprecated": false
+ },
+ "test.support.bytecode_helper": {
+  "deprecated": false
+ },
+ "test.support.import_helper": {
+  "deprecated": false
+ },
+ "test.support.os_helper": {
+  "deprecated": false
+ },
+ "test.support.script_helper": {
+  "deprecated": false
+ },
+ "test.support.socket_helper": {
+  "deprecated": false
+ },
+ "test.support.threading_helper": {
+  "deprecated": false
+ },
+ "test.support.warnings_helper": {
+  "deprecated": false
+ },
+ "textwrap": {
+  "deprecated": false
+ },
+ "threading": {
+  "deprecated": false
+ },
+ "time": {
+  "deprecated": false
+ },
+ "timeit": {
+  "deprecated": false
+ },
+ "tkinter": {
+  "deprecated": false
+ },
+ "tkinter.colorchooser": {
+  "deprecated": false
+ },
+ "tkinter.commondialog": {
+  "deprecated": false
+ },
+ "tkinter.dialog": {
+  "deprecated": false
+ },
+ "tkinter.dnd": {
+  "deprecated": false
+ },
+ "tkinter.filedialog": {
+  "deprecated": false
+ },
+ "tkinter.font": {
+  "deprecated": false
+ },
+ "tkinter.messagebox": {
+  "deprecated": false
+ },
+ "tkinter.scrolledtext": {
+  "deprecated": false
+ },
+ "tkinter.simpledialog": {
+  "deprecated": false
+ },
+ "tkinter.ttk": {
+  "deprecated": false
+ },
+ "token": {
+  "deprecated": false
+ },
+ "tokenize": {
+  "deprecated": false
+ },
+ "tomllib": {
+  "deprecated": false
+ },
+ "trace": {
+  "deprecated": false
+ },
+ "traceback": {
+  "deprecated": false
+ },
+ "tracemalloc": {
+  "deprecated": false
+ },
+ "tty": {
+  "deprecated": false
+ },
+ "turtle": {
+  "deprecated": false
+ },
+ "turtledemo": {
+  "deprecated": false
+ },
+ "types": {
+  "deprecated": false
+ },
+ "typing": {
+  "deprecated": false
+ },
+ "unicodedata": {
+  "deprecated": false
+ },
+ "unittest": {
+  "deprecated": false
+ },
+ "unittest.mock": {
+  "deprecated": false
+ },
+ "urllib": {
+  "deprecated": false
+ },
+ "urllib.error": {
+  "deprecated": false
+ },
+ "urllib.parse": {
+  "deprecated": false
+ },
+ "urllib.request": {
+  "deprecated": false
+ },
+ "urllib.response": {
+  "deprecated": false
+ },
+ "urllib.robotparser": {
+  "deprecated": false
+ },
+ "usercustomize": {
+  "deprecated": false
+ },
+ "uu": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "uuid": {
+  "deprecated": false
+ },
+ "venv": {
+  "deprecated": false
+ },
+ "warnings": {
+  "deprecated": false
+ },
+ "wave": {
+  "deprecated": false
+ },
+ "weakref": {
+  "deprecated": false
+ },
+ "webbrowser": {
+  "deprecated": false
+ },
+ "winreg": {
+  "deprecated": false
+ },
+ "winsound": {
+  "deprecated": false
+ },
+ "wsgiref": {
+  "deprecated": false
+ },
+ "wsgiref.handlers": {
+  "deprecated": false
+ },
+ "wsgiref.headers": {
+  "deprecated": false
+ },
+ "wsgiref.simple_server": {
+  "deprecated": false
+ },
+ "wsgiref.types": {
+  "deprecated": false
+ },
+ "wsgiref.util": {
+  "deprecated": false
+ },
+ "wsgiref.validate": {
+  "deprecated": false
+ },
+ "xdrlib": {
+  "deprecated": true,
+  "removed_in": "3.13"
+ },
+ "xml": {
+  "deprecated": false
+ },
+ "xml.dom": {
+  "deprecated": false
+ },
+ "xml.dom.minidom": {
+  "deprecated": false
+ },
+ "xml.dom.pulldom": {
+  "deprecated": false
+ },
+ "xml.etree.ElementInclude": {
+  "deprecated": false
+ },
+ "xml.etree.ElementTree": {
+  "deprecated": false
+ },
+ "xml.parsers.expat": {
+  "deprecated": false
+ },
+ "xml.parsers.expat.errors": {
+  "deprecated": false
+ },
+ "xml.parsers.expat.model": {
+  "deprecated": false
+ },
+ "xml.sax": {
+  "deprecated": false
+ },
+ "xml.sax.handler": {
+  "deprecated": false
+ },
+ "xml.sax.saxutils": {
+  "deprecated": false
+ },
+ "xml.sax.xmlreader": {
+  "deprecated": false
+ },
+ "xmlrpc": {
+  "deprecated": false
+ },
+ "xmlrpc.client": {
+  "deprecated": false
+ },
+ "xmlrpc.server": {
+  "deprecated": false
+ },
+ "zipapp": {
+  "deprecated": false
+ },
+ "zipfile": {
+  "deprecated": false
+ },
+ "zipimport": {
+  "deprecated": false
+ },
+ "zlib": {
+  "deprecated": false
+ },
+ "zoneinfo": {
+  "deprecated": false
+ }
+}

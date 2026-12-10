@@ -1,0 +1,27 @@
+# Symbol and keyword index (SPEC 9). Checked by scripts/check_symbols.py.
+# Generates docs/symbols.md with scripts/gen_symbols_page.py.
+# kind: keyword | soft keyword | operator | delimiter. anchor: page#id, or null until the entry exists.
+
+# --- Keywords ---
+- {symbol: "False", kind: keyword, name: "false, boolean constant", anchor: syntax/literals#booleans}
+- {symbol: "None", kind: keyword, name: "none, null value", anchor: syntax/literals#none}
+- {symbol: "True", kind: keyword, name: "true, boolean constant", anchor: syntax/literals#booleans}
+- {symbol: "def", kind: keyword, name: "define function", anchor: syntax/functions-definition#def}
+
+# --- Delimiters ---
+- {symbol: "=", kind: delimiter, name: "equals sign, assignment", anchor: syntax/assignment#simple}
+- {symbol: "->", kind: delimiter, name: "arrow, return annotation", anchor: syntax/functions-definition#return-annotation}
+- {symbol: "...", kind: delimiter, name: "ellipsis, three dots", anchor: syntax/literals#ellipsis}
+- {symbol: "+=", kind: delimiter, name: "plus equals, augmented addition", anchor: syntax/assignment#augmented}
+- {symbol: "-=", kind: delimiter, name: "minus equals, augmented subtraction", anchor: syntax/assignment#augmented}
+- {symbol: "*=", kind: delimiter, name: "star equals, augmented multiplication", anchor: syntax/assignment#augmented}
+- {symbol: "/=", kind: delimiter, name: "slash equals, augmented division", anchor: syntax/assignment#augmented}
+- {symbol: "//=", kind: delimiter, name: "double slash equals, augmented floor division", anchor: syntax/assignment#augmented}
+- {symbol: "%=", kind: delimiter, name: "percent equals, augmented modulo", anchor: syntax/assignment#augmented}
+- {symbol: "**=", kind: delimiter, name: "double star equals, augmented power", anchor: syntax/assignment#augmented}
+- {symbol: "@=", kind: delimiter, name: "at equals, augmented matrix multiplication", anchor: syntax/assignment#augmented}
+- {symbol: "&=", kind: delimiter, name: "ampersand equals, augmented bitwise AND", anchor: syntax/assignment#augmented}
+- {symbol: "|=", kind: delimiter, name: "pipe equals, augmented bitwise OR, union update", anchor: syntax/assignment#augmented}
+- {symbol: "^=", kind: delimiter, name: "caret equals, augmented bitwise XOR", anchor: syntax/assignment#augmented}
+- {symbol: ">>=", kind: delimiter, name: "right shift equals, augmented right shift", anchor: syntax/assignment#augmented}
+- {symbol: "<<=", kind: delimiter, name: "left shift equals, augmented left shift", anchor: syntax/assignment#augmented}

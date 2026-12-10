@@ -1,0 +1,51 @@
+# Grammar rule -> page anchor(s), or {internal: reason}. Checked by scripts/check_syntax_map.py.
+# Source of rule names: data/python-3.15.gram. Rules named invalid_* are excluded automatically.
+# Map a rule only when the listed entries cover every form of that rule.
+
+# --- Assignment (docs/syntax/assignment.md) ---
+assignment:
+  - syntax/assignment#simple
+  - syntax/assignment#chained
+  - syntax/assignment#annotated
+  - syntax/assignment#annotation-only
+  - syntax/assignment#augmented
+annotated_rhs: syntax/assignment#annotated
+augassign: syntax/assignment#augmented
+single_target: syntax/assignment#augmented
+single_subscript_attribute_target: syntax/assignment#attribute-subscript
+star_targets: [syntax/assignment#tuple-unpacking, syntax/assignment#starred]
+star_targets_list_seq: syntax/assignment#list-unpacking
+star_targets_tuple_seq: syntax/assignment#tuple-unpacking
+star_target: syntax/assignment#starred
+target_with_star_atom: [syntax/assignment#attribute-subscript, syntax/assignment#nested]
+star_atom: [syntax/assignment#nested, syntax/assignment#list-unpacking]
+t_primary: {internal: "Helper for attribute and subscript targets; no syntax of its own. See syntax/assignment#attribute-subscript."}
+t_lookahead: {internal: "Lookahead helper for target parsing; no syntax of its own."}
+
+# --- Functions: definition (docs/syntax/functions-definition.md) ---
+function_def: syntax/functions-definition#def
+function_def_raw: [syntax/functions-definition#def, syntax/functions-definition#return-annotation]
+params: syntax/functions-definition#parameter-order
+parameters: syntax/functions-definition#parameter-order
+slash_no_default: syntax/functions-definition#positional-only
+slash_with_default: [syntax/functions-definition#positional-only, syntax/functions-definition#defaults]
+star_etc: [syntax/functions-definition#args, syntax/functions-definition#keyword-only, syntax/functions-definition#kwargs]
+kwds: syntax/functions-definition#kwargs
+param_no_default: syntax/functions-definition#parameter-order
+param_no_default_star_annotation: syntax/functions-definition#parameter-annotations
+param_with_default: syntax/functions-definition#defaults
+param_maybe_default: [syntax/functions-definition#keyword-only, syntax/functions-definition#defaults]
+param: syntax/functions-definition#parameter-annotations
+param_star_annotation: syntax/functions-definition#parameter-annotations
+annotation: syntax/functions-definition#parameter-annotations
+star_annotation: syntax/functions-definition#parameter-annotations
+default: syntax/functions-definition#defaults
+type_params: syntax/functions-definition#type-parameters
+type_param_seq: syntax/functions-definition#type-parameters
+type_param: syntax/functions-definition#type-parameters
+type_param_bound: syntax/functions-definition#type-parameters
+type_param_default: syntax/functions-definition#type-parameters
+type_param_starred_default: syntax/functions-definition#type-parameters
+
+# --- Literals (docs/syntax/literals.md) ---
+strings: [syntax/literals#strings, syntax/literals#concatenation]
